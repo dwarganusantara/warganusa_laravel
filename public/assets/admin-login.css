@@ -1,0 +1,60 @@
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body{margin:0;background:#fbf6ec}
+/* Tata letak mengikuti mockup 1672×941: ilustrasi 0–60.7% lebar, kartu 61.4–95%. */
+.admin-login{--green:#0a6b4f;--green-dark:#05523d;--gold:#d4a23a;position:relative;min-height:100dvh;isolation:isolate;overflow:hidden;color:#0d3733;font-family:Inter,system-ui,sans-serif;background:linear-gradient(180deg,#fdf9f1 0%,#fbf5ea 70%,#f7efe0 100%)}
+
+/* Ornamen */
+.admin-login-pattern{position:absolute;z-index:-1;pointer-events:none;opacity:.7;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 4 35 12h10v10l7 6-7 6v10H35l-7 8-7-8H11V34l-7-6 7-6V12h10z' fill='none' stroke='%23d4a23a' stroke-width='1.1'/%3E%3C/svg%3E")}
+.admin-login-pattern.tr{right:0;top:0;width:280px;height:150px;-webkit-mask:radial-gradient(circle at 100% 0,#000 35%,transparent 78%);mask:radial-gradient(circle at 100% 0,#000 35%,transparent 78%)}
+.admin-login-pattern.br{right:0;bottom:0;width:440px;height:120px;opacity:.4;-webkit-mask:radial-gradient(ellipse at 70% 100%,#000 30%,transparent 75%);mask:radial-gradient(ellipse at 70% 100%,#000 30%,transparent 75%)}
+.admin-login-swoosh{position:absolute;left:-10%;right:-4%;bottom:-3.2vw;height:6vw;z-index:-1;pointer-events:none;border-radius:50% 50% 0 0/100% 100% 0 0;border-top:3px solid var(--gold);background:linear-gradient(90deg,#05523d 0%,#0a6b4f 18%,rgba(10,107,79,0) 34%)}
+
+/* Ilustrasi + header (header menutupi banner bawaan gambar pada posisi yang sama) */
+.admin-login-scene{position:absolute;left:0;top:0;width:60.7vw;container-type:inline-size}
+.admin-login-town{display:block;width:100%;height:auto;-webkit-mask:linear-gradient(90deg,#000 88%,transparent),linear-gradient(180deg,#000 90%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 88%,transparent),linear-gradient(180deg,#000 90%,transparent);mask-composite:intersect}
+.admin-login-header{position:absolute;left:0;top:0;width:44cqw;height:10.2cqw;display:flex;align-items:center;padding-left:5.6cqw;box-sizing:border-box;background:linear-gradient(110deg,#05523d 0%,#0a6b4f 70%,#137a59 100%);border-bottom-right-radius:26cqw 10.2cqw;box-shadow:.35cqw .35cqw 0 0 var(--gold)}
+.admin-login-brand{display:flex;align-items:center;gap:2cqw}
+.admin-login-brand img{width:6.6cqw;height:auto;display:block}
+.admin-login-brand span{padding-left:2cqw;border-left:1.5px solid rgba(255,255,255,.75);font-size:max(13px,1.95cqw);font-weight:700;line-height:1.22;color:#fff}
+
+/* Kartu */
+.admin-login-side{min-height:100dvh;box-sizing:border-box;padding:4vh 5vw 6vh 61.4vw;display:flex;align-items:center}
+.admin-login-card{position:relative;width:100%;max-width:600px;box-sizing:border-box;background:#fff;border-radius:30px;padding:clamp(28px,3.4vw,56px) clamp(24px,3vw,52px) 0;box-shadow:0 24px 60px rgba(90,70,30,.12),0 3px 10px rgba(0,0,0,.04);overflow:hidden}
+.admin-login-card:after{content:"";position:absolute;right:0;bottom:0;width:100%;height:96px;background:radial-gradient(130% 160% at 100% 100%,#0b6a4c 0 38%,#d4a23a 38.4% 40.4%,transparent 40.8%);pointer-events:none}
+.admin-login-card>*{position:relative;z-index:1}
+.admin-login-card-brand{display:flex;align-items:center;justify-content:center;gap:20px;margin-bottom:clamp(18px,2.6vw,40px)}
+.admin-login-card-brand img{width:clamp(64px,5.6vw,94px);height:auto;display:block}
+.admin-login-card-brand span{padding-left:20px;border-left:1.5px solid #0c3b2e;font-size:clamp(16px,1.35vw,23px);font-weight:700;line-height:1.22;color:#0c3b2e}
+.admin-login-card h1{text-align:center;margin:0 0 12px;font-size:clamp(24px,2.45vw,42px);line-height:1.18;font-weight:800;letter-spacing:-.02em;color:#0c3b2e}
+.admin-login-card h1 em{display:block;white-space:nowrap;font-style:normal;color:#c69228;background:linear-gradient(180deg,#dcab45,#b8862a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.admin-login-card-lead{text-align:center;color:#2b3b37;font-size:clamp(15px,1.25vw,20px);line-height:1.45;margin:0 auto clamp(20px,2.6vw,44px)}
+.admin-login-card .alert{font-size:13px;margin:0 0 12px;padding:10px 12px;border-radius:10px}
+.admin-login-input{height:clamp(50px,3.5vw,58px);display:flex;align-items:center;gap:16px;padding:0 20px;margin-top:clamp(14px,1.3vw,22px);border:1px solid #d9d9d2;border-radius:12px;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.04)}
+.admin-login-input:first-of-type{margin-top:0}
+.admin-login-input:focus-within{border-color:#168766;box-shadow:0 0 0 3px rgba(22,135,102,.15)}
+.admin-login-input>.icon{width:26px;height:26px;color:#2b3b37;flex:none}
+.admin-login-input input{flex:1;min-width:0;margin:0;padding:0;min-height:0;border:0;border-radius:0;outline:0;background:transparent;box-shadow:none;font:400 clamp(15px,1.15vw,19px) Inter,system-ui,sans-serif;color:#173b38}
+.admin-login-input input::placeholder{color:#4f5a57}
+.admin-password-toggle{display:grid;place-items:center;border:0;background:transparent;color:#24302e;cursor:pointer;padding:4px}
+.admin-password-toggle .icon{width:26px;height:26px}
+.admin-password-toggle[aria-pressed=true]{opacity:.5}
+.admin-login-submit{width:100%;height:clamp(54px,4vw,68px);margin-top:clamp(20px,2vw,34px);border:0;border-radius:12px;background:linear-gradient(180deg,#0b7a58,#055440);color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;font:700 clamp(17px,1.4vw,23px) Inter,system-ui,sans-serif;box-shadow:0 10px 22px rgba(5,84,64,.28);cursor:pointer;transition:filter .15s,transform .15s}
+.admin-login-submit:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.admin-login-submit .icon{width:24px;height:24px;stroke-width:2}
+.admin-login-back{display:flex;justify-content:center;align-items:center;gap:10px;margin:clamp(20px,2vw,32px) 0 0;padding-bottom:110px;font-size:clamp(15px,1.2vw,20px);font-weight:700;color:#0b6a4c;text-decoration:none}
+.admin-login-back:hover{text-decoration:underline}
+.admin-login-back .icon{width:20px;height:20px;transform:scaleX(-1)}
+.admin-login~.footer{display:none}
+
+/* Layar sempit: kartu di atas, ilustrasi di bawah */
+@media(max-width:960px){
+    .admin-login{display:flex;flex-direction:column}
+    .admin-login-scene{position:relative;order:2;width:100%;max-width:760px;margin:0 auto 40px}
+    .admin-login-town{clip-path:inset(13% 0 0 0);margin-top:-10.4%;-webkit-mask:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent);mask:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent)}
+    .admin-login-header{display:none}
+    .admin-login-side{order:1;min-height:0;padding:24px 16px}
+    .admin-login-card{margin:0 auto;padding:30px 22px 0;border-radius:26px}
+    .admin-login-card h1 em{white-space:normal}
+    .admin-login-back{padding-bottom:90px}
+    .admin-login-swoosh{display:none}
+}

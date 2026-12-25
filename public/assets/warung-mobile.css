@@ -1,0 +1,81 @@
+/* =====================================================================
+   Detail produk Digital Warung versi tablet (601–900px) & HP (≤600px) mengikuti mockup.
+   Dimuat hanya di halaman digital-warung, setelah responsive.css.
+   dw-d = teks desktop, dw-m = teks ringkas HP/tablet.
+   ===================================================================== */
+.dw-m,.dw-ic{display:none}
+
+@media (max-width:900px){
+  .page-digital-warung .dw-d,.page-digital-warung .closing-btn-extra{display:none!important}
+  .page-digital-warung span.dw-m{display:inline}
+  .page-digital-warung .floating-wa{display:none}
+
+  /* Hero: grid — teks kiri, gambar kanan, fitur & tombol selebar penuh */
+  .page-digital-warung .hero-product-media{display:grid!important;grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);grid-template-rows:auto auto auto auto 1fr auto auto;align-items:start;min-height:0!important;padding:clamp(18px,3vw,28px) clamp(18px,3.6vw,32px) 64px!important;overflow:hidden}
+  .page-digital-warung .hero-product-media .hero-light{display:none}
+  .page-digital-warung .hero-product-media .hero-inner,.page-digital-warung .hero-product-media .hero-copy{display:contents}
+  .page-digital-warung .hero-copy .eyebrow-pill{grid-column:1;grid-row:1;justify-self:start;margin:0;padding:4px 14px;font-size:clamp(9.5px,1.5vw,12px);letter-spacing:.14em}
+  .page-digital-warung .hero-product-media .hero-copy h1{grid-column:1;grid-row:2;margin:12px 0 6px;font-size:clamp(32px,6vw,52px)!important;line-height:1.02;white-space:nowrap}
+  .page-digital-warung .hero-product-media .hero-copy h2{grid-column:1;grid-row:3;margin:0 0 14px;font-size:clamp(17px,2.9vw,24px)!important}
+  .page-digital-warung .hero-product-media .hero-copy>p{grid-column:1;grid-row:4;max-width:none;margin:0;padding-left:clamp(10px,2vw,18px);border-left:4px solid #d6a12b;font-size:clamp(14px,2.4vw,19px)!important;line-height:1.38}
+  .page-digital-warung .hero-product-media .hero-art{grid-column:2;grid-row:1/6;align-self:center;position:relative!important;inset:auto!important;width:calc(100% + clamp(18px,3.6vw,32px))!important;height:auto!important;max-height:none!important;margin-right:calc(-1 * clamp(18px,3.6vw,32px));aspect-ratio:1017/590!important;z-index:0;mask-image:linear-gradient(90deg,transparent 0,#000 14%)!important;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%)!important}
+  .page-digital-warung .hero-product-media .hero-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+
+  /* Fitur: kartu ikon berwarna */
+  .page-digital-warung .hero-product-media .check-list{grid-column:1/-1;grid-row:6;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,1.2vw,10px);margin:clamp(14px,2.4vw,20px) 0 clamp(14px,2.4vw,20px)!important;padding:0}
+  .page-digital-warung .hero-product-media .check-list li{display:flex;align-items:center;gap:clamp(4px,.65vw,8px);min-width:0;margin:0!important;padding:clamp(7px,1.2vw,12px) clamp(5px,1vw,10px);border:1px solid #ece4d3;border-radius:14px;background:linear-gradient(180deg,#fff,#fbf8f1);box-shadow:0 6px 14px #4e3b1912;font-size:clamp(11px,1.56vw,15px)!important;font-weight:650;line-height:1.18;color:#173e35}
+  .page-digital-warung .hero-product-media .check-list li>.icon:first-child{display:none}
+  .page-digital-warung .dw-ic{display:grid;place-items:center;flex:none;width:clamp(24px,3.3vw,40px);height:clamp(24px,3.3vw,40px);border-radius:10px;color:#fff;box-shadow:inset 0 1px 0 #ffffff66,0 4px 8px #0002}
+  .page-digital-warung .hero-product-media .check-list .dw-ic .icon{display:block;width:60%!important;height:60%!important;margin:0!important;padding:0!important;border-radius:0!important;background:none!important;color:currentColor!important}
+  .page-digital-warung .dw-ic-box{background:linear-gradient(150deg,#ffc04d,#e98a12)}
+  .page-digital-warung .dw-ic-cart{background:linear-gradient(150deg,#e3f3e8,#cfe9d8);color:#0b7a50!important}
+  .page-digital-warung .dw-ic-tag{background:linear-gradient(150deg,#ffd76a,#e4a21f)}
+  .page-digital-warung .dw-ic-chart{background:linear-gradient(150deg,#e3f3e8,#cfe9d8);color:#0b7a50!important}
+  .page-digital-warung .dw-ic-chat{background:linear-gradient(150deg,#3ccf6e,#12964a)}
+  .page-digital-warung .dw-ic-device{background:linear-gradient(150deg,#e3f3e8,#cfe9d8);color:#0b6b4d!important}
+
+  /* Tombol berdampingan di tengah */
+  .page-digital-warung .hero-product-media .actions{grid-column:1/-1;grid-row:7;display:flex!important;flex-direction:row!important;flex-wrap:nowrap;justify-content:center;gap:clamp(10px,2.4vw,24px);margin:0}
+  .page-digital-warung .hero-product-media .actions .btn{flex:0 1 clamp(150px,38vw,300px);width:auto!important;min-height:clamp(42px,6.6vw,56px);padding:0 14px!important;gap:10px;justify-content:center;font-size:clamp(14px,2.4vw,20px)!important;white-space:nowrap}
+  .page-digital-warung .hero-product-media .actions .btn .icon{width:clamp(18px,2.8vw,24px);height:clamp(18px,2.8vw,24px)}
+  .page-digital-warung .dw-btn-ic{display:inline-flex!important}
+
+  /* Penutup: ikon | judul | tombol */
+  .page-digital-warung .closing{min-height:0;margin-top:0!important;padding:clamp(12px,2vw,18px) 0 clamp(14px,2.4vw,22px)!important}
+  .page-digital-warung .closing-wave{top:-29px;height:30px}
+  .page-digital-warung .closing-art,.page-digital-warung .closing .eyebrow,.page-digital-warung .closing-copy p,.page-digital-warung .closing-contact,.page-digital-warung .closing .footer-bottom,.page-digital-warung .closing .btn-gold small{display:none!important}
+  .page-digital-warung .closing-inner{display:flex!important;flex-direction:row!important;align-items:center!important;gap:clamp(12px,2.6vw,26px)!important;width:calc(100% - 40px)!important;max-width:none;padding:0!important}
+  .page-digital-warung span.dw-close-ic{display:grid;place-items:center;flex:none;padding-right:clamp(12px,2.6vw,26px);border-right:2px solid #e8bd55;color:#f2c24f}
+  .page-digital-warung .dw-close-ic .icon{width:clamp(28px,4.4vw,40px);height:clamp(28px,4.4vw,40px);stroke-width:2.4}
+  .page-digital-warung .closing-copy{flex:1;min-width:0}
+  .page-digital-warung .closing-copy h2{margin:0;font-size:clamp(18px,3.8vw,32px)!important;line-height:1.15;white-space:nowrap}
+  .page-digital-warung .closing .btn-gold{flex:none;width:auto!important;min-height:clamp(40px,6vw,52px);padding:0 clamp(16px,3vw,28px)!important;gap:8px;border-radius:999px;font-size:clamp(13px,2.2vw,18px)}
+  .page-digital-warung .closing .btn-gold>.icon:first-child{display:none}
+  .page-digital-warung .closing .btn-gold .icon{width:18px;height:18px}
+}
+
+/* ---------- HP ---------- */
+@media (max-width:600px){
+  .page-digital-warung .hero-product-media{grid-template-columns:minmax(0,1fr);grid-template-rows:none;padding:14px 16px 52px!important}
+  .page-digital-warung .hero-copy .eyebrow-pill,.page-digital-warung .hero-product-media .hero-copy h1,.page-digital-warung .hero-product-media .hero-copy h2,.page-digital-warung .hero-product-media .hero-copy>p,.page-digital-warung .hero-product-media .hero-art,.page-digital-warung .hero-product-media .check-list,.page-digital-warung .hero-product-media .actions{grid-column:1;grid-row:auto;order:1}
+  .page-digital-warung .hero-product-media .hero-art{order:2}
+  .page-digital-warung .hero-product-media .check-list{order:3}
+  .page-digital-warung .hero-product-media .actions{order:4}
+  .page-digital-warung .hero-copy .eyebrow-pill{padding:3px 10px;font-size:9.5px}
+  .page-digital-warung .hero-product-media .hero-copy h1{margin:8px 0 2px;font-size:clamp(28px,8.6vw,36px)!important}
+  .page-digital-warung .hero-product-media .hero-copy h2{margin:0 0 6px;font-size:clamp(15px,4.4vw,18px)!important}
+  .page-digital-warung .hero-product-media .hero-copy>p{padding:0;border:0;font-size:clamp(13px,3.6vw,15px)!important}
+  .page-digital-warung .hero-product-media .hero-art{width:calc(100% + 32px)!important;margin:8px -16px 0;mask-image:linear-gradient(180deg,transparent 0,#000 10%)!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 10%)!important}
+  .page-digital-warung .hero-product-media .check-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:10px 0 12px!important}
+  .page-digital-warung .hero-product-media .check-list li{padding:6px 8px;border-radius:12px;font-size:clamp(11.5px,3.3vw,13.5px)!important}
+  .page-digital-warung .dw-ic{width:30px;height:30px;border-radius:9px}
+  .page-digital-warung .hero-product-media .actions{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+  .page-digital-warung .hero-product-media .actions .btn{min-height:42px;font-size:clamp(13px,3.7vw,15px)!important}
+
+  .page-digital-warung .closing-inner{flex-wrap:wrap!important;justify-content:center;gap:8px 10px!important;width:calc(100% - 24px)!important}
+  .page-digital-warung span.dw-close-ic{padding-right:0;border:0}
+  .page-digital-warung .dw-close-ic .icon{width:22px;height:22px}
+  .page-digital-warung .closing-copy{flex:0 1 auto}
+  .page-digital-warung .closing-copy h2{font-size:clamp(15px,4.4vw,19px)!important}
+  .page-digital-warung .closing .btn-gold{flex-basis:auto;min-height:36px;padding:0 22px!important;font-size:14px}
+}

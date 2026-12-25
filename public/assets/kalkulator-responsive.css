@@ -1,0 +1,184 @@
+/* Kalkulator Pajak — layout tablet dan mobile berdasarkan mockup. */
+.page-kalkulator-pajak .kalkulator-nav-link{display:none}
+
+@media (min-width:601px) and (max-width:1100px){
+  .page-kalkulator-pajak .site-header{height:88px;border-radius:0 0 28px 28px}
+  .page-kalkulator-pajak .header-inner{width:calc(100% - 42px);gap:18px}
+  .page-kalkulator-pajak .brand .brand-symbol{width:62px;height:62px}
+  .page-kalkulator-pajak .brand strong{width:190px;font-size:20px}
+  .page-kalkulator-pajak .brand small{font-size:7px}
+  .page-kalkulator-pajak .header-inner nav{display:flex;position:static;flex:1;justify-content:flex-end;gap:25px;padding:0;border:0;background:transparent;box-shadow:none}
+  .page-kalkulator-pajak .header-inner nav>:not(.kalkulator-nav-link){display:none}
+  .page-kalkulator-pajak .header-inner nav .kalkulator-nav-link{display:block;padding:10px 13px;border-radius:24px;background:transparent;color:#073c43;font-size:13px;box-shadow:none}
+  .page-kalkulator-pajak .header-inner nav .kalkulator-nav-link.active{background:#e4f2e8;color:#075345}
+  .page-kalkulator-pajak .menu-toggle{display:grid;width:44px;height:44px;border-radius:13px}
+  .page-kalkulator-pajak .header-consult{display:none}
+
+  .page-kalkulator-pajak .hero-showcase{position:relative;display:block;min-height:665px;background:linear-gradient(110deg,#fffaf2 0,#fffaf2 43%,#f4ecdc 100%)!important}
+  .page-kalkulator-pajak .hero-showcase .hero-inner{position:relative;min-height:665px;padding:40px 32px 225px;align-items:flex-start}
+  .page-kalkulator-pajak .hero-showcase .hero-copy{position:static;width:43%;max-width:440px}
+  .page-kalkulator-pajak .hero-showcase .hero-copy>*{position:relative;z-index:3}
+  .page-kalkulator-pajak .hero-showcase .hero-copy .eyebrow-pill{padding:6px 16px;background:#def0e3;font-size:11px;letter-spacing:.18em;white-space:nowrap}
+  .page-kalkulator-pajak .hero-showcase .hero-copy h1{margin:17px 0 8px;font-size:53px;line-height:.94;color:#073c43}
+  .page-kalkulator-pajak .hero-showcase .hero-copy h2{max-width:410px;margin:0 0 15px;font-size:28px;line-height:1.15;color:#07594d}
+  .page-kalkulator-pajak .hero-showcase .hero-copy>p{max-width:380px;font-size:15px;line-height:1.45;color:#193d44}
+  .page-kalkulator-pajak .hero-showcase .showcase-art{position:absolute;inset:15px 0 auto auto;width:59%;height:445px;aspect-ratio:auto;z-index:0;background:radial-gradient(circle at 62% 47%,#e5f3e7 0,transparent 66%)}
+  .page-kalkulator-pajak .hero-showcase .hero-light{display:block;z-index:1;background:linear-gradient(90deg,#fffaf2 0,#fffaf2f3 31%,#fffaf266 43%,transparent 56%)}
+  .page-kalkulator-pajak .showcase-stepper .showcase-laptop{left:20%;bottom:10%;width:61%}
+  .page-kalkulator-pajak .showcase-stepper .showcase-phone{right:3%;bottom:8%;width:17%}
+  .page-kalkulator-pajak .showcase-figure{left:0;bottom:9%;width:27%}
+
+  .page-kalkulator-pajak .hero-copy .check-list{position:absolute;z-index:4;left:32px;right:32px;bottom:122px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:0;padding:0}
+  .page-kalkulator-pajak .hero-copy .check-list li{display:flex;align-items:center;gap:12px;min-height:72px;margin:0;padding:11px 15px;border:1px solid #e9dfcf;border-radius:16px;background:#fffdf9ef;box-shadow:0 7px 16px #5f45151a;color:#073c43;font-size:14px;font-weight:800;line-height:1.2}
+  .page-kalkulator-pajak .hero-copy .check-list .icon{width:38px;height:38px;padding:8px;border:0;border-radius:11px;background:#e3f4e9;color:#087d5d;stroke-width:2.5;flex:none}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(2) .icon{background:#e7f1ff;color:#2379d8}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(3) .icon{background:#fff0d9;color:#d88914}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(4) .icon{background:#e8f7ef;color:#0d9167}
+  .page-kalkulator-pajak .hero-copy .actions{position:absolute;z-index:4;left:50%;bottom:30px;display:grid;grid-template-columns:minmax(270px,400px) minmax(220px,300px);gap:18px;width:min(720px,calc(100% - 64px));margin:0;transform:translateX(-50%)}
+  .page-kalkulator-pajak .hero-copy .actions .btn{min-height:58px;padding:12px 24px;font-size:17px;white-space:nowrap}
+  .page-kalkulator-pajak .hero-copy .actions .btn:first-child{background:linear-gradient(145deg,#079b70,#00634f)!important}
+
+  .page-kalkulator-pajak .showcase-closing{min-height:120px;margin-top:0;padding:25px 0 0;background:linear-gradient(115deg,#00604e,#00483e)!important}
+  .page-kalkulator-pajak .showcase-closing .closing-wave{top:-31px;height:32px}
+  .page-kalkulator-pajak .showcase-closing-inner{display:grid;grid-template-columns:1fr auto;min-height:90px;padding:0 42px 20px;gap:28px;text-align:left}
+  .page-kalkulator-pajak .showcase-closing-inner>div{padding:0;border:0}
+  .page-kalkulator-pajak .showcase-closing h2{font-size:0}
+  .page-kalkulator-pajak .showcase-closing h2:after{content:"Konsultasi Gratis";font-size:28px;color:#f7c94e}
+  .page-kalkulator-pajak .showcase-closing p{margin-top:3px;font-size:14px;color:#fff}
+  .page-kalkulator-pajak .showcase-closing-mail,.page-kalkulator-pajak .showcase-closing .footer-bottom{display:none}
+  .page-kalkulator-pajak .showcase-closing .btn-gold{min-width:275px;background:linear-gradient(180deg,#ffdb70,#e6aa29);color:#074c42}
+  .page-kalkulator-pajak .floating-wa{display:none}
+}
+
+@media (min-width:601px) and (max-width:760px){
+  .page-kalkulator-pajak .header-inner{width:calc(100% - 26px);gap:9px}
+  .page-kalkulator-pajak .brand .brand-symbol{width:52px;height:52px}
+  .page-kalkulator-pajak .brand strong{width:155px;font-size:17px}
+  .page-kalkulator-pajak .header-inner nav{gap:8px}
+  .page-kalkulator-pajak .header-inner nav .kalkulator-nav-link{padding-inline:8px;font-size:11px}
+  .page-kalkulator-pajak .hero-showcase .hero-inner{padding-inline:22px}
+  .page-kalkulator-pajak .hero-showcase .hero-copy h1{font-size:45px}
+  .page-kalkulator-pajak .hero-showcase .hero-copy h2{font-size:23px}
+  .page-kalkulator-pajak .hero-showcase .hero-copy>p{font-size:12px}
+  .page-kalkulator-pajak .hero-copy .check-list{left:22px;right:22px}
+  .page-kalkulator-pajak .hero-copy .check-list li{padding-inline:10px;font-size:12px}
+}
+
+@media (max-width:600px){
+  .page-kalkulator-pajak{background:#fffaf2}
+  .page-kalkulator-pajak .site-header{height:76px;border-radius:0 0 24px 24px}
+  .page-kalkulator-pajak .header-inner{width:calc(100% - 24px)}
+  .page-kalkulator-pajak .brand{gap:6px}
+  .page-kalkulator-pajak .brand .brand-symbol{width:48px;height:50px}
+  .page-kalkulator-pajak .brand strong{width:158px;font-size:17px}
+  .page-kalkulator-pajak .brand small{font-size:5.5px;margin-top:3px}
+  .page-kalkulator-pajak .menu-toggle{width:45px;height:45px;border-color:#e5ddce;border-radius:13px;background:#fffdf9}
+  .page-kalkulator-pajak .menu-toggle span{height:3px;margin:5px 0;background:#07564b}
+  .page-kalkulator-pajak .header-inner nav{top:76px}
+  .page-kalkulator-pajak .header-inner nav>:not(.kalkulator-nav-link){display:none}
+  .page-kalkulator-pajak .header-inner nav .kalkulator-nav-link{display:block}
+
+  .page-kalkulator-pajak .hero-showcase{display:flex;flex-direction:column;min-height:0;padding:0 0 17px;background:radial-gradient(circle at 75% 26%,#fff0c9 0,transparent 31%),#fffaf2!important}
+  .page-kalkulator-pajak .hero-showcase .hero-inner,.page-kalkulator-pajak .hero-showcase .hero-copy{display:contents}
+  .page-kalkulator-pajak .hero-showcase .hero-light{display:none}
+  .page-kalkulator-pajak .hero-copy>.eyebrow{order:1;align-self:center;margin:21px 16px 0;padding:4px 13px;background:#def0e3;font-size:9px;letter-spacing:.16em}
+  .page-kalkulator-pajak .hero-copy h1{order:2;margin:10px 16px 0;text-align:center;font-size:35px;line-height:.96;color:#073c43}
+  .page-kalkulator-pajak .hero-copy h2{order:3;margin:8px 25px 0;text-align:center;font-size:21px;line-height:1.15;color:#07594d}
+  .page-kalkulator-pajak .hero-copy>p{order:4;margin:8px 25px 0;text-align:center;font-size:11.5px;line-height:1.38;color:#193d44}
+  .page-kalkulator-pajak .hero-showcase .showcase-art{order:5;position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3;margin:0;z-index:0;background:radial-gradient(circle at 50% 52%,#e7f3e7,transparent 70%)}
+  .page-kalkulator-pajak .showcase-stepper .showcase-laptop{left:17%;bottom:8%;width:65%}
+  .page-kalkulator-pajak .showcase-stepper .showcase-phone{right:3%;bottom:6%;width:20%}
+  .page-kalkulator-pajak .showcase-figure{left:0;bottom:6%;width:28%}
+  .page-kalkulator-pajak .showcase-screen,.page-kalkulator-pajak .showcase-phone{font-size:1.45vw}
+
+  .page-kalkulator-pajak .hero-copy .check-list{order:6;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:3px 16px 0;padding:0}
+  .page-kalkulator-pajak .hero-copy .check-list li{display:flex;align-items:center;gap:9px;min-height:55px;margin:0;padding:7px 9px;border:1px solid #e9dfcf;border-radius:12px;background:#fffdf9;box-shadow:0 5px 11px #5f451514;color:#073c43;font-size:10.5px;font-weight:800;line-height:1.18}
+  .page-kalkulator-pajak .hero-copy .check-list .icon{width:31px;height:31px;padding:6px;border:0;border-radius:9px;background:#e3f4e9;color:#087d5d;stroke-width:2.5;flex:none}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(2) .icon{background:#e7f1ff;color:#2379d8}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(3) .icon{background:#fff0d9;color:#d88914}
+  .page-kalkulator-pajak .hero-copy .actions{order:7;display:grid;grid-template-columns:1fr;gap:8px;margin:11px 18px 0}
+  .page-kalkulator-pajak .hero-copy .actions .btn{min-width:0;min-height:45px;padding:9px 12px;font-size:12px;white-space:nowrap}
+  .page-kalkulator-pajak .hero-copy .actions .btn:first-child{background:linear-gradient(145deg,#079b70,#00634f)!important}
+
+  .page-kalkulator-pajak .showcase-closing{min-height:100px;margin-top:0;padding:23px 0 0;background:linear-gradient(115deg,#00604e,#00483e)!important}
+  .page-kalkulator-pajak .showcase-closing .closing-wave{top:-23px;height:24px}
+  .page-kalkulator-pajak .showcase-closing-inner{display:grid;grid-template-columns:1fr auto;min-height:72px;padding:0 16px 14px;gap:8px;text-align:left}
+  .page-kalkulator-pajak .showcase-closing-inner>div{padding:0;border:0}
+  .page-kalkulator-pajak .showcase-closing h2{font-size:0}
+  .page-kalkulator-pajak .showcase-closing h2:after{content:"Konsultasi Gratis";font-size:18px;color:#f7c94e}
+  .page-kalkulator-pajak .showcase-closing p{margin:3px 0 0;font-size:9px;color:#fff}
+  .page-kalkulator-pajak .showcase-closing-mail,.page-kalkulator-pajak .showcase-closing .footer-bottom{display:none}
+  .page-kalkulator-pajak .showcase-closing .btn-gold{width:44px;min-width:44px;min-height:44px;padding:0;border-radius:50%;font-size:0;background:linear-gradient(180deg,#ffdb70,#e6aa29);color:#074c42}
+  .page-kalkulator-pajak .showcase-closing .btn-gold .icon{width:21px;height:21px}
+  .page-kalkulator-pajak .showcase-closing .btn-gold .icon:first-child{display:none}
+  .page-kalkulator-pajak .floating-wa{display:none}
+}
+
+@media(max-width:370px){
+  .page-kalkulator-pajak .brand strong{width:140px;font-size:15px}
+  .page-kalkulator-pajak .hero-copy h1{font-size:31px}
+  .page-kalkulator-pajak .hero-copy h2{font-size:19px}
+}
+
+@media(max-width:1100px){
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline{font-size:0}
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline:before{content:"Konsultasi";font-size:15px}
+  .page-kalkulator-pajak .showcase-closing p{font-size:0}
+  .page-kalkulator-pajak .showcase-closing p:after{content:"Tanya produk Kalkulator Pajak sekarang.";font-size:14px}
+}
+@media(max-width:600px){
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline:before{font-size:12px}
+  .page-kalkulator-pajak .showcase-closing p:after{font-size:9px}
+}
+
+/* Perbaikan 2026-11-27: tombol Konsultasi jelas (tanpa tombol demo jadi tombol utama hijau),
+   ruang kosong di atas ilustrasi dirapatkan, tombol penutup berupa pil bertulisan. */
+@media (max-width:1100px){
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline{background:#fff!important;color:#075345!important;border:2px solid #0a7a59!important}
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline:only-child{background:linear-gradient(145deg,#079b70,#00634f)!important;color:#fff!important;border-color:transparent!important;box-shadow:0 8px 18px #00634f40}
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline:only-child:before{color:#fff}
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline .icon{color:inherit}
+}
+@media (min-width:601px) and (max-width:1100px){
+  .page-kalkulator-pajak .hero-copy .actions:has(.btn-outline:only-child){grid-template-columns:minmax(260px,420px);justify-content:center}
+}
+@media (max-width:600px){
+  .page-kalkulator-pajak .hero-showcase .showcase-art{aspect-ratio:16/10;margin-top:4px}
+  .page-kalkulator-pajak .hero-copy .actions{margin-top:14px}
+  .page-kalkulator-pajak .hero-copy .actions .btn{min-height:48px;font-size:13px}
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline:before{font-size:14px!important;font-weight:800}
+
+  .page-kalkulator-pajak .showcase-closing-inner{grid-template-columns:1fr;justify-items:center;gap:10px;padding:0 16px 18px;text-align:center}
+  .page-kalkulator-pajak .showcase-closing-icon{display:none}
+  .page-kalkulator-pajak .showcase-closing h2:after{font-size:20px}
+  .page-kalkulator-pajak .showcase-closing p:after{font-size:12px}
+  .page-kalkulator-pajak .showcase-closing .btn-gold{width:100%;min-width:0;min-height:46px;padding:10px 18px;gap:8px;border-radius:999px;font-size:14px;font-weight:800}
+  .page-kalkulator-pajak .showcase-closing .btn-gold .icon:first-child{display:inline-block}
+  .page-kalkulator-pajak .showcase-closing .btn-gold .icon{width:18px;height:18px}
+}
+@media (max-width:600px){.page-kalkulator-pajak .hero-copy .actions .btn-outline:before{content:none!important}.page-kalkulator-pajak .hero-copy .actions .btn-outline{font-size:14px!important;font-weight:800}}
+@media (max-width:600px){.page-kalkulator-pajak .hero-copy .check-list li:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* Mockup 2026-11-27: tagline terbaca, garis emas di bawah judul, kartu fitur berikon & teks lebih besar, tombol di tengah. */
+@media (max-width:600px){
+  .page-kalkulator-pajak .brand small{font-size:8.5px!important;margin-top:3px}
+  .page-kalkulator-pajak .hero-copy h1{position:relative;padding-bottom:10px;font-size:clamp(30px,8.6vw,40px)}
+  .page-kalkulator-pajak .hero-copy h1:after{content:"";position:absolute;left:50%;bottom:0;width:120px;height:4px;transform:translateX(-50%);border-radius:50%;background:linear-gradient(90deg,transparent,#e3b34c 25%,#e3b34c 75%,transparent)}
+  .page-kalkulator-pajak .hero-copy h2{font-size:clamp(18px,5vw,23px)}
+  .page-kalkulator-pajak .hero-copy>p{font-size:clamp(12px,3.2vw,14px)}
+  .page-kalkulator-pajak .hero-copy .check-list{gap:9px}
+  .page-kalkulator-pajak .hero-copy .check-list li{min-height:52px;gap:11px;padding:8px 11px;font-size:clamp(12px,3.4vw,14.5px)}
+  .page-kalkulator-pajak .hero-copy .check-list .icon{width:34px;height:34px;padding:7px;stroke-width:2}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(1) .icon{background:#e3f4e9;color:#087d5d}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(2) .icon{background:#e3efff;color:#2379d8}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(3) .icon{background:#fff0d9;color:#d88914}
+  .page-kalkulator-pajak .hero-copy .check-list li:nth-child(4) .icon,.page-kalkulator-pajak .hero-copy .check-list li:nth-child(5) .icon{background:#e3f4e9;color:#087d5d}
+  .page-kalkulator-pajak .hero-copy .actions{margin:16px 32px 0}
+  .page-kalkulator-pajak .hero-copy .actions .btn{min-height:52px;border-radius:999px}
+  .page-kalkulator-pajak .hero-copy .actions .btn-outline{font-size:16px!important}
+  .page-kalkulator-pajak .showcase-closing h2:after{font-size:24px}
+  .page-kalkulator-pajak .showcase-closing p:after{font-size:13px}
+  .page-kalkulator-pajak .showcase-closing .btn-gold{width:88%;font-size:15px}
+}
+@media (max-width:600px){.page-kalkulator-pajak .hero-showcase .hero-copy h1:after{content:'''';display:block!important;position:absolute!important;left:50%!important;bottom:0!important;width:120px!important;height:4px!important;transform:translateX(-50%)!important;background:linear-gradient(90deg,transparent,#e3b34c 25%,#e3b34c 75%,transparent)!important;border-radius:50%}}
+@media (max-width:600px){.page-kalkulator-pajak .hero-showcase .hero-copy h1:after{width:96px!important;height:3px!important;border-radius:3px!important;background:#e3b34c!important}}

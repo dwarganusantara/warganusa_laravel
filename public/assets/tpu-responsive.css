@@ -1,0 +1,143 @@
+/* TPU Digital — layout tablet dan mobile berdasarkan mockup. */
+.page-tpu .tpu-nav-link,.tpu-responsive-visual{display:none}
+
+@media (min-width:601px) and (max-width:1100px){
+  .page-tpu .site-header{height:88px;border-radius:0 0 28px 28px}
+  .page-tpu .header-inner{width:calc(100% - 42px);gap:18px}
+  .page-tpu .brand .brand-symbol{width:62px;height:62px}
+  .page-tpu .brand strong{width:190px;font-size:20px}
+  .page-tpu .brand small{font-size:7px}
+  .page-tpu .header-inner nav{display:flex;position:static;flex:1;justify-content:flex-end;gap:25px;padding:0;border:0;background:transparent;box-shadow:none}
+  .page-tpu .header-inner nav>:not(.tpu-nav-link){display:none}
+  .page-tpu .header-inner nav .tpu-nav-link{display:block;padding:10px 6px;border-radius:0;background:transparent;color:#073c43;font-size:13px;box-shadow:none}
+  .page-tpu .header-inner nav .tpu-nav-link.active{border-bottom:3px solid #d49b22}
+  .page-tpu .menu-toggle{display:grid;width:44px;height:44px;border-radius:13px}
+  .page-tpu .header-consult{display:none}
+
+  .page-tpu .hero-product{position:relative;display:block;min-height:735px;background:linear-gradient(110deg,#fffaf2 0,#fffaf2 42%,#f4ecdc 100%)!important}
+  .page-tpu .hero-product .hero-inner{position:relative;min-height:735px;padding:38px 32px 285px;align-items:flex-start}
+  .page-tpu .hero-product .hero-copy{position:static;width:42%;max-width:430px}
+  .page-tpu .hero-product .hero-copy>*{position:relative;z-index:3}
+  .page-tpu .hero-product>.hero-art{display:none}
+  .page-tpu .tpu-responsive-visual{display:block;position:absolute;z-index:0;inset:0 0 auto auto;width:65%;height:475px;overflow:hidden}
+  .page-tpu .tpu-responsive-visual img{width:100%;height:100%;object-fit:cover;object-position:center;mask-image:linear-gradient(90deg,transparent 0,#000 15%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 15%)}
+  .page-tpu .hero-product .hero-light{display:block;z-index:1;background:linear-gradient(90deg,#fffaf2 0,#fffaf2f3 30%,#fffaf266 43%,transparent 57%)}
+  .page-tpu .hero-copy .eyebrow-pill{padding:6px 16px;background:#def0e3;font-size:11px;letter-spacing:.18em;white-space:nowrap}
+  .page-tpu .hero-copy h1{margin:18px 0 9px;font-size:57px;line-height:.94;color:#07433f}
+  .page-tpu .hero-copy h2{max-width:400px;margin:0 0 15px;font-size:27px;line-height:1.16;color:#07594d}
+  .page-tpu .hero-copy>p{max-width:370px;font-size:14px;line-height:1.45;color:#193d44}
+  .page-tpu .hero-copy .actions{margin-top:20px;display:flex;gap:13px;flex-wrap:nowrap}
+  .page-tpu .hero-copy .actions .btn{min-height:51px;padding:10px 24px;font-size:14px;white-space:nowrap}
+  .page-tpu .hero-copy .actions .btn:first-child{background:linear-gradient(145deg,#079b70,#00634f)!important}
+
+  .page-tpu .hero-copy .check-list{position:absolute;z-index:4;left:32px;right:32px;bottom:27px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:11px;margin:0;padding:0}
+  .page-tpu .hero-copy .check-list li{grid-column:span 2;display:flex;align-items:center;justify-content:center;gap:12px;min-height:82px;margin:0;padding:10px 13px;border:1px solid #e7c98e;border-radius:15px;background:#fffdf9ef;box-shadow:0 7px 16px #5f451519;color:#151f20;font-size:13px;font-weight:800;line-height:1.15}
+  .page-tpu .hero-copy .check-list li:nth-child(5){grid-column:2/span 2}
+  .page-tpu .hero-copy .check-list .icon{display:none}
+  .page-tpu .hero-copy .check-list li:before{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:11px;background:#ddf4e6;color:#087a55;font-size:23px;line-height:1}
+  .page-tpu .hero-copy .check-list li:nth-child(1):before{content:"▰"}
+  .page-tpu .hero-copy .check-list li:nth-child(2):before{content:"●";background:#fff0d1;color:#d58b0e}
+  .page-tpu .hero-copy .check-list li:nth-child(3):before{content:"◆"}
+  .page-tpu .hero-copy .check-list li:nth-child(4):before{content:"▤"}
+  .page-tpu .hero-copy .check-list li:nth-child(5):before{content:"●●●";font-size:12px}
+  .page-tpu .hero-copy .check-list li:nth-child(6):before{content:"♟♟";font-size:17px}
+  .page-tpu .hero-copy .check-list li:nth-child(7):before{content:"▥"}
+
+  .page-tpu .closing{min-height:118px;margin-top:0;padding:25px 0 0;background:linear-gradient(115deg,#00604e,#00483e)!important}
+  .page-tpu .closing-wave{top:-31px;height:32px}
+  .page-tpu .closing-art,.page-tpu .closing-contact,.page-tpu .footer-bottom{display:none}
+  .page-tpu .closing-inner{display:grid;grid-template-columns:1fr auto;min-height:88px;padding:0 42px 20px;gap:28px}
+  .page-tpu .closing-copy .eyebrow,.page-tpu .closing-copy p{display:none}
+  .page-tpu .closing-copy h2{margin:0;font-size:0;white-space:nowrap}
+  .page-tpu .closing-copy h2:after{content:"🍃 Pengelolaan lebih tertata";font-size:28px;color:#fff;letter-spacing:-.04em}
+  .page-tpu .closing-inner>.btn{min-width:280px;min-height:53px;padding:11px 25px;background:linear-gradient(180deg,#ffdc71,#e8ad2b);color:#064b42;font-size:14px;font-weight:800}
+  .page-tpu .closing-inner>.btn small{display:none}
+  .page-tpu .floating-wa{display:none}
+}
+
+@media (min-width:601px) and (max-width:760px){
+  .page-tpu .header-inner{width:calc(100% - 26px);gap:8px}
+  .page-tpu .brand .brand-symbol{width:52px;height:52px}
+  .page-tpu .brand strong{width:155px;font-size:17px}
+  .page-tpu .header-inner nav{gap:10px}
+  .page-tpu .header-inner nav .tpu-nav-link{font-size:11px}
+  .page-tpu .hero-product .hero-inner{padding-inline:22px}
+  .page-tpu .hero-copy h1{font-size:48px}
+  .page-tpu .hero-copy h2{font-size:22px}
+  .page-tpu .hero-copy>p{font-size:12px}
+  .page-tpu .hero-copy .check-list{left:22px;right:22px}
+  .page-tpu .hero-copy .check-list li{padding-inline:9px;font-size:11px}
+}
+
+@media (max-width:600px){
+  .page-tpu{background:#fffaf2}
+  .page-tpu .site-header{height:76px;border-radius:0 0 24px 24px}
+  .page-tpu .header-inner{width:calc(100% - 24px)}
+  .page-tpu .brand{gap:6px}
+  .page-tpu .brand .brand-symbol{width:48px;height:50px}
+  .page-tpu .brand strong{width:158px;font-size:17px}
+  .page-tpu .brand small{font-size:5.5px;margin-top:3px}
+  .page-tpu .menu-toggle{width:45px;height:45px;border-color:#e5ddce;border-radius:13px;background:#fffdf9}
+  .page-tpu .menu-toggle span{height:3px;margin:5px 0;background:#07564b}
+  .page-tpu .header-inner nav{top:76px}
+  .page-tpu .header-inner nav>:not(.tpu-nav-link){display:none}
+  .page-tpu .header-inner nav .tpu-nav-link{display:block}
+
+  .page-tpu .hero-product{display:flex;flex-direction:column;min-height:0;padding:0 0 16px;background:radial-gradient(circle at 76% 25%,#fff0c9 0,transparent 31%),#fffaf2!important}
+  .page-tpu .hero-product .hero-inner,.page-tpu .hero-product .hero-copy{display:contents}
+  .page-tpu .hero-product .hero-light,.page-tpu .hero-product>.hero-art{display:none}
+  .page-tpu .hero-copy>.eyebrow{order:1;align-self:flex-start;margin:21px 17px 0;padding:4px 12px;background:#def0e3;font-size:9px;letter-spacing:.16em}
+  .page-tpu .hero-copy h1{order:2;margin:10px 17px 0;font-size:39px;line-height:.95;color:#07433f}
+  .page-tpu .hero-copy h2{order:3;margin:7px 17px 0;font-size:19px;line-height:1.17;color:#07594d}
+  .page-tpu .hero-copy>p{order:4;margin:9px 17px 0;max-width:350px;font-size:11.5px;line-height:1.4;color:#193d44}
+  .page-tpu .tpu-responsive-visual{order:5;display:block;position:relative;width:100%;height:auto;aspect-ratio:1010/624;margin:5px 0 0;overflow:hidden}
+  .page-tpu .tpu-responsive-visual img{width:100%;height:100%;object-fit:cover;object-position:center}
+
+  .page-tpu .hero-copy .check-list{order:6;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:3px 14px 0;padding:0}
+  .page-tpu .hero-copy .check-list li{display:flex;align-items:center;gap:8px;min-height:49px;margin:0;padding:6px 8px;border:1px solid #e7c98e;border-radius:11px;background:#fffdf9;box-shadow:0 4px 10px #5f451512;color:#151f20;font-size:9.5px;font-weight:800;line-height:1.15}
+  .page-tpu .hero-copy .check-list li:last-child{grid-column:1/-1;justify-content:center}
+  .page-tpu .hero-copy .check-list .icon{display:none}
+  .page-tpu .hero-copy .check-list li:before{display:grid;place-items:center;width:29px;height:29px;flex:none;border-radius:8px;background:#ddf4e6;color:#087a55;font-size:16px;line-height:1}
+  .page-tpu .hero-copy .check-list li:nth-child(1):before{content:"▰"}
+  .page-tpu .hero-copy .check-list li:nth-child(2):before{content:"●";background:#fff0d1;color:#d58b0e}
+  .page-tpu .hero-copy .check-list li:nth-child(3):before{content:"◆"}
+  .page-tpu .hero-copy .check-list li:nth-child(4):before{content:"▤"}
+  .page-tpu .hero-copy .check-list li:nth-child(5):before{content:"●●●";font-size:9px}
+  .page-tpu .hero-copy .check-list li:nth-child(6):before{content:"♟♟";font-size:12px}
+  .page-tpu .hero-copy .check-list li:nth-child(7):before{content:"▥"}
+  .page-tpu .hero-copy .actions{order:7;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:11px 14px 0}
+  .page-tpu .hero-copy .actions .btn{min-width:0;min-height:43px;padding:8px 9px;font-size:11px;white-space:nowrap}
+  .page-tpu .hero-copy .actions .btn:first-child{background:linear-gradient(145deg,#079b70,#00634f)!important}
+
+  .page-tpu .closing{min-height:91px;margin-top:0;padding:22px 0 0;background:linear-gradient(115deg,#00604e,#00483e)!important}
+  .page-tpu .closing-wave{top:-22px;height:23px}
+  .page-tpu .closing-art,.page-tpu .closing-contact{display:none}
+  .page-tpu .closing-inner{display:grid;grid-template-columns:1fr auto;min-height:58px;padding:0 14px 11px;gap:8px;align-items:center}
+  .page-tpu .closing-copy{max-width:none}
+  .page-tpu .closing-copy .eyebrow,.page-tpu .closing-copy p{display:none}
+  .page-tpu .closing-copy h2{margin:0;font-size:0}
+  .page-tpu .closing-copy h2:after{content:"🍃 Pengelolaan lebih tertata";font-size:14px;color:#fff;letter-spacing:-.03em}
+  .page-tpu .closing-inner>.btn{min-height:38px;padding:7px 11px;background:linear-gradient(180deg,#ffdc71,#e8ad2b);color:#064b42;font-size:9px;font-weight:800}
+  .page-tpu .closing-inner>.btn small,.page-tpu .closing-inner>.btn>.icon:last-child{display:none}
+  .page-tpu .footer-bottom{display:flex;padding:7px 15px 9px;font-size:7px}
+  .page-tpu .footer-bottom>span:nth-child(2){display:none}
+  .page-tpu .footer-bottom>a{padding:0}
+  .page-tpu .floating-wa{display:none}
+}
+
+@media(max-width:1100px){
+  .page-tpu .hero-copy .actions .btn:first-child,.page-tpu .hero-copy .actions .btn-outline{font-size:0}
+  .page-tpu .hero-copy .actions .btn:first-child:after{content:"Buka Demo";font-size:14px}
+  .page-tpu .hero-copy .actions .btn-outline:before{content:"Konsultasi";font-size:14px}
+  .page-tpu .closing-inner>.btn>span{font-size:0}
+  .page-tpu .closing-inner>.btn>span:before{content:"Konsultasi Gratis";font-size:14px}
+}
+@media(max-width:600px){
+  .page-tpu .hero-copy .actions .btn:first-child:after,.page-tpu .hero-copy .actions .btn-outline:before{font-size:11px}
+  .page-tpu .closing-inner>.btn>span:before{font-size:9px}
+}
+@media(max-width:370px){
+  .page-tpu .brand strong{width:140px;font-size:15px}
+  .page-tpu .hero-copy h1{font-size:35px}
+  .page-tpu .hero-copy h2{font-size:17px}
+}

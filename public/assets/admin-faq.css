@@ -1,0 +1,80 @@
+/* Admin > FAQ Website. Kerangka memakai gaya vd3 (admin-video-demo.css); file ini hanya bagian khusus FAQ. */
+body.t3d-faq .content-hero.faq3-hero{
+    min-height:150px;
+    padding:20px clamp(24px,5vw,80px);
+    background:linear-gradient(105deg,#fffef9 12%,#fbf7e8 49%,#dcebdd 100%);
+}
+.faq3-hero .content-hero-text::before{display:none}
+.faq3-hero .content-hero-text{max-width:64%;position:relative;z-index:2}
+body.t3d-faq .faq3-hero h1{font-size:clamp(30px,3.3vw,48px)}
+.faq3-hero-art{position:absolute;inset:0 0 0 auto;width:40%;display:flex;justify-content:center;align-items:center;background:url('dash3d/hero-town.png') right bottom/auto 88% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 20%);pointer-events:none}
+.faq3-hero-art img{width:clamp(90px,11vw,176px);max-height:90%;object-fit:contain;filter:drop-shadow(0 10px 12px #12513a50)}
+.faq3 .vd3-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}
+.faq3-stat{position:relative;overflow:hidden;isolation:isolate;min-height:90px}
+.faq3-stat::after{content:"";position:absolute;z-index:-1;right:-16px;bottom:-46px;width:46%;height:75px;border-radius:100% 0 0 0;background:#eac25852;box-shadow:0 -10px #f3d88e42;transform:rotate(-12deg)}
+.faq3-stat-published{background:linear-gradient(140deg,#f7fdf6,#dcf2df);border-color:#d5ead6}
+.faq3-stat-published::after{background:#6abc7852;box-shadow:0 -10px #9ed8a642}
+.faq3-stat-draft{background:linear-gradient(140deg,#fffdf5,#fcf1d6)}
+.faq3-stat-inactive{background:linear-gradient(140deg,#fff,#eef0ef);border-color:#e0e3e0}
+.faq3-stat-inactive::after{background:#8d9b9152;box-shadow:0 -10px #c4cbc542}
+.faq3-stat strong{font-size:clamp(26px,2.7vw,38px)}
+.faq3-stat small{font-size:14px}
+.faq3-list-head{padding-bottom:12px;border-bottom:1px solid #e8e9df}
+.faq3-list-actions{display:flex;gap:10px;align-items:center;margin-left:auto}
+.admin-content .faq3 .vd3-list-icon{width:46px;height:46px;border-radius:13px;background:linear-gradient(#0f8460,#05523d);color:#fff;box-shadow:0 4px #b8862a}
+.admin-content .faq3 .vd3-list-icon .icon{color:inherit}
+.faq3 .vd3-tools{gap:10px 24px}
+.faq3 .vd3-tools label{display:grid;gap:4px;color:#775208;font-size:14px;font-weight:700}
+.faq3 .vd3-tools .vd3-filter{flex:0 1 28%;min-width:190px}
+.faq3-preview{display:inline-flex;align-items:center;gap:6px;margin-left:auto;min-height:40px;padding:0 16px;border-radius:12px}
+.faq3-preview .icon{width:16px;height:16px}
+.faq3 .vd3-add{margin-left:0}
+.faq3-q{display:flex;align-items:flex-start;gap:12px;min-width:0}
+.faq3-q b{display:block;color:#0c2e26}
+.faq3-q small{display:block;margin-top:3px;font-size:12px;color:#4b5f58}
+.faq3-ic{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:#e3f1e6;color:#0a6b4f}
+.faq3-ic .icon{width:20px;height:20px}
+.faq3-contact,.admin-content .faq3 .vd3-state{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.faq3-contact{padding:4px 9px;border-radius:999px;background:#edf0ed;color:#4b5f58;font-size:12px;font-weight:700}
+.faq3-contact .icon,.faq3 .vd3-state .icon{width:14px;height:14px}
+.faq3-yes{background:#e6f4e6;color:#0b5a37}
+.admin-content .faq3-table th{background:#f4ebd5;color:#0c2e26}
+.admin-content .faq3-table td{vertical-align:middle}
+.faq3 .faq3-table .vd3-actions{gap:5px}
+.faq3 .faq3-table .vd3-actions .row-action{width:36px;height:36px}
+.faq3 .faq3-table .toggle-off{color:#815300;background:#fff8e6;border-color:#f0d79e}
+.faq3 .faq3-table .remove{color:#ad2f3a;background:#fff7f7;border-color:#edc6c9}
+.faq3-dialog{width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 24px);padding:0;border:1px solid #e2d3a4;border-radius:20px;background:#fffef9;box-shadow:0 24px 60px rgba(5,40,30,.3)}
+.faq3-dialog::backdrop{background:rgba(6,30,24,.45)}
+.faq3-form{padding:20px 22px 22px}
+.faq3-form>label:not(.vd3-switch){display:grid;gap:6px}
+.faq3-form input:not([type=checkbox]),.faq3-form textarea,.faq3-form select{width:100%;min-height:42px;padding:9px 12px;border:1px solid #cfdcd5;border-radius:11px;background:#fff;font:inherit;font-size:14px;color:#0c2e26}
+.faq3-form textarea{resize:vertical;min-height:120px;line-height:1.5}
+.faq3-form [aria-invalid=true]{border-color:#c0392b}
+.faq3-form .field-hint{font-size:12px;font-weight:400;color:#566d65}
+.faq3-form .field-error{font-size:12.5px;font-weight:700;color:#c0392b}
+.faq3-row{display:grid;grid-template-columns:1.4fr 1fr .8fr;gap:12px}
+.faq3-row label{display:grid;gap:6px;margin:0;font-weight:700;color:#153f31;font-size:13px}
+.faq3-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.faq3-dialog-head h2{margin:0;font-size:20px;color:#0c2e26}
+.faq3-close{width:36px;height:36px;border:0;border-radius:10px;background:#eef4ee;font-size:22px;line-height:1;color:#0c2e26;cursor:pointer}
+.faq3-dialog-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:4px}
+.faq3-dialog-foot .btn,.faq3-dialog-foot .btn-outline-green{width:auto!important;min-height:42px;padding:0 20px}
+@media (max-width:1100px){.faq3 .vd3-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){
+    .faq3-hero-art{opacity:.4}
+    .faq3-hero .content-hero-text{max-width:80%}
+    .admin-content .table-scroll .faq3-table{min-width:0}
+    .vd3-table.faq3-table td[data-label=Pertanyaan]{display:block}
+    .vd3-table.faq3-table td[data-label=Pertanyaan]:before{display:none}
+}
+@media (max-width:560px){
+    .faq3-row{grid-template-columns:1fr}
+    .faq3-hero-art{display:none}
+    .faq3-hero .content-hero-text{max-width:none}
+    .faq3 .vd3-stat{padding-inline:10px;gap:8px;min-height:72px}
+    .faq3 .vd3-stat img{width:36px;height:36px}
+    .faq3-list-actions{width:100%;flex-wrap:wrap}
+    .faq3-list-actions>*{flex:1;justify-content:center}
+    .faq3 .vd3-tools .vd3-filter{flex:1 1 100%;min-width:0}
+}

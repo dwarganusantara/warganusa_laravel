@@ -1,0 +1,181 @@
+/* =====================================================================
+   Produk & Demo versi HP & tablet (mengikuti mockup mobile, minim scroll).
+   Dimuat setelah products.css dan responsive.css, hanya di halaman produk.
+   ===================================================================== */
+.pd-m,.header-wa{display:none}
+
+/* ---------- Header: logo, tombol WhatsApp bulat, hamburger ---------- */
+@media (max-width:820px){
+  .page-produk .site-header{height:76px}
+  .page-produk .header-inner{width:100%!important;padding-inline:16px 10px!important;gap:4px}
+  .page-produk .brand small{display:block;font-size:7px;white-space:nowrap}
+  .page-produk .header-wa{display:grid;place-items:center;flex:none;width:44px;height:44px;margin-left:auto;border-radius:50%;background:linear-gradient(180deg,#0b8a5f,#00573f);color:#fff;box-shadow:0 5px 12px #00573f40}
+  .page-produk .header-wa svg{width:25px;height:25px}
+  .page-produk .menu-toggle{width:50px;height:46px;margin-left:8px!important;padding:12px 10px;border:0;background:transparent}
+  .page-produk .menu-toggle span{height:2.5px;margin:6px 0}
+  .page-produk .floating-wa{right:12px;bottom:14px;width:auto;height:44px;padding:0 14px 0 10px;gap:6px;border-radius:999px}
+  .page-produk .floating-wa>span{display:inline;font-size:12px;font-weight:800;line-height:1.05;max-width:44px}
+}
+
+@media (max-width:900px){
+  .page-produk .pd-d,.page-produk .catalog-category-icon,.page-produk .catalog-card-body small,.page-produk .catalog-actions{display:none!important}
+  .page-produk span.pd-m{display:inline}
+
+  /* ---------- Hero: teks kiri, ilustrasi kanan ---------- */
+  .page-produk .catalog-hero{display:block;min-height:0}
+  .page-produk .catalog-hero:before{display:none}
+  .page-produk .catalog-hero:after{background:linear-gradient(90deg,#fffdf8 0,#fffdf8 46%,#fffdf800 60%)}
+  .page-produk .catalog-hero>img{position:absolute;inset:6px 0 4px auto;width:50%;height:auto;max-height:none;object-fit:cover;object-position:88% center;transform:none;mask-image:linear-gradient(90deg,transparent,#000 18%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%)}
+  .page-produk .catalog-hero-inner{min-height:0;align-items:flex-start;padding:16px 16px 18px}
+  .page-produk .catalog-hero-copy{width:60%;max-width:none}
+  .page-produk .catalog-hero-copy h1 .pd-m{white-space:nowrap}
+  .page-produk span.catalog-hero-pill{display:inline-block;padding:4px 12px;border-radius:999px;background:#dff1e7;color:#075243;font-size:clamp(9.5px,2.6vw,13px);font-weight:850;letter-spacing:.06em;text-transform:uppercase}
+  .page-produk .catalog-hero-copy h1{max-width:none;margin:8px 0 5px;font-size:clamp(21px,5.7vw,42px);line-height:1.08;letter-spacing:-.04em}
+  .page-produk .catalog-hero-copy h1 em{display:inline;margin:0}
+  .page-produk .catalog-hero-copy p{font-size:clamp(11.5px,3.1vw,16px)}
+  .page-produk .catalog-hero-copy p:after{width:34px;height:3px;margin-top:8px}
+
+  /* ---------- Cari + filter ---------- */
+  .page-produk .catalog-main{width:calc(100% - 24px)!important;max-width:none;margin-top:0;padding:0 0 10px}
+  .page-produk .catalog-tools{display:block;margin:0 0 10px;padding:0;border:0;background:none;box-shadow:none}
+  .page-produk .catalog-search{height:clamp(44px,11vw,54px);margin-bottom:10px;padding:0 6px 0 16px;border:1.5px solid #e6cf8f;border-radius:999px;background:#fffefb;box-shadow:0 0 0 5px #fbf3df,0 6px 16px #4e3b1914}
+  .page-produk .catalog-search input{font-size:14px}
+  .page-produk span.catalog-search-tune{display:grid;place-items:center;flex:none;width:42px;height:32px;border-left:1px solid #e3dccb;color:#075243}
+  .page-produk .catalog-search-tune .icon{width:20px;height:20px}
+  .page-produk .catalog-filter{gap:8px;margin:0 -12px;padding:4px 12px 6px;overflow-x:auto;scrollbar-width:none}
+  .page-produk .catalog-filter::-webkit-scrollbar{display:none}
+  .page-produk .catalog-filter-button{flex:0 0 auto;min-height:clamp(36px,9.4vw,46px);padding:6px 13px;gap:6px;font-size:clamp(11.5px,3vw,14px)}
+  .page-produk .catalog-filter-button .icon{width:18px;height:18px}
+
+  /* ---------- Judul daftar ---------- */
+  .page-produk .catalog-head{display:flex;align-items:center;gap:12px;margin:6px 4px 8px}
+  .page-produk .catalog-head h2.pd-m{display:block;margin:0;padding-right:12px;border-right:2px solid #d6a12b;font-size:clamp(19px,5.2vw,30px);line-height:1;letter-spacing:-.03em;color:#073f35}
+  .page-produk .catalog-summary{position:static;width:auto;height:auto;min-height:0;margin:0;overflow:visible;clip:auto;font-size:clamp(12px,3.2vw,15px);color:#55665f}
+
+  /* ---------- Grid kartu 2 kolom ---------- */
+  .page-produk .catalog-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:clamp(8px,2.4vw,16px)!important;overflow:visible;margin:0!important;padding:0!important}
+  .page-produk .catalog-grid>*{flex:none!important;max-width:none!important}
+  .page-produk .catalog-card{border-radius:clamp(13px,3.4vw,20px)}
+  .page-produk .catalog-card-media{aspect-ratio:2.25/1}
+  .page-produk .catalog-card-media img{padding:0;object-fit:cover}
+  .page-produk .catalog-card-body{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:7px;min-height:0;padding:clamp(7px,2vw,12px) clamp(8px,2.2vw,14px) clamp(8px,2.2vw,13px)}
+  .page-produk span.catalog-product-icon{display:grid;place-items:center;width:clamp(26px,7vw,40px);height:clamp(26px,7vw,40px);border-radius:9px;background:linear-gradient(145deg,#fff6d6,#f1efdc);color:#087153}
+  .page-produk .catalog-product-icon .icon{width:60%;height:60%}
+  .page-produk .catalog-card-body>div{min-width:0;padding-right:0}
+  .page-produk .catalog-card-body h3{overflow:hidden;font-size:clamp(13px,3.6vw,20px);line-height:1.12;letter-spacing:-.03em;white-space:nowrap;text-overflow:ellipsis}
+  .page-produk .catalog-card-body p{margin-top:1px;overflow:hidden;font-size:clamp(10.5px,2.8vw,14px);line-height:1.25;white-space:nowrap;text-overflow:ellipsis}
+  .page-produk a.catalog-demo-pill{position:absolute;right:clamp(7px,2vw,12px);top:0;z-index:3;display:inline-flex;align-items:center;gap:5px;min-height:clamp(26px,7vw,38px);padding:0 clamp(10px,2.8vw,16px);border:2px solid #fff;border-radius:999px;background:linear-gradient(180deg,#0c8b64,#00563f);color:#fff;font-size:clamp(11px,3vw,14px);font-weight:800;box-shadow:0 5px 12px #075e4633;transform:translateY(-62%)}
+  .page-produk a.catalog-demo-pill .icon{width:15px;height:15px}
+
+  /* ---------- Cara Mencoba Demo: tiga langkah satu baris ---------- */
+  .page-produk .catalog-demo-guide{display:block;margin-top:14px;border:0;background:none;box-shadow:none}
+  .page-produk .catalog-demo-guide>h2{margin:0 0 6px 4px;padding:0;border:0;font-size:clamp(16px,4.4vw,24px);text-align:left}
+  .page-produk .catalog-demo-guide .demo-steps-strip{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;padding:8px 4px!important;border:1px solid #e7e1d6!important;border-radius:16px;background:#fff!important;box-shadow:0 6px 18px #213b3210!important}
+  .page-produk .catalog-demo-guide .demo-steps-strip li{flex-direction:column!important;align-items:center!important;gap:3px!important;padding:2px 6px!important;text-align:center}
+  .page-produk .catalog-demo-guide .demo-steps-strip li+li:before{display:block;left:-3px;top:18px;font-size:22px}
+  .page-produk .catalog-demo-guide .demo-steps-strip li>span{display:none}
+  .page-produk i.demo-step-art{display:grid;place-items:center;flex:none;width:clamp(34px,9vw,52px);height:clamp(34px,9vw,52px);background:url('promo/start-pilih.png') center/contain no-repeat}
+  .page-produk i.demo-step-art-1{border-radius:9px;background:linear-gradient(180deg,#ffe08a,#e2a832);color:#075243;box-shadow:inset 0 0 0 3px #fff3c9,0 4px 8px #9c721b30;transform:scale(.8)}
+  .page-produk i.demo-step-art-1 .icon{width:62%;height:62%}
+  .page-produk i.demo-step-art-2{background-image:url('promo/start-mulai.png')}
+  .page-produk .catalog-demo-guide .demo-steps-strip b{font-size:clamp(11.5px,3.1vw,15px)}
+  .page-produk .catalog-demo-guide .demo-steps-strip small{font-size:clamp(9px,2.4vw,12px);line-height:1.25}
+
+  /* ---------- Bantuan: ikon, teks, tombol dalam satu baris ---------- */
+  .page-produk .demo-help{display:flex!important;align-items:center;gap:clamp(8px,2.4vw,16px);width:calc(100% - 24px)!important;min-height:0;margin:14px auto 12px;padding:clamp(10px,2.8vw,18px) clamp(10px,2.8vw,18px)!important;border-radius:clamp(16px,4.4vw,26px);text-align:left!important}
+  .page-produk .catalog-help-art{display:none}
+  .page-produk span.catalog-help-icon{position:relative;display:block;flex:none;width:clamp(36px,10vw,56px);height:clamp(36px,10vw,56px);padding-right:clamp(8px,2.4vw,14px);border-right:1.5px solid #e2b54c;color:#f2c24f;box-sizing:content-box}
+  .page-produk .catalog-help-icon>.icon{width:100%;height:100%}
+  .page-produk .catalog-help-icon i{position:absolute;right:4px;bottom:-2px;display:grid;place-items:center;width:52%;height:52%;border-radius:50%;background:#f2c24f;color:#075243}
+  .page-produk .catalog-help-icon i .icon{width:66%;height:66%}
+  .page-produk .demo-help-copy{flex:1;min-width:0}
+  .page-produk .demo-help-copy h2{font-size:clamp(16px,4.4vw,28px);line-height:1.1;white-space:nowrap}
+  .page-produk .demo-help-copy p{margin:2px 0 0;font-size:clamp(10.5px,2.8vw,14px)}
+  .page-produk .demo-help-btn{flex:none;width:auto!important;min-width:0!important;min-height:clamp(38px,10vw,52px);padding:0 clamp(10px,3vw,22px);font-size:clamp(12px,3.2vw,16px)}
+  .page-produk .demo-help-btn .icon{width:16px;height:16px}
+
+  /* ---------- Footer: logo | slogan, garis emas ---------- */
+  .page-produk .catalog-footer{margin:0;padding:6px 0 10px;border-bottom:4px solid #d6a12b;background:transparent;color:#2c3d38}
+  .page-produk .catalog-footer-wave,.page-produk .catalog-footer-cta{display:none}
+  .page-produk .catalog-footer-inner{min-height:0;flex-wrap:nowrap;justify-content:center;gap:clamp(12px,4vw,24px);padding:4px 16px}
+  .page-produk .catalog-footer .brand{gap:8px;color:#073f35}
+  .page-produk .catalog-footer .brand-symbol{width:32px;height:34px}
+  .page-produk .catalog-footer .brand strong{width:auto;font-size:12px;color:#073f35}
+  .page-produk .catalog-footer-divider{display:block;width:1px;height:28px;background:#2c3d3866}
+  .page-produk .catalog-footer p{flex:0 1 auto;order:0;font-size:clamp(10px,2.7vw,13px);color:#2c3d38}
+}
+@media (min-width:601px) and (max-width:900px){
+  .page-produk .catalog-card-body{grid-template-columns:auto minmax(0,1fr) auto}
+  .page-produk a.catalog-demo-pill{position:static;transform:none}
+}
+
+/* ===== Mockup mobile v2 (Produk & Demo) ===== */
+@media (max-width:900px){
+  /* Hero memakai teks asli "Temukan / Solusi Digital Anda", tanpa pill */
+  .page-produk .catalog-hero .pd-d{display:inline!important}
+  .page-produk .catalog-hero .pd-m{display:none!important}
+  .page-produk .catalog-hero-inner{padding:20px 18px 18px}
+  .page-produk .catalog-hero-copy{width:54%}
+  .page-produk .catalog-hero-copy h1{margin:0 0 6px;font-size:clamp(28px,8vw,50px);line-height:1.02}
+  .page-produk .catalog-hero-copy h1 em{display:inline}
+  .page-produk .catalog-hero-copy p{font-size:clamp(13px,3.6vw,17px);line-height:1.3}
+  .page-produk .catalog-hero>img{inset:4px -2% 4px auto;width:50%}
+
+  /* Chip kategori tanpa ikon */
+  .page-produk .catalog-filter-button .icon{display:none}
+  .page-produk .catalog-filter-button{padding:6px 18px;font-size:clamp(12.5px,3.4vw,15px)}
+
+  /* Judul daftar: "Jelajahi Produk |" tanpa jumlah */
+  .page-produk .catalog-summary{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important}
+  .page-produk .catalog-head h2.pd-m{font-size:clamp(21px,5.8vw,32px)}
+
+  /* Kartu: tombol Demo sebaris dengan nama (tidak menempel di gambar) */
+  .page-produk .catalog-card-body{grid-template-columns:auto minmax(0,1fr) auto;gap:6px}
+  .page-produk a.catalog-demo-pill{position:static;transform:none;min-height:clamp(26px,7vw,36px);padding:0 clamp(8px,2.2vw,14px);gap:3px;border:0;font-size:clamp(11px,3vw,14px)}
+  .page-produk a.catalog-demo-pill .icon{width:13px;height:13px}
+  .page-produk .catalog-card-body h3{display:-webkit-box;white-space:normal;font-size:clamp(12.5px,3.4vw,20px);line-height:1.1;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+  .page-produk span.catalog-product-icon{width:clamp(24px,6.4vw,38px);height:clamp(24px,6.4vw,38px)}
+
+  /* Bantuan: gambar landmark kiri | teks | tombol */
+  .page-produk .demo-help .pd-d{display:inline!important}
+  .page-produk .demo-help .pd-m,.page-produk span.catalog-help-icon{display:none!important}
+  .page-produk .demo-help{position:relative;overflow:hidden;padding:clamp(10px,2.8vw,18px) clamp(10px,2.8vw,18px) clamp(10px,2.8vw,18px) 34%!important;border:2px solid #d7a12b}
+  .page-produk .catalog-help-art{display:block!important;position:absolute;inset:0 auto 0 0;width:34%;height:100%;object-fit:cover;mask-image:linear-gradient(90deg,#000 70%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 70%,transparent)}
+  .page-produk .demo-help-copy{padding-left:clamp(8px,2.4vw,14px);border-left:1.5px solid #ffffff66}
+  .page-produk .demo-help-copy h2{font-size:clamp(15px,4.4vw,26px);white-space:normal}
+
+  /* Footer hijau bergelombang: logo | slogan | Konsultasi Gratis */
+  .page-produk .catalog-footer{margin:30px 0 0;padding:14px 0 16px;border:0;background:#005742;color:#fff}
+  .page-produk .catalog-footer-wave{display:block!important;top:-26px;height:28px}
+  .page-produk .catalog-footer-inner{gap:clamp(8px,2.4vw,16px);padding:4px 116px 4px 12px;justify-content:flex-start}
+  .page-produk .catalog-footer .brand,.page-produk .catalog-footer .brand strong{color:#fff}
+  .page-produk .catalog-footer .brand strong em{color:#f2c94c}
+  .page-produk .catalog-footer-divider{background:#ffffff66}
+  .page-produk .catalog-footer p{flex:1 1 auto;color:#e1f0e9;font-size:clamp(9.5px,2.6vw,13px);font-style:italic}
+  .page-produk .catalog-footer-cta{display:inline-flex!important;flex:none;min-height:40px;padding:0 10px;gap:5px;border:1px solid #fff;border-radius:999px;font-size:11px;line-height:1.05;max-width:104px;white-space:normal;text-align:left}
+  .page-produk .catalog-footer-cta .icon{width:18px;height:18px;flex:none}
+}
+@media (max-width:900px){
+  .page-produk .catalog-hero-copy{width:62%}
+  .page-produk .catalog-hero-copy h1{font-size:clamp(26px,7.3vw,48px)}
+  .page-produk .catalog-hero-copy h1 em{white-space:nowrap}
+  .page-produk a.catalog-demo-pill{min-height:clamp(24px,6.4vw,34px);padding:0 clamp(7px,1.8vw,14px);font-size:clamp(10.5px,2.8vw,14px)}
+  .page-produk a.catalog-demo-pill .icon{width:12px;height:12px}
+  .page-produk span.catalog-product-icon{width:clamp(22px,5.8vw,36px);height:clamp(22px,5.8vw,36px)}
+  .page-produk .catalog-card-body{gap:5px;padding-inline:clamp(6px,1.8vw,12px)}
+  .page-produk .catalog-card-body p{font-size:clamp(10px,2.6vw,14px)}
+  .page-produk .demo-help{padding-left:29%!important;gap:clamp(6px,2vw,14px)}
+  .page-produk .catalog-help-art{width:29%}
+  .page-produk .demo-help-copy{flex:1 1 0;min-width:0}
+  .page-produk .demo-help-copy h2{font-size:clamp(14px,4vw,26px);line-height:1.08}
+  .page-produk .demo-help-copy p{font-size:clamp(10px,2.6vw,14px);line-height:1.3}
+  .page-produk .demo-help-btn{padding:0 clamp(8px,2.4vw,20px)!important;gap:4px;font-size:clamp(11px,3vw,16px)!important;white-space:nowrap}
+  .page-produk .catalog-footer .brand small{display:none!important}
+  .page-produk .catalog-footer .brand-symbol{width:30px;height:32px}
+  .page-produk .catalog-footer .brand strong{font-size:11.5px;line-height:1.05}
+  .page-produk .catalog-footer-inner{gap:8px;padding:2px 112px 2px 12px}
+  .page-produk .catalog-footer p{max-width:150px;font-size:clamp(9.5px,2.5vw,13px);line-height:1.3}
+  .page-produk .catalog-footer-cta{display:none!important}
+}
+@media (min-width:480px) and (max-width:900px){.page-produk .catalog-footer-cta{display:inline-flex!important}}
+@media (max-width:900px){.page-produk .catalog-hero-copy{width:58%}.page-produk .catalog-hero-copy h1{font-size:clamp(24px,6.9vw,46px)}.page-produk .catalog-hero-copy h1 em{white-space:normal}}

@@ -1,0 +1,129 @@
+/* Halaman myVets: komposisi tablet dan mobile mengikuti mockup produk. */
+.page-klinik-hewan .myvets-nav-link{display:none}
+
+@media (min-width:601px) and (max-width:1100px){
+  .page-klinik-hewan .site-header{height:88px;border-radius:0 0 28px 28px}
+  .page-klinik-hewan .header-inner{width:calc(100% - 42px);gap:20px}
+  .page-klinik-hewan .brand{gap:9px}
+  .page-klinik-hewan .brand .brand-symbol{width:62px;height:62px}
+  .page-klinik-hewan .brand strong{width:190px;font-size:20px}
+  .page-klinik-hewan .brand small{font-size:7px}
+  .page-klinik-hewan .header-inner nav{display:flex;position:static;flex:1;justify-content:flex-end;gap:20px;padding:0;border:0;background:transparent;box-shadow:none}
+  .page-klinik-hewan .header-inner nav>:not(.myvets-nav-link){display:none}
+  .page-klinik-hewan .header-inner nav .myvets-nav-link{display:block}
+  .page-klinik-hewan .header-inner nav .nav-link{padding:10px 5px;border-radius:0;background:transparent;color:#073c43;font-size:13px;box-shadow:none}
+  .page-klinik-hewan .header-inner nav .nav-link.active{border-bottom:3px solid #d49b22}
+  .page-klinik-hewan .menu-toggle,.page-klinik-hewan .header-consult{display:none}
+
+  .page-klinik-hewan .hero-product-media{position:relative;display:block;min-height:650px;background:linear-gradient(110deg,#fffaf2 0,#fffaf2 42%,#f6eedf 100%)!important}
+  .page-klinik-hewan .hero-product-media .hero-inner{position:relative;min-height:650px;padding:42px 32px 205px;align-items:flex-start}
+  .page-klinik-hewan .hero-product-media .hero-copy{width:43%;max-width:430px;position:static}
+  .page-klinik-hewan .hero-product-media .hero-copy>*{position:relative;z-index:3}
+  .page-klinik-hewan .hero-product-media .hero-art{position:absolute;inset:0 0 auto auto;width:65%;height:465px;aspect-ratio:auto;z-index:0;opacity:1;mask-image:linear-gradient(90deg,transparent 0,#000 15%),linear-gradient(0deg,transparent 0,#000 12%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 15%)}
+  .page-klinik-hewan .hero-product-media .hero-art.art-custom>img{object-position:48% center}
+  .page-klinik-hewan .hero-product-media .hero-light{display:block;z-index:1;background:linear-gradient(90deg,#fffaf2 0,#fffaf2f5 31%,#fffaf277 42%,transparent 56%)}
+  .page-klinik-hewan .hero-copy .eyebrow-pill{padding:5px 16px;background:#def0e3;font-size:11px;letter-spacing:.2em;white-space:nowrap}
+  .page-klinik-hewan .hero-copy h1{margin:15px 0 12px;font-size:58px;line-height:.9;color:#005448}
+  .page-klinik-hewan .hero-copy h1 em{display:none}
+  .page-klinik-hewan .hero-copy h2{max-width:390px;margin:0 0 16px;font-size:25px;line-height:1.18;color:#07594d}
+  .page-klinik-hewan .hero-copy>p{max-width:360px;font-size:14px;line-height:1.45;color:#173e45}
+  .page-klinik-hewan .hero-copy .actions{margin-top:20px;flex-wrap:nowrap;gap:10px}
+  .page-klinik-hewan .hero-copy .actions .btn{min-height:43px;padding:9px 17px;font-size:12px;white-space:nowrap}
+  .page-klinik-hewan .hero-copy .actions .btn:first-child{order:0}
+
+  .page-klinik-hewan .hero-copy .check-list{position:absolute;z-index:4;left:32px;right:32px;bottom:25px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0}
+  .page-klinik-hewan .hero-copy .check-list li{display:flex;align-items:center;gap:15px;min-height:67px;margin:0;padding:11px 19px;border:1px solid #eadfcd;border-radius:16px;background:#fffdf9eF;box-shadow:0 7px 16px #5f45151c;color:#064c43;font-size:15px;font-weight:800}
+  .page-klinik-hewan .hero-copy .check-list .icon{width:38px;height:38px;padding:8px;border:0;border-radius:11px;background:#e0f5e8;color:#07945f;stroke-width:2;flex:none}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(2) .icon,.page-klinik-hewan .hero-copy .check-list li:nth-child(6) .icon{background:#e4f0ff;color:#2479db}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(3) .icon{background:#ffe7ef;color:#e64279}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(4) .icon{background:#fff0d6;color:#e29018}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(5) .icon{background:#eee6ff;color:#8352d3}
+
+  .page-klinik-hewan .closing{min-height:126px;margin-top:0;padding:25px 0 0;background:linear-gradient(115deg,#00604e,#00483e)!important}
+  .page-klinik-hewan .closing-wave{top:-31px;height:32px}
+  .page-klinik-hewan .closing-art,.page-klinik-hewan .closing-contact,.page-klinik-hewan .footer-bottom{display:none}
+  .page-klinik-hewan .closing-inner{display:grid;grid-template-columns:1fr auto;min-height:92px;padding:0 42px 22px;gap:28px}
+  .page-klinik-hewan .closing-copy .eyebrow,.page-klinik-hewan .closing-copy p{display:none}
+  .page-klinik-hewan .closing-copy h2{margin:0;font-size:0;white-space:nowrap}
+  .page-klinik-hewan .closing-copy h2:after{content:"🐾 Perawatan lebih mudah";font-size:28px;color:#fff;letter-spacing:-.04em}
+  .page-klinik-hewan .closing-inner>.btn{min-width:285px;min-height:54px;padding:12px 25px;background:linear-gradient(180deg,#ffdc71,#e8ad2b);color:#064b42;font-size:14px;font-weight:800}
+  .page-klinik-hewan .closing-inner>.btn small{display:none}
+  .page-klinik-hewan .floating-wa{display:none}
+}
+
+@media (min-width:601px) and (max-width:760px){
+  .page-klinik-hewan .header-inner{width:calc(100% - 28px);gap:10px}
+  .page-klinik-hewan .brand .brand-symbol{width:54px;height:54px}
+  .page-klinik-hewan .brand strong{width:160px;font-size:17px}
+  .page-klinik-hewan .header-inner nav{gap:10px}
+  .page-klinik-hewan .header-inner nav .nav-link{font-size:11px}
+  .page-klinik-hewan .hero-product-media .hero-inner{padding-inline:22px}
+  .page-klinik-hewan .hero-product-media .hero-copy{width:46%}
+  .page-klinik-hewan .hero-copy h1{font-size:49px}
+  .page-klinik-hewan .hero-copy h2{font-size:21px}
+  .page-klinik-hewan .hero-copy>p{font-size:12px}
+  .page-klinik-hewan .hero-copy .check-list{left:22px;right:22px}
+  .page-klinik-hewan .hero-copy .check-list li{padding-inline:12px;font-size:13px}
+}
+
+@media (max-width:600px){
+  .page-klinik-hewan{background:#fffaf2}
+  .page-klinik-hewan .site-header{height:76px;border-radius:0 0 24px 24px}
+  .page-klinik-hewan .header-inner{width:calc(100% - 24px)}
+  .page-klinik-hewan .brand{gap:6px}
+  .page-klinik-hewan .brand .brand-symbol{width:48px;height:50px}
+  .page-klinik-hewan .brand strong{width:158px;font-size:17px}
+  .page-klinik-hewan .brand small{font-size:5.5px;margin-top:3px}
+  .page-klinik-hewan .menu-toggle{width:45px;height:45px;border-color:#e5ddce;border-radius:13px;background:#fffdf9}
+  .page-klinik-hewan .menu-toggle span{height:3px;margin:5px 0;background:#07564b}
+  .page-klinik-hewan .header-inner nav{top:76px}
+  .page-klinik-hewan .header-inner nav>:not(.myvets-nav-link){display:none}
+  .page-klinik-hewan .header-inner nav .myvets-nav-link{display:block}
+
+  .page-klinik-hewan .hero-product-media{display:flex;flex-direction:column;min-height:0;padding:0 0 18px;background:radial-gradient(circle at 80% 25%,#fff2cc 0,transparent 30%),#fffaf2!important}
+  .page-klinik-hewan .hero-product-media .hero-inner,.page-klinik-hewan .hero-product-media .hero-copy{display:contents}
+  .page-klinik-hewan .hero-product-media .hero-light{display:none}
+  .page-klinik-hewan .hero-copy>.eyebrow{order:1;align-self:flex-start;margin:24px 18px 0;padding:4px 13px;background:#def0e3;font-size:9px;letter-spacing:.18em}
+  .page-klinik-hewan .hero-copy h1{order:2;margin:10px 18px 0;font-size:47px;line-height:.91;letter-spacing:-.06em;color:#005448}
+  .page-klinik-hewan .hero-copy h1 em{display:none}
+  .page-klinik-hewan .hero-copy h2{order:3;margin:9px 18px 0;max-width:330px;font-size:20px;line-height:1.18;color:#07594d}
+  .page-klinik-hewan .hero-copy>p{order:4;margin:10px 18px 0;max-width:345px;font-size:11.5px;line-height:1.42;color:#183e44}
+  .page-klinik-hewan .hero-product-media .hero-art{order:5;position:relative;inset:auto;width:100%;height:auto;aspect-ratio:1010/624;margin:8px 0 0;opacity:1;mask-image:linear-gradient(0deg,#000 90%,transparent);-webkit-mask-image:linear-gradient(0deg,#000 90%,transparent)}
+  .page-klinik-hewan .hero-product-media .hero-art.art-custom>img{object-fit:cover;object-position:center}
+
+  .page-klinik-hewan .hero-copy .check-list{order:6;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:5px 16px 0;padding:0}
+  .page-klinik-hewan .hero-copy .check-list li{display:flex;align-items:center;gap:9px;min-height:47px;margin:0;padding:7px 10px;border:1px solid #eadfcd;border-radius:12px;background:#fffdf9;box-shadow:0 5px 11px #5f451514;color:#064c43;font-size:11px;font-weight:800}
+  .page-klinik-hewan .hero-copy .check-list .icon{width:31px;height:31px;padding:6px;border:0;border-radius:9px;background:#e0f5e8;color:#07945f;stroke-width:2;flex:none}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(2) .icon,.page-klinik-hewan .hero-copy .check-list li:nth-child(6) .icon{background:#e4f0ff;color:#2479db}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(3) .icon{background:#ffe7ef;color:#e64279}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(4) .icon{background:#fff0d6;color:#e29018}
+  .page-klinik-hewan .hero-copy .check-list li:nth-child(5) .icon{background:#eee6ff;color:#8352d3}
+  .page-klinik-hewan .hero-copy .actions{order:7;display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 16px 0}
+  .page-klinik-hewan .hero-copy .actions .btn{min-width:0;min-height:43px;padding:9px 10px;font-size:11px;white-space:nowrap}
+  .page-klinik-hewan .hero-copy .actions .btn:last-child .icon{display:none}
+
+  .page-klinik-hewan .closing{min-height:112px;margin-top:0;padding:25px 0 0;background:linear-gradient(115deg,#00604e,#00483e)!important}
+  .page-klinik-hewan .closing-wave{top:-24px;height:25px}
+  .page-klinik-hewan .closing-art,.page-klinik-hewan .closing-contact,.page-klinik-hewan .footer-bottom{display:none}
+  .page-klinik-hewan .closing-inner{display:flex;min-height:85px;padding:0 16px 16px;gap:10px;align-items:center}
+  .page-klinik-hewan .closing-copy{max-width:none;width:100%}
+  .page-klinik-hewan .closing-copy .eyebrow,.page-klinik-hewan .closing-copy p{display:none}
+  .page-klinik-hewan .closing-copy h2{margin:0;text-align:center;font-size:0}
+  .page-klinik-hewan .closing-copy h2:after{content:"🐾 Perawatan lebih mudah";font-size:20px;color:#fff;letter-spacing:-.04em}
+  .page-klinik-hewan .closing-inner>.btn{align-self:stretch;width:100%;min-height:43px;padding:9px 14px;background:linear-gradient(180deg,#ffdc71,#e8ad2b);color:#064b42;font-size:11px;font-weight:800}
+  .page-klinik-hewan .closing-inner>.btn small,.page-klinik-hewan .closing-inner>.btn>.icon:last-child{display:none}
+  .page-klinik-hewan .floating-wa{display:none}
+}
+
+@media(max-width:370px){
+  .page-klinik-hewan .brand strong{width:140px;font-size:15px}
+  .page-klinik-hewan .hero-copy h1{font-size:42px}
+  .page-klinik-hewan .hero-copy h2{font-size:18px}
+  .page-klinik-hewan .hero-copy .check-list li{font-size:10px}
+}
+
+/* Judul penutup HP/tablet hanya "🐾 Perawatan lebih mudah": sembunyikan teks/aksen asli di dalam h2. */
+@media (max-width:1100px){.page-klinik-hewan .closing-copy h2>*{display:none}}
+@media (max-width:1100px){.page-klinik-hewan .closing-copy h2{font-size:0!important;line-height:0}.page-klinik-hewan .closing-copy h2:after{line-height:1.2}}
+@media (min-width:601px) and (max-width:1100px){.page-klinik-hewan .closing-copy h2:after{font-size:28px!important}}
+@media (max-width:600px){.page-klinik-hewan .closing-copy h2:after{font-size:20px!important}}

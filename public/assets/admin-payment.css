@@ -1,0 +1,54 @@
+/* Admin → Rekening Pembayaran (desain 2026-11) */
+.ap-hero{display:grid;gap:18px;margin:16px 0 18px}
+.ap-hero-banner{position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:center;min-height:182px;padding:22px clamp(18px,3vw,44px)}
+.ap-hero-heading{display:flex;gap:22px;align-items:flex-start;max-width:calc(100% - min(32%,370px))}
+.ap-hero-icon{display:grid;place-items:center;flex:none;width:74px;height:74px;border-radius:20px}
+.ap-hero-icon .icon{width:38px;height:38px}
+.ap-eyebrow{display:block;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
+.ap-hero h1{margin:6px 0 8px;font-size:clamp(34px,3vw,48px);line-height:1.08;font-weight:900;color:var(--ink);letter-spacing:-.03em}
+.ap-hero p{margin:0;font-size:clamp(15px,1.2vw,19px);line-height:1.5;color:var(--muted)}
+.ap-hero-line{display:block;width:84px;height:5px;margin-top:16px;border-radius:5px;background:linear-gradient(90deg,var(--g) 55%,var(--gold))}
+.ap-hero-art{position:absolute;z-index:-1;pointer-events:none;right:0;top:50%;transform:translateY(-50%);width:min(34%,390px);height:182px;background:radial-gradient(ellipse at 50% 82%,#d9a53624,transparent 66%)}
+.ap-art-bank{position:absolute;left:35%;top:35%;width:48%;height:46%;display:flex;justify-content:space-evenly;padding:0 6%;background:linear-gradient(90deg,#bf791f,#f8cf7b 48%,#e2a647);border-block:8px solid #ffdaa0;border-radius:3px;box-shadow:0 8px 12px #985d293d}
+.ap-art-bank::before{content:"";position:absolute;inset:auto -4% 100%;height:70%;background:linear-gradient(150deg,#f7d28e,#efac41 50%,#ffe7b0);clip-path:polygon(50% 0,100% 76%,100% 100%,0 100%,0 76%)}
+.ap-art-bank::after{content:"";position:absolute;inset:100% -6% auto;height:12px;border-radius:4px;background:linear-gradient(#ffebb9,#e8a34c)}
+.ap-art-bank i{width:16%;background:linear-gradient(90deg,#ecb86d,#fff1c6 45%,#de9d46);border-radius:4px;box-shadow:3px 0 6px #8c541c42}
+.ap-art-leaf{position:absolute;bottom:22%;width:27%;height:33%;border-radius:100% 0;background:linear-gradient(145deg,#c1d76b,#228052);box-shadow:inset 0 -6px 12px #095c4e30}
+.ap-art-leaf-left{left:19%;transform:rotate(-77deg)}
+.ap-art-leaf-right{right:7%;transform:rotate(-10deg)}
+.ap-art-card{position:absolute;left:22%;bottom:13%;width:38%;height:36%;border-radius:11px;background:var(--d3-green-gradient);box-shadow:0 8px 14px #006a4b48,inset 0 1px 1px #ffffff88}
+.ap-art-card::before{content:"";position:absolute;left:12%;top:21%;width:24%;height:17%;border-radius:4px;background:#ffe1a0;box-shadow:0 24px 0 -3px #ffdd90}
+.ap-art-check{position:absolute;left:50%;bottom:10%;width:48px;height:48px;display:grid;place-items:center;border:3px solid #ffdd75;border-radius:50%;color:#fff;background:linear-gradient(145deg,#ffda6b,#df931b);box-shadow:0 4px 8px #98611155}
+.ap-art-check .icon{width:28px;height:28px;stroke-width:3}
+.ap-stats{width:min(100%,390px)}
+.ap-stat{position:relative;display:flex;align-items:center;gap:16px;min-height:92px;padding:16px 18px}
+.ap-stat small{display:block;font-size:13px;line-height:1.3;color:var(--muted)}
+.ap-stat b{display:block;margin-top:4px;padding-right:34px;font-size:20px;font-weight:800;color:var(--ink);overflow-wrap:anywhere}
+.ap-stat>div{min-width:0}
+.ap-stat-ic{flex:none;width:50px;height:50px;border-radius:14px;display:grid;place-items:center}.ap-stat-ic .icon{width:28px;height:28px}
+.ap-stat-ok{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#1f9a5f;color:#fff}.ap-stat-ok .icon{width:16px;height:16px;stroke-width:3}
+.ap-panel{position:relative;overflow:hidden;margin:0 0 24px;padding:22px 26px 26px}
+.ap-panel>*{position:relative;z-index:1}
+.ap-panel-deco{padding:22px clamp(18px,2vw,30px) 28px}
+.ap-panel-deco .ap-panel-head{margin-bottom:clamp(22px,3vw,36px)}
+.ap-panel-deco .ap-head-ic{width:64px;height:64px;border-radius:16px}
+.ap-panel-deco .ap-panel-head h2{font-size:clamp(20px,2vw,28px);letter-spacing:-.02em}
+.ap-panel-deco .ap-panel-head p{font-size:clamp(14px,1.2vw,18px)}
+.ap-panel-deco .ap-btn{min-height:54px;margin-top:28px}
+.ap-panel-head{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.ap-head-ic{flex:none;width:50px;height:50px;border-radius:14px;display:grid;place-items:center}.ap-head-ic .icon{width:28px;height:28px}
+.ap-panel-head h2{margin:0;font-size:22px;font-weight:800;color:var(--ink)}
+.ap-panel-head p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.ap-bank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px}
+.ap-field{display:block}.ap-field>span:first-child{display:block;margin-bottom:8px;font-size:14px;font-weight:700;color:#1d2d26}
+.ap-input{position:relative;display:block}
+.ap-input .icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:var(--g);pointer-events:none}
+.admin-content .ap-input input:not([type]){width:100%;min-height:54px;margin:0;padding:12px 14px 12px 50px;border:1.5px solid var(--border);border-radius:12px;background:linear-gradient(180deg,#fff,#f3f6ef);font:inherit;font-size:16px;color:var(--ink)}
+.admin-content .ap-input input:not([type]):focus{outline:3px solid var(--brand-soft);border-color:var(--g);background:#fff}
+.ap-btn{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:13px 26px;border:0;border-radius:12px;background:var(--d3-green-gradient);color:#fff;font:inherit;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 8px 18px rgba(13,90,44,.25)}
+.ap-btn .icon{width:22px;height:22px}.ap-btn:hover{filter:brightness(1.06)}.ap-btn:disabled{cursor:wait;opacity:.72}
+@media(max-width:1050px){.ap-hero-heading{max-width:none}.ap-hero-art{display:none}}
+@media(max-width:980px){.ap-bank-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.ap-hero-banner{min-height:0}.ap-hero-heading{gap:12px}.ap-hero-icon{width:48px;height:48px;border-radius:13px}.ap-hero-icon .icon{width:27px;height:27px}.ap-hero h1{font-size:30px}.ap-bank-grid{grid-template-columns:1fr}.ap-panel{padding:18px 16px 20px}.ap-btn{width:100%;justify-content:center}.ap-panel-head h2{font-size:19px}.ap-panel-deco .ap-head-ic{width:46px;height:46px}}
+
+.ap-panel .ap-btn{font-size:16px!important;font-weight:800!important}

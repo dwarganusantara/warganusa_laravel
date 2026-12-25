@@ -1,0 +1,16 @@
+Options -Indexes -MultiViews
+<IfModule php_module>
+    php_value upload_max_filesize 50M
+    php_value post_max_size 55M
+</IfModule>
+RewriteEngine On
+
+# Normalize the dotted Windows directory alias for the homepage.
+RewriteCond %{REQUEST_URI} ^/COMPRO_DWN\.(/)?$ [NC]
+RewriteRule ^ /COMPRO_DWN/ [R=302,END]
+
+# Apache serves the project through the public front controller at /COMPRO_DWN.
+RewriteRule "(^|/)\." - [R=404,L]
+RewriteRule ^(?:assets|storage/(?:media|videos))/.*\.(?:avif|css|gif|ico|jpe?g|js|mjs|mp4|png|svg|webm|webp|woff2?|ttf|otf)$ public/$0 [END,NC]
+RewriteRule ^(?:favicon\.ico|robots\.txt)$ public/$0 [END]
+RewriteRule ^ index.php [END]

@@ -1,0 +1,122 @@
+/* Invoice pelanggan, hanya layar HP. Aturan cetak memakai commerce.css. */
+@media screen and (max-width:767px){
+    body.invoice-page{
+        background:radial-gradient(ellipse at 110% 0%,#d9eecf 0%,#fff0cb 16%,transparent 36%),#f8faf7;
+    }
+    .invoice-page .inv-shell{padding:8px clamp(8px,2.4vw,18px) 12px}
+    .invoice-page .inv-shell::before{display:none}
+    .invoice-page .inv-top{
+        justify-content:space-between;gap:10px;padding:2px 5px 5px;
+        border:0;border-radius:0;background:none;box-shadow:none;
+    }
+    .invoice-page .inv-brand{min-width:0;gap:6px;padding:0}
+    .invoice-page .inv-brand img{width:clamp(47px,10vw,74px);flex:none}
+    .invoice-page .inv-brand b{font-size:clamp(14px,3.8vw,23px);line-height:1.1}
+    .invoice-page .inv-brand small{display:block;font-size:clamp(10px,2.45vw,13px);line-height:1.2;margin-top:2px}
+    .invoice-page .inv-secure{display:none}
+    .invoice-page .inv-mobile-help[hidden]{
+        display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:none;
+        min-height:44px;padding:6px 10px;border:1px solid #fff;border-radius:999px;
+        background:#e5f2e3;color:#0e4d32;font-size:12px;font-weight:800;text-decoration:none;
+        box-shadow:0 3px 10px #23422e14;
+    }
+    .invoice-page .inv-mobile-help .icon{width:17px;height:17px}
+    .invoice-page .inv-stage{display:block;margin-top:6px}
+    .invoice-page .inv-stage>.co-side{display:none}
+    .invoice-page .inv-card{padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+    .invoice-page .inv-head{
+        display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;
+        gap:8px;padding:10px 9px;border:1px solid #e7ebe7;border-radius:16px;background:#fff;
+        box-shadow:0 4px 12px #23422e10;
+    }
+    .invoice-page .inv-clip{
+        display:flex;width:clamp(31px,9.5vw,61px);height:clamp(39px,12vw,74px);
+        margin:0 4px 0 0;padding:10px 5px 0;gap:5px;border-radius:8px;transform:rotate(-7deg);
+    }
+    .invoice-page .inv-clip::before{left:28%;top:-4px;width:46%;height:9px}
+    .invoice-page .inv-clip i{margin-left:7px;height:6px}
+    .invoice-page .inv-clip i::before{left:-7px;top:0;width:5px;height:6px;box-shadow:none}
+    .invoice-page .inv-clip em{right:-6px;bottom:-4px;width:22px;height:22px;border-width:2px}
+    .invoice-page .inv-clip em .icon{width:13px;height:13px}
+    .invoice-page .inv-id>span{font-size:0}
+    .invoice-page .inv-id>span::after{content:"Invoice";font-size:11px}
+    .invoice-page .inv-id h1{
+        margin:1px 0 3px;font-size:clamp(14px,3.65vw,24px);line-height:1.1;
+        letter-spacing:-.015em;white-space:normal;overflow-wrap:anywhere;
+    }
+    .invoice-page .inv-id p{gap:4px;font-size:clamp(10px,2.55vw,14px);line-height:1.28;overflow-wrap:anywhere}
+    .invoice-page .inv-id p .icon{width:13px;height:13px}
+    .invoice-page .inv-status{
+        align-self:center;gap:4px;max-width:clamp(81px,25vw,150px);
+        margin:0;padding:5px 6px;border-radius:10px;font-size:clamp(10px,2.55vw,14px);
+        line-height:1.18;white-space:normal;
+    }
+    .invoice-page .inv-status .icon{width:15px;height:15px}
+    .invoice-page .inv-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:7px;margin-top:8px}
+    .invoice-page .inv-box{min-width:0;border-radius:13px;background:#fff}
+    .invoice-page .inv-box h2{gap:5px;padding:6px 8px;font-size:clamp(12px,3vw,17px);line-height:1.2}
+    .invoice-page .inv-box h2 .icon{width:16px;height:16px}
+    .invoice-page .inv-bill{gap:3px;padding:7px 8px}
+    .invoice-page .inv-bill li{gap:5px;align-items:flex-start;font-size:clamp(11px,2.75vw,14px);line-height:1.35}
+    .invoice-page .inv-bill li:first-child .icon{display:none}
+    .invoice-page .inv-bill .icon{width:13px;height:13px;margin-top:1px}
+    .invoice-page .inv-bill b,.invoice-page .inv-service b{font-size:clamp(13px,3.2vw,19px);line-height:1.2}
+    .invoice-page .inv-service{gap:6px;align-items:flex-start;padding:7px 8px;overflow-wrap:anywhere}
+    .invoice-page .inv-service small{font-size:clamp(11px,2.7vw,14px);line-height:1.3}
+    .invoice-page .inv-service .co-prod-ic{width:clamp(24px,7vw,44px);height:clamp(24px,7vw,44px);border-radius:8px}
+    .invoice-page .inv-service .co-prod-ic .icon{width:58%;height:58%}
+    .invoice-page .inv-total{
+        grid-template-columns:auto minmax(0,1fr) auto;gap:7px;margin-top:9px;padding:9px 10px;border-radius:13px;
+        background:linear-gradient(105deg,#087d46,#03432c);box-shadow:0 5px 12px #23422e21;
+    }
+    .invoice-page .inv-wallet .icon:not(.inv-wallet-print){width:clamp(25px,7vw,45px);height:clamp(25px,7vw,45px)}
+    .invoice-page .inv-total b{font-size:clamp(13px,3.55vw,20px);line-height:1.2}
+    .invoice-page .inv-total small{margin-top:3px;font-size:clamp(10px,2.5vw,14px);line-height:1.25}
+    .invoice-page .inv-total strong{
+        grid-column:auto;padding-left:7px;border-left:1px solid #ffffff60;
+        font-size:clamp(18px,5.5vw,33px);white-space:normal;text-align:right;
+    }
+    .invoice-page .inv-total strong::after,.invoice-page .inv-btn-pay::before{display:none}
+    .invoice-page .inv-note{
+        align-items:flex-start;gap:7px;margin:8px 0;padding:7px 9px;border-radius:11px;
+        background:#fff5de;font-size:clamp(11px,2.75vw,14px);line-height:1.35;
+    }
+    .invoice-page .inv-note .icon{width:17px;height:17px}
+    .invoice-page .inv-bank{
+        display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr) auto;gap:7px;
+        margin-top:8px;padding:8px;border:1px solid #dbe5dd;border-radius:13px;background:#fff;
+    }
+    .invoice-page .inv-bank-name{
+        flex-direction:column;align-items:center;gap:2px;max-width:clamp(42px,15vw,100px);
+        padding-right:6px;border-right:1px solid #dfe6e1;overflow-wrap:anywhere;
+    }
+    .invoice-page .inv-bank-name .icon{width:20px;height:20px}
+    .invoice-page .inv-bank-name b{font-size:clamp(13px,3.5vw,24px);line-height:1.1;text-align:center}
+    .invoice-page .inv-bank-acc span{font-size:clamp(9px,2.25vw,12px);letter-spacing:.045em;line-height:1.2}
+    .invoice-page .inv-bank-acc strong{font-size:clamp(17px,4.65vw,29px);overflow-wrap:anywhere}
+    .invoice-page .inv-bank-acc b{font-size:clamp(11px,2.8vw,15px);line-height:1.25;overflow-wrap:anywhere}
+    .invoice-page .inv-copy{
+        grid-column:auto;justify-self:end;gap:3px;min-height:44px;padding:6px;
+        border-radius:9px;font-size:clamp(11px,2.6vw,14px);white-space:normal;
+    }
+    .invoice-page .inv-copy .icon{width:16px;height:16px}
+    .invoice-page .inv-copy span{display:none}
+    .invoice-page .inv-copy::after{content:"Salin"}
+    .invoice-page .inv-copy[data-copy-result]::after{content:attr(data-copy-result)}
+    .invoice-page .inv-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:9px}
+    .invoice-page .inv-btn{min-height:44px;gap:5px;padding:7px 5px;border-radius:11px;font-size:clamp(11px,2.8vw,16px);line-height:1.22;white-space:normal;text-align:center}
+    .invoice-page .inv-btn .icon{width:17px;height:17px}
+    .invoice-page .inv-btn-pay,.invoice-page .inv-btn-receipt{grid-column:1/-1;min-height:46px}
+    .invoice-page .inv-btn-pay{background:linear-gradient(#c65308,#b53a00);font-size:clamp(13px,3.45vw,19px)}
+    .invoice-page .inv-btn-line{border-width:1px}
+    .invoice-page .inv-history,.invoice-page .inv-card>.commerce-alert{margin:8px 0 0;padding:7px 9px;font-size:12px}
+    .invoice-page .inv-card>.commerce-alert{margin:0 0 8px}
+    .invoice-page .inv-history p{flex-wrap:wrap;margin:5px 0}
+    .invoice-page .inv-paid{gap:8px;margin:8px 0 0;padding:8px;border-width:1px;border-radius:13px;flex-wrap:nowrap}
+    .invoice-page .inv-paid b{padding:0;font-size:14px}
+    .invoice-page .inv-paid span{font-size:12px}
+    .invoice-page .inv-paid-ic{width:28px;height:28px}
+    .invoice-page .inv-paid-ic .icon{width:17px;height:17px;color:#fff}
+    .invoice-page .inv-paid-stamp{display:none}
+    .checkout-page.invoice-page .commerce-foot{padding:4px 10px 10px;font-size:11px}
+}

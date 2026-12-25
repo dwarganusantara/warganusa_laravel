@@ -1,0 +1,409 @@
+.page-harga .premium-hero,
+.page-harga .premium-hero .hero-inner{min-height:clamp(230px,18vw,280px)}
+.page-harga .hero-inner{padding:24px 40px 30px}
+.page-harga .hero-copy{width:48%;max-width:600px}
+.page-harga .hero-copy .eyebrow-pill{padding:6px 16px;border-radius:40px;background:#e2f4ea;color:var(--deep);font-size:13px;letter-spacing:.06em}
+.page-harga .hero-copy h1{margin:12px 0 10px;font-size:clamp(34px,3.6vw,52px);line-height:1.02;letter-spacing:-.045em}
+.page-harga .hero-copy p{max-width:470px;font-size:clamp(14px,1.2vw,17px);line-height:1.45;color:var(--ink)}
+.page-harga .hero-copy:after{content:"";display:block;width:min(130px,40%);height:16px;margin-top:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 130 16'%3E%3Cpath d='M0 8h52M78 8h52' stroke='%23d39b30' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpath d='M65 2l6 6-6 6-6-6z' fill='%23fff' stroke='%23d39b30' stroke-width='2.2'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.premium.page-harga .premium-hero .hero-art.hero-art{inset:auto 0 0 auto;width:min(48%,659px);height:auto;aspect-ratio:659/226;border-radius:0;transform:none;opacity:1;mask-image:linear-gradient(90deg,transparent 0,#000 16%),linear-gradient(180deg,transparent 0,#000 12%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%),linear-gradient(180deg,transparent 0,#000 12%);mask-composite:intersect;-webkit-mask-composite:source-in}
+.page-harga .hero-art>img{left:0;top:0;width:100%;height:100%;min-height:0;transform:none;object-fit:cover}
+.page-harga .hero-light{background:linear-gradient(90deg,var(--cream) 0,var(--cream) 40%,color-mix(in srgb,var(--cream) 70%,transparent) 48%,transparent 58%)}
+
+.pricing-page{width:min(1280px,calc(100% - 48px));padding-top:22px}
+.price-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:20px}
+.price-plan{position:relative;display:flex;flex-direction:column;border:3px solid #fff;border-radius:24px;box-shadow:0 12px 30px #163c3414}
+.price-plan-csr{background:linear-gradient(160deg,#eef8f1,#f8fcf9 55%,#e9f5ed)}
+.price-plan-full{background:linear-gradient(160deg,#fdf5e1,#fffbf2 55%,#fbf0d6)}
+.price-plan-featured{border-color:#eab531;background:#fff;box-shadow:0 16px 36px #8a6a1a26}
+.price-plan-top{padding:24px 22px 16px}
+.price-plan-featured .price-plan-top{padding-top:30px;border-radius:20px 20px 26px 26px;background:linear-gradient(150deg,#0b8a5f,#05583f);color:#fff}
+.price-plan-badge{position:absolute;top:0;left:50%;z-index:1;display:inline-flex;align-items:center;gap:6px;padding:6px 18px;border-radius:30px;background:linear-gradient(115deg,#f6d25a,#eab531);color:#2d2306;font-size:13px;white-space:nowrap;transform:translate(-50%,-55%);box-shadow:0 6px 14px #8a6a1a30}
+.price-plan-badge .icon{width:16px;height:16px;fill:currentColor}
+.price-plan-badge small{font-size:12px;font-weight:600}
+.price-plan-head{display:flex;align-items:center;gap:14px}
+.price-plan-icon{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:16px;color:#fff;background:linear-gradient(140deg,#0b8c5c,#05664a);box-shadow:0 8px 18px #0b4a3424}
+.price-plan-featured .price-plan-icon{background:#ffffff26;box-shadow:inset 0 0 0 1px #ffffff40}
+.price-plan-full .price-plan-icon{background:linear-gradient(140deg,#f6d25a,#e0a521);box-shadow:0 8px 18px #8a6a1a30}
+.price-plan-icon .icon{width:36px;height:36px;stroke-width:1.9}
+.price-plan-head h2{margin:0 0 6px;font-size:clamp(20px,1.9vw,27px);line-height:1.05;letter-spacing:-.03em;color:var(--ink)}
+.price-plan-featured .price-plan-head h2{color:#fff}
+.price-plan-chip{display:inline-block;padding:3px 12px;border-radius:20px;background:#d5eedd;color:#0b5a3e;font-size:13px;font-weight:700}
+.price-plan-featured .price-plan-chip{background:#e7f6ec;color:#05583f}
+.price-plan-full .price-plan-chip{background:#f8e2a6;color:#6b4a06}
+.price-plan-amount{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;min-height:72px;margin:16px 0 12px;padding:10px 18px;border-radius:16px;background:#fff;box-shadow:0 6px 16px #163c3412}
+.price-plan-full .price-plan-amount{background:#fff8e6;box-shadow:inset 0 0 0 1px #f2dca2}
+.price-prefix{font-size:15px;font-weight:700;color:var(--ink)}
+.price-currency{font-size:20px;font-weight:800;color:var(--ink)}
+.price-plan-amount strong{font-size:clamp(26px,2.4vw,36px);line-height:1;letter-spacing:-.03em;color:var(--ink)}
+.price-plan-featured .price-plan-amount strong,.price-plan-featured .price-currency{color:#05583f}
+.price-plan-full .price-plan-amount strong,.price-plan-full .price-currency{color:#b07a0c}
+.price-plan-amount .price-text{font-size:clamp(20px,1.8vw,26px)}
+.price-note{font-size:15px;line-height:1.15;font-weight:600;color:#2f5260}
+.price-plan-featured .price-note{font-size:18px;font-weight:800;color:#05583f}
+.price-plan-csr .price-note,.price-plan-full .price-note{max-width:80px;margin-left:auto}
+.price-plan-full .price-plan-amount{flex-wrap:nowrap;gap:8px;padding-inline:14px}
+.price-plan-desc{margin:0;font-size:14px;line-height:1.45;color:var(--ink)}
+.price-plan-featured .price-plan-desc{color:#e2f2ec}
+.price-plan-features{display:grid;gap:8px;margin:0;padding:14px 22px 20px;list-style:none}
+.price-plan-features li{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.35;color:var(--ink)}
+.price-plan-features .icon{flex:none;width:20px;height:20px;padding:3px;border-radius:50%;background:#16935e;color:#fff;stroke-width:3}
+.premium .price-plan-btn{align-self:stretch;margin:auto 22px 22px;gap:12px;padding:12px 20px;font-size:15px;border-width:2px}
+.premium .price-plan-full .price-plan-btn{border-color:#b07a0c;color:#6b4a06;background:#fffdf7}
+.premium .price-plan-csr .price-plan-btn{background:#fff}
+
+/* Dua jenis paket: Promo Terbaru (event, fleksibel dari admin) di atas, Paket Reguler di bawah. */
+.price-section-head{display:flex;align-items:center;gap:16px;margin:0 0 20px}
+.price-section-icon{display:grid;place-items:center;flex:none;width:54px;height:54px;border-radius:16px;color:#fff;background:linear-gradient(140deg,#0b8c5c,#05664a);box-shadow:0 8px 18px #0b4a3424}
+.price-section-icon .icon{width:28px;height:28px;stroke-width:2}
+.price-section-head h2{margin:0;font-size:clamp(22px,2.2vw,30px);line-height:1.1;letter-spacing:-.03em;color:var(--ink)}
+.price-section-head p{margin:4px 0 0;font-size:15px;line-height:1.45;color:#2f5260}
+.price-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:max-content;max-width:100%;margin:0 auto 34px;padding:6px;border:1px solid #e3ece6;border-radius:999px;background:#fff;box-shadow:0 8px 22px #163c3412}
+.price-tabs a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;color:var(--ink);font-size:15px;font-weight:700;text-decoration:none;transition:background .15s}
+.price-tabs a:hover{background:#eef7f1}
+.price-tabs a.active{background:linear-gradient(150deg,#0b8a5f,#05583f);color:#fff;box-shadow:0 6px 14px #035e4d30}
+.price-tabs .icon{width:18px;height:18px}
+.price-tabs b{display:grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#eab531;color:#2d2306;font-size:12px}
+.promo-empty{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:560px;margin:0 auto;padding:36px 24px;border:1px dashed #e3d29e;border-radius:24px;background:#fffbf0;text-align:center}
+.promo-empty h2{margin:0;font-size:22px;color:var(--ink)}
+.promo-empty p{margin:0 0 6px;color:#2f5260}
+.promo-empty .price-section-icon{background:linear-gradient(140deg,#f6d25a,#e0a521);color:#3b2a00}
+.promo-teaser{display:flex;align-items:center;gap:16px;margin:0 0 34px;padding:14px 18px;border:2px solid #eab531;border-radius:20px;background:linear-gradient(110deg,#fff8e4,#fff 60%);color:var(--ink);text-decoration:none;box-shadow:0 8px 20px #8a6a1a1a;transition:transform .15s}
+.promo-teaser:hover{transform:translateY(-2px)}
+.promo-teaser .price-section-icon{width:46px;height:46px;background:linear-gradient(140deg,#f6d25a,#e0a521);color:#3b2a00}
+.promo-teaser>span:nth-child(2){flex:1;min-width:0}
+.promo-teaser b{display:block;font-size:16px}
+.promo-teaser small{display:block;margin-top:2px;font-size:13px;color:#6b5a2a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.promo-teaser em{display:inline-flex;align-items:center;gap:6px;flex:none;padding:8px 16px;border-radius:999px;background:#05583f;color:#fff;font-size:14px;font-style:normal;font-weight:700}
+.promo-teaser em .icon{width:16px;height:16px}
+@media(max-width:620px){.price-tabs{width:100%;border-radius:20px}.price-tabs a{flex:1;justify-content:center;padding:0 12px;font-size:14px}.promo-teaser{flex-wrap:wrap}.promo-teaser em{width:100%;justify-content:center}}
+.promo-event-head .price-section-icon{background:linear-gradient(140deg,#f6d25a,#e0a521);color:#3b2a00;box-shadow:0 8px 18px #8a6a1a30}
+.promo-event-eyebrow{display:inline-block;margin-bottom:6px;padding:3px 12px;border-radius:20px;background:#fde9b0;color:#7a5204;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.promo-event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.promo-card{position:relative;display:flex;overflow:hidden;border:2px solid #eab531;border-radius:24px;background:radial-gradient(120% 80% at 100% 0,#fff3cf 0,transparent 55%),linear-gradient(150deg,#06573f,#0b7a55 60%,#0a6a4a);color:#fff;box-shadow:0 16px 36px #8a6a1a26}
+.promo-card-media{flex:0 0 38%;min-height:100%;background:#0a5c43}
+.promo-card-media img{display:block;width:100%;height:100%;object-fit:cover}
+.promo-event-grid:not(.is-single) .promo-card.has-image{flex-direction:column}
+.promo-event-grid:not(.is-single) .promo-card-media{flex-basis:auto;aspect-ratio:16/7}
+.promo-card-body{display:flex;flex:1;flex-direction:column;gap:10px;padding:26px 24px 24px}
+.promo-card-discount{position:absolute;top:16px;right:16px;z-index:1;padding:8px 14px;border-radius:30px;background:linear-gradient(115deg,#ff6b4a,#e2381c);color:#fff;font-size:13px;font-weight:700;box-shadow:0 6px 14px #a8261040;transform:rotate(3deg)}
+.promo-card-discount b{font-size:16px}
+.promo-card-label{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;padding:5px 14px;border-radius:30px;background:linear-gradient(115deg,#f6d25a,#eab531);color:#2d2306;font-size:13px;font-weight:800}
+.promo-card-label .icon{width:15px;height:15px;fill:currentColor}
+.promo-card h3{margin:0;padding-right:90px;font-size:clamp(22px,2vw,28px);line-height:1.1;letter-spacing:-.03em;color:#fff}
+.promo-card-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 16px;border-radius:16px;background:#fff;color:var(--ink)}
+.promo-card-price s{font-size:16px;font-weight:600;color:#8a9a9e}
+.promo-card-price strong{font-size:clamp(26px,2.4vw,34px);line-height:1;letter-spacing:-.03em;color:#05583f}
+.promo-card-price span{font-size:15px;font-weight:700;color:#2f5260}
+.promo-card-period{display:flex;align-items:center;gap:8px;margin:0;font-size:14px;font-weight:700;color:#fde9b0}
+.promo-card-period .icon{width:18px;height:18px}
+.promo-card-desc{margin:0;font-size:14px;line-height:1.5;color:#dff1e8}
+.promo-card .promo-card-features{padding:0}
+.promo-card .promo-card-features li{color:#f1faf5}
+.promo-card .promo-card-features .icon{background:#eab531;color:#3b2a00}
+.premium .promo-card-btn{align-self:flex-start;margin-top:auto;gap:12px;padding:12px 24px;font-size:15px}
+
+.price-compare{display:grid;grid-template-columns:minmax(200px,.27fr) minmax(0,1fr);gap:10px;margin-top:28px;padding:10px;border:1px solid #eef0e8;border-radius:24px;background:#fff;box-shadow:0 10px 28px #163c3410}
+.price-compare-intro{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center;padding:26px 22px;border-radius:18px;background:linear-gradient(160deg,#0b7a55,#05503d);color:#fff}
+.price-compare-art{position:relative;display:grid;place-items:center;width:88px;height:88px;border-radius:24px;background:#ffffff14;color:#d9f2e3;box-shadow:inset 0 0 0 1px #ffffff26}
+.price-compare-art>.icon{width:54px;height:54px;stroke-width:1.5}
+.price-compare-art span{position:absolute;right:-8px;bottom:-8px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#fff;color:#0b7a55;box-shadow:0 4px 10px #0003}
+.price-compare-art span .icon{width:18px;height:18px;stroke-width:3}
+.price-compare-intro h2{max-width:220px;margin:22px 0 10px;font-size:clamp(20px,1.7vw,25px);line-height:1.15;letter-spacing:-.02em;color:#fff}
+.price-compare-intro h2:after{content:"";display:block;width:44px;height:3px;margin:12px auto 0;border-radius:3px;background:#eab531}
+.price-compare-intro p{max-width:220px;margin:0;font-size:13.5px;line-height:1.5;color:#d6ece1}
+.price-compare .table-scroll{border-radius:14px}
+.price-table{width:100%;min-width:720px;border-collapse:separate;border-spacing:0;font-size:13.5px}
+.price-table th,.price-table td{padding:7px 10px;border-bottom:1px solid #edf0ea;text-align:center;vertical-align:middle;color:var(--ink)}
+.price-table thead th{padding:10px;border-bottom:0;font-size:15px;line-height:1.1;font-weight:800;color:#fff}
+.price-table thead th:first-child{background:#eef7f1;color:var(--ink);text-align:left;border-radius:12px 0 0 0}
+.price-table thead .price-col-csr{background:linear-gradient(180deg,#14995f,#0b7a4c)}
+.price-table thead .price-col-managed{background:linear-gradient(180deg,#3b8ee8,#1f6fd1)}
+.price-table thead .price-col-full{background:linear-gradient(180deg,#c99a2b,#a77a12);border-radius:0 12px 0 0}
+.price-table tbody th{display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:500;text-align:left}
+.price-table tbody th .icon{flex:none;width:18px;height:18px;color:var(--green)}
+.price-table tbody .price-col-managed{background:#f2f7fe}
+.price-table tbody .price-col-full{background:#fffaf0}
+.price-table td{width:19%;font-size:13px;line-height:1.3}
+.price-table td small{margin-left:6px;font-size:12.5px;color:var(--ink)}
+.price-check .icon{width:20px;height:20px;color:#14925a;stroke-width:3;vertical-align:middle}
+.price-dash{font-weight:700;color:#4b5b5f}
+.price-pill{display:inline-block;padding:3px 14px;border-radius:20px;font-size:12.5px;font-weight:700}
+.price-pill-csr{background:#d8f0e0;color:#0b6a43}
+.price-pill-managed{background:#d7e8fd;color:#1a5fb4}
+.price-pill-full{background:#fbe39b;color:#6b4a06}
+
+.price-why{display:grid;grid-template-columns:minmax(230px,1.3fr) repeat(4,minmax(0,1fr));align-items:center;margin-top:24px;padding:18px 14px;border:1px solid #eef0e8;border-radius:24px;background:#fff;box-shadow:0 10px 28px #163c3410}
+.price-why h2{display:flex;align-items:center;gap:14px;margin:0;padding-right:18px;font-size:clamp(17px,1.6vw,21px);line-height:1.2;color:var(--ink)}
+.price-why-badge{display:grid;place-items:center;flex:none;width:62px;height:62px;border-radius:50%;background:linear-gradient(140deg,#f6d25a,#e0a521);color:#fff;box-shadow:0 6px 14px #8a6a1a30}
+.price-why-badge .icon{width:34px;height:34px}
+.price-why article{display:flex;align-items:center;gap:12px;padding:4px 14px;border-left:1px solid #e3e6dc}
+.price-why-icon{display:grid;place-items:center;flex:none;width:54px;height:54px;border-radius:50%;background:#e6f5ec;color:var(--green)}
+.price-why-icon .icon{width:28px;height:28px}
+.price-why b{display:block;font-size:15px;line-height:1.2;color:var(--ink)}
+.price-why small{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:#2f5260}
+
+.price-cta{position:relative;margin-top:44px;padding:34px 0 30px;background:linear-gradient(105deg,#0a7a52,#005a45 60%,#0b6a4c);color:#fff}
+.price-cta:before{content:"";position:absolute;left:0;right:0;top:-26px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 28' preserveAspectRatio='none'%3E%3Cpath d='M0 28C300 4 560 0 760 10S1180 26 1440 6V28Z' fill='%230a7a52'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.price-cta:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#f6d25a,#eab531,#f6d25a)}
+.price-cta-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:30px}
+.price-cta h2{display:flex;align-items:center;gap:14px;margin:0;padding:14px 26px;border-radius:40px;background:linear-gradient(115deg,#fbe08a,#f2c53d);color:#063a33;font-size:clamp(20px,2vw,28px);white-space:nowrap}
+.price-cta-icon .icon{width:32px;height:32px}
+.price-cta p{margin:0;padding-right:30px;border-right:1px solid #ffffff4d;font-size:clamp(14px,1.2vw,17px);line-height:1.45;color:#e2f2ec}
+.premium .price-cta .price-cta-btn{gap:14px;padding:12px 26px;border-radius:40px;background:#fff;border-color:#fff;color:#063a33;text-align:left}
+.price-cta-btn>.icon:first-child{width:30px;height:30px;color:#0b7a52}
+.price-cta-btn b{display:block;font-size:15px}
+.price-cta-btn small{display:block;font-size:14px;font-weight:600}
+.price-footer{padding:20px 0;background:#073f3a;color:#e5f4ed;font-size:14px}
+.price-footer .wrap{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;align-items:center;gap:10px 30px}
+.price-footer .wrap>*+*{padding-left:30px;border-left:1px solid #ffffff40}
+.price-footer a{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}
+.price-footer .icon{width:22px;height:22px}
+
+@media(max-width:1100px){
+    .price-plans{grid-template-columns:1fr;max-width:620px;margin-inline:auto;gap:34px}
+    .price-compare{grid-template-columns:1fr}
+    .price-compare-intro{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:0 20px;text-align:left}
+    .price-compare-art{width:64px;height:64px;border-radius:18px}
+    .price-compare-art>.icon{width:40px;height:40px}
+    .price-compare-art span{width:26px;height:26px;right:-6px;bottom:-6px}
+    .price-compare-art span .icon{width:15px;height:15px}
+    .price-compare-intro h2{flex:1;max-width:none;margin:0}
+    .price-compare-intro h2 br{display:none}
+    .price-compare-intro h2:after{margin-left:0}
+    .price-compare-intro p{flex-basis:100%;max-width:none;margin-top:12px}
+    .price-why{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
+    .price-why h2{grid-column:1/-1;padding:0 0 6px}
+    .price-why article:nth-of-type(odd){border-left:0}
+    .price-cta-inner{grid-template-columns:1fr;justify-items:start;gap:16px}
+    .price-cta p{padding-right:0;border-right:0}
+}
+@media(max-width:900px){
+    .page-harga .hero-inner{padding-inline:24px}
+    .page-harga .hero-copy{width:52%}
+    .price-footer .wrap{grid-template-columns:1fr;justify-content:start}
+    .price-footer .wrap>*+*{padding-left:0;border-left:0}
+}
+@media(max-width:620px){
+    .page-harga .premium-hero,.page-harga .premium-hero .hero-inner{min-height:0}
+    .page-harga .premium-hero{display:flex;flex-direction:column-reverse}
+    .page-harga .hero-inner{padding:24px 20px 10px}
+    .page-harga .hero-copy{width:100%}
+    .premium.page-harga .premium-hero .hero-art.hero-art{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:659/226;mask-image:linear-gradient(0deg,#000 85%,transparent);-webkit-mask-image:linear-gradient(0deg,#000 85%,transparent);mask-composite:add;-webkit-mask-composite:source-over}
+    .page-harga .hero-light{display:none}
+    .pricing-page{width:calc(100% - 32px)}
+    .price-plan-top{padding:22px 18px 14px}
+    .price-plan-features{padding:12px 18px 18px}
+    .premium .price-plan-btn{margin:auto 18px 18px}
+    .price-why{grid-template-columns:1fr}
+    .price-why article{border-left:0;padding:4px 0}
+    .promo-event-grid{grid-template-columns:1fr}
+    .promo-card{flex-direction:column}
+    .promo-card-media{flex-basis:auto;aspect-ratio:16/8}
+    .promo-card-body{padding:22px 18px 20px}
+    .promo-card h3{padding-right:0;margin-top:22px}
+    .premium .promo-card-btn{align-self:stretch}
+    .price-section-head{align-items:flex-start}
+    .price-cta h2{white-space:normal;font-size:20px;padding:12px 20px}
+    .premium .price-cta .price-cta-btn{width:100%}
+}
+
+/* ===== Kartu promo v2 (mockup): template gambar, tema hijau/krem, pita HEMAT ===== */
+.promo-event-grid{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px}
+.promo-card-v2{flex-direction:column;padding:16px 20px 22px;border:2px solid #e2b54d;border-radius:24px;box-shadow:0 14px 30px #0c3b2e1f,inset 0 0 0 3px #ffffff14}
+.promo-card-v2.theme-green{background:radial-gradient(120% 70% at 100% 0,#1c8a5f55 0,transparent 55%),linear-gradient(160deg,#0a6b4d,#05523b 60%,#063f2e);color:#fff}
+.promo-card-v2.theme-cream{background:radial-gradient(120% 70% at 100% 0,#fff6dc 0,transparent 55%),linear-gradient(160deg,#fffdf6,#f8f1df);color:#0a2f26}
+.promo-card-v2::after{content:"";position:absolute;right:-30px;bottom:-40px;width:62%;height:110px;border-radius:100% 0 0 0;border-top:3px solid #e8bd52;background:linear-gradient(160deg,rgba(232,189,82,.35),rgba(232,189,82,0) 70%);pointer-events:none}
+.promo-card-v2.theme-cream::after{background:linear-gradient(160deg,rgba(12,110,72,.85),#055038 70%)}
+.promo-card-tag{position:relative;z-index:3;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border-radius:999px;background:linear-gradient(180deg,#ffe28a,#e6b43c);color:#3d2a05;font-size:14px;font-weight:800;box-shadow:0 4px 10px #8a5a0a33}
+.promo-card-tag .icon{width:16px;height:16px}
+.promo-card-ribbon{position:absolute;top:-2px;right:26px;z-index:4;display:grid;justify-items:center;min-width:86px;padding:8px 10px 18px;background:linear-gradient(180deg,#ffe48f,#e3ae36);color:#3d2a05;line-height:1;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);filter:drop-shadow(0 4px 6px #6b450a40);box-shadow:none}
+.promo-card-ribbon small{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.promo-card-ribbon b{font-size:28px;font-weight:900;letter-spacing:-.02em}
+.promo-card-v2 .promo-card-media,.promo-event-grid:not(.is-single) .promo-card-v2 .promo-card-media{flex:none;aspect-ratio:auto;min-height:0;margin:10px -6px 4px;background:none;border-radius:16px;overflow:hidden}
+.promo-card-v2 .promo-card-media img{display:block;width:100%;height:auto;aspect-ratio:2.45/1;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 88%,transparent);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 88%,transparent)}
+.promo-card-v2 .promo-card-body{position:relative;z-index:2;padding:0}
+.promo-card-v2 h3{margin:6px 0 14px;font-size:clamp(26px,2.4vw,34px);line-height:1.08;letter-spacing:-.02em;color:inherit}
+.promo-card-v2 .promo-card-price{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;padding:12px 22px;border-radius:18px;background:#fff;color:#0a2f26;box-shadow:0 8px 18px #0000001f,inset 0 -2px 0 #e9dfc4}
+.promo-card-v2 .promo-card-price s{padding-right:18px;border-right:1px solid #ddd5bf;color:#6b756f;font-size:16px}
+.promo-card-v2 .promo-card-price strong{font-size:clamp(26px,2.4vw,34px);color:#0a5a3c;letter-spacing:-.02em}
+.promo-card-v2 .promo-card-price span{font-size:14px;font-weight:700;color:#33473f}
+.promo-card-v2 .promo-card-period{display:flex;align-items:center;gap:10px;margin:16px 0 8px;font-size:17px;font-weight:800;color:inherit}
+.promo-card-v2.theme-green .promo-card-period{color:#ffe08a}
+.promo-card-v2 .promo-card-period .icon{width:22px;height:22px;color:#e3ae36}
+.promo-card-v2 .promo-card-features{gap:6px;margin:0 0 18px}
+.promo-card-v2 .promo-card-features li{font-size:16px;color:inherit}
+.promo-card-v2 .promo-card-features .icon{width:24px;height:24px;padding:4px;box-sizing:border-box;border-radius:50%;background:linear-gradient(180deg,#ffe08a,#e2ac35);color:#3d2a05;stroke-width:3}
+.promo-card-v2 .promo-card-desc{color:inherit;opacity:.9}
+.promo-card-v2 .promo-card-btn{position:relative;z-index:3;align-self:flex-start;padding:13px 34px;border:0;border-radius:999px;background:linear-gradient(180deg,#ffe48f,#e3ae36);color:#2f2104;font-size:18px;font-weight:800;box-shadow:0 5px 0 #b8862a,0 12px 20px #6b450a33}
+.promo-card-v2 .promo-card-btn:hover{filter:brightness(1.05);transform:translateY(-1px)}
+
+/* Cara mendapatkan promo */
+.promo-steps{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:30px;margin-top:26px;padding:22px 34px;border:1px solid #efe6cf;border-radius:22px;background:linear-gradient(180deg,#fffefa,#f8f5ea);box-shadow:0 10px 24px #12382f12,inset 0 -3px 0 #d9a5361c}
+.promo-steps h2{margin:0;padding-right:30px;border-right:2px solid #e6d7ae;font-size:clamp(24px,2.3vw,32px);line-height:1.1;letter-spacing:-.02em;color:#0a2f26;max-width:220px}
+.promo-steps ol{display:flex;align-items:center;justify-content:space-around;gap:10px;margin:0;padding:0;list-style:none}
+.promo-steps li{display:grid;justify-items:center;gap:6px;text-align:center}
+.promo-steps li+li::before{content:"\203A\203A";position:absolute;margin:38px 0 0 -70px;color:#d9a536;font-size:26px;font-weight:800;letter-spacing:-4px}
+.promo-steps li{position:relative}
+.promo-steps img{width:118px;height:auto;filter:drop-shadow(0 8px 8px #5a46141f)}
+.promo-steps b{font-size:18px;color:#0a2f26}
+
+/* Hero promo */
+.promo-hero-art{display:flex;align-items:center;justify-content:flex-end}
+.promo-hero-art img{width:100%;height:100%;object-fit:contain;object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}
+.hero-inline-accent{display:inline!important;margin:0!important;font-style:italic!important;color:#d29a24!important;background:linear-gradient(180deg,#e2b23f,#c58b1c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-plain-line{display:block}
+
+@media(max-width:900px){.promo-steps{grid-template-columns:1fr;text-align:center}.promo-steps h2{max-width:none;padding:0 0 12px;border-right:0;border-bottom:2px solid #e6d7ae}.promo-steps li+li::before{display:none}}
+@media(max-width:560px){.promo-steps ol{flex-direction:column}.promo-card-ribbon{right:14px}.promo-card-v2{padding:14px 14px 18px}}
+.premium-hero h1 .hero-inline-accent{background:none!important;-webkit-text-fill-color:#c9921f!important;color:#c9921f!important;font-style:italic!important;display:inline!important}
+.promo-steps ol{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.promo-steps li+li::before{margin:0;left:0;top:40px;transform:translateX(-50%)}
+
+/* ===== Paket Layanan Reguler v2 (mockup) ===== */
+.page-harga .hero-copy h1{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+.page-harga .hero-copy h1 em{color:inherit;background:none;-webkit-text-fill-color:currentColor}
+.paket-hero-art img{object-position:right bottom}
+.promo-teaser{padding:10px 18px;border-width:1.5px;border-radius:16px;margin-bottom:26px}
+.promo-teaser .price-section-icon{width:34px;height:34px;background:none;box-shadow:none;color:#d9a536}
+.promo-teaser small{display:none}
+.promo-teaser em{background:none;color:#0a5a3c;box-shadow:none;padding:0;font-weight:800}
+
+/* Kartu paket: ikon 3D di atas, tetap 3 kolom di laptop */
+@media(max-width:1100px){.price-plans{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;gap:18px}}
+@media(max-width:900px){.price-plans{grid-template-columns:1fr;max-width:560px;margin-inline:auto;gap:30px}}
+.price-plans{align-items:stretch;margin-top:8px}
+.price-plan{border:2px solid #efe3c3;border-radius:24px;padding-top:6px;box-shadow:0 1px 0 #fff inset,0 -3px 0 #d9a5361f inset,0 14px 28px #163c3414}
+.price-plan-csr{background:linear-gradient(180deg,#f2f8ef,#fbfaf3)}
+.price-plan-full{background:linear-gradient(180deg,#fff8e9,#fdf7ec)}
+.price-plan-featured{border:3px solid #e2b54d;background:linear-gradient(165deg,#0a6b4d,#05523b 60%,#063f2e)!important;color:#fff;transform:translateY(-10px);box-shadow:0 18px 36px #0c3b2e40}
+.price-plan-art{display:block;width:auto;height:118px;max-width:86%;margin:4px auto 0;object-fit:contain;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 10%);mask-image:linear-gradient(180deg,transparent 0,#000 10%);filter:drop-shadow(0 8px 8px #0000001f)}
+.price-plan-head.has-art .price-plan-icon{display:none}
+.price-plan-head h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,2.1vw,32px);line-height:1.08}
+.price-plan-featured .price-plan-head h2{color:#fff}
+.price-plan-badge{top:-18px;padding:6px 18px;border-radius:999px;background:linear-gradient(180deg,#ffe28a,#e3ae36);color:#3d2a05;box-shadow:0 5px 12px #6b450a33}
+.price-plan-featured .price-plan-amount{background:#fffdf6;color:#0a2f26;border-radius:16px}
+.price-plan-featured .price-plan-amount strong,.price-plan-featured .price-currency{color:#0a2f26}
+.price-plan-featured .price-plan-features li{color:#fff}
+.price-plan-featured .price-plan-features .icon{background:linear-gradient(180deg,#ffe08a,#e2ac35);color:#3d2a05}
+.price-plan-featured .price-plan-btn{border:0;background:linear-gradient(180deg,#ffe48f,#e3ae36)!important;color:#2f2104!important;box-shadow:0 5px 0 #b8862a,0 12px 20px #6b450a33}
+.price-plan-featured .price-plan-desc{color:#d9eee4}
+.price-plan-full .price-plan-amount strong,.price-plan-full .price-currency,.price-plan-full .price-prefix{color:#a6781c}
+
+/* Bandingkan layanan: judul tengah bergaris, tabel penuh */
+.price-section-heading{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 0 18px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,2.6vw,36px);color:#0a2f26;text-align:center}
+.price-section-heading::before,.price-section-heading::after{content:"";flex:0 1 160px;height:2px;background:linear-gradient(90deg,transparent,#d9a536)}
+.price-section-heading::after{background:linear-gradient(90deg,#d9a536,transparent)}
+.price-compare{display:block;margin-top:44px;padding:0;border:0;background:none;box-shadow:none}
+.price-compare-intro{display:block;padding:0;background:none;color:#0a2f26}
+.price-compare-art,.price-compare-intro p{display:none}
+.price-compare-intro h2{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 0 18px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,2.6vw,36px);color:#0a2f26}
+.price-compare-intro h2::before,.price-compare-intro h2::after{content:"";flex:0 1 160px;height:2px;background:linear-gradient(90deg,transparent,#d9a536)}
+.price-compare-intro h2::after{background:linear-gradient(90deg,#d9a536,transparent)}
+.price-compare-intro h2:after{position:static;width:auto;margin:0}
+.price-compare .table-scroll{border:1px solid #efe6cf;border-radius:18px;background:#fffefa;box-shadow:0 10px 24px #12382f12}
+
+/* Cara memulai */
+.price-start{margin-top:40px}
+.price-start ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:0;padding:0;list-style:none}
+.price-start li{position:relative;display:flex;align-items:flex-start;gap:14px}
+.price-start li+li::before{content:"\2192";position:absolute;left:-22px;top:34px;color:#d9a536;font-size:24px;font-weight:800}
+.price-start img{width:100px;height:auto;flex:none;filter:drop-shadow(0 8px 8px #5a46141f)}
+.price-start-no{display:inline-grid;place-items:center;min-width:38px;height:26px;margin-bottom:6px;border-radius:999px;background:#fbe9c7;color:#7a5410;font-weight:800;font-size:14px}
+.price-start b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.15;color:#0a2f26}
+.price-start small{display:block;margin-top:6px;font-size:13.5px;line-height:1.45;color:#4b5f58}
+
+/* Banner ajakan */
+.price-cta{margin-top:40px;padding:0 0 26px;background:none;color:#fff}
+.price-cta-card{grid-template-columns:auto minmax(0,1fr) auto;gap:28px;padding:20px 34px;border:2px solid #e2b54d;border-radius:24px;background:radial-gradient(90% 140% at 100% 0,#1c8a5f66,transparent 60%),linear-gradient(105deg,#0a6b4d,#05523b 60%,#0b6a4c);box-shadow:0 14px 30px #0c3b2e33}
+.price-cta-emblem{width:100px;height:auto;padding-right:28px;border-right:1.5px solid #ffffff55}
+.price-cta-copy h2{margin:0 0 4px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,2.4vw,32px);color:#fff}
+.price-cta-copy p{margin:0;color:#e3f2ea}
+.price-cta-card .price-cta-btn{min-height:54px;padding:12px 28px;border-radius:999px;box-shadow:0 5px 0 #b8862a}
+.price-cta-card .price-cta-btn b{font-size:17px}
+
+@media(max-width:900px){.price-start ol{grid-template-columns:1fr}.price-start li+li::before{display:none}.price-cta-card{grid-template-columns:1fr;justify-items:center;text-align:center}.price-cta-emblem{padding:0;border:0}.price-plan-featured{transform:none}}
+/* perbaikan putaran 2 */
+.page-harga .premium-hero .hero-copy h1 em{color:#0a3d30!important;-webkit-text-fill-color:#0a3d30!important;background:none!important}
+.promo-teaser{margin-bottom:40px}
+.price-cta:before,.price-cta:after{display:none}
+.price-cta .price-cta-copy h2{display:block;padding:0;border-radius:0;background:none;color:#fff;white-space:normal}
+.price-cta .price-cta-copy p{padding-right:0;border-right:0}
+.premium .price-cta .price-cta-card .price-cta-btn{border:0;background:linear-gradient(180deg,#ffe48f,#e3ae36);color:#2f2104}
+.price-cta-card .price-cta-btn>.icon:first-child{color:#2f2104;width:24px;height:24px}
+/* Sejajarkan kotak harga: area judul sama tinggi (2 baris), teks rata bawah; kartu unggulan tidak dinaikkan */
+.price-plan-head.has-art h2{display:flex;align-items:flex-end;min-height:2.16em;margin-bottom:0}
+.price-plan-featured{transform:none!important}
+.price-plan-featured .price-plan-top{padding-top:23px}
+
+/* Hero Paket & Promo: gambar tidak boleh direntangkan melebihi ukuran aslinya (agar tidak pecah). */
+.page-harga .premium-hero .promo-hero-art{left:auto;right:1.5%;top:50%;bottom:auto;width:min(46vw,600px);height:auto;aspect-ratio:auto;transform:translateY(-50%);-webkit-mask-image:none;mask-image:none}
+.page-harga .premium-hero .promo-hero-art>img{display:block;width:100%;height:auto;min-height:0;max-width:600px;object-fit:contain;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%),linear-gradient(180deg,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent 0,#000 12%),linear-gradient(180deg,#000 85%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+@media(max-width:820px){.page-harga .premium-hero .promo-hero-art{position:relative;right:auto;top:auto;transform:none;width:100%;max-width:600px;margin:0 auto}}
+.page-harga .premium-hero .promo-hero-art{width:min(46vw,580px)}.page-harga .premium-hero .promo-hero-art>img{max-width:580px}
+
+/* Tab Promo / Reguler: wadah kaca krem + pil aktif hijau glossy berbingkai emas (sesuai referensi) */
+.price-tabs{gap:10px;padding:8px;border:1px solid rgba(255,255,255,.95);border-radius:999px;background:linear-gradient(180deg,#fffefb,#f6f1e6);box-shadow:0 0 0 1px #eadfca,0 14px 28px #8a6a1a24,inset 0 2px 0 #fff,inset 0 -3px 6px #e9dcc2}
+.price-tabs a{min-height:54px;padding:0 30px;gap:12px;font-size:17px;font-weight:800;color:#0a4a36;letter-spacing:-.01em}
+.price-tabs a:hover{background:rgba(10,107,77,.06)}
+.price-tabs .icon{width:22px;height:22px;stroke-width:2.2}
+.price-tabs a.active{position:relative;border:2px solid #e2b54d;background:radial-gradient(120% 90% at 30% 0,#2aa877 0,transparent 55%),linear-gradient(180deg,#0f8a5f,#06573f 70%,#054a36);color:#fff;box-shadow:0 0 0 1px #f6dc8c66,0 8px 18px #05483555,inset 0 1px 0 #ffffff66,inset 0 -3px 6px #00000030}
+.price-tabs a.active::before{content:"";position:absolute;left:14px;right:14px;top:4px;height:42%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0));pointer-events:none}
+.price-tabs b{min-width:32px;height:32px;padding:0 8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9a0,#f0c03c 55%,#cf9418);color:#0a3d2c;font-size:15px;font-weight:900;box-shadow:0 3px 6px #8a5a0a40,inset 0 1px 0 #fff8}
+@media(max-width:620px){.price-tabs{border-radius:22px;padding:6px;gap:6px}.price-tabs a{min-height:46px;padding:0 10px;font-size:14px;gap:8px}.price-tabs .icon{width:18px;height:18px}.price-tabs b{min-width:24px;height:24px;font-size:12px}}
+
+/* Promo 2026: tautan Coba Demo di kartu + panel Syarat Promo (tertutup default) */
+.promo-card-body{display:flex;flex-direction:column}
+.promo-card-demo{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;margin-top:6px;border-radius:999px;color:#0a5a3c;font-size:14px;font-weight:800;text-decoration:none}
+.promo-card-demo:hover{text-decoration:underline}
+.promo-card-demo .icon{width:18px;height:18px}
+.theme-green .promo-card-demo{color:#f6dc8c}
+.promo-terms{max-width:980px;margin:20px auto 0;border:1px solid #efe6cf;border-radius:16px;background:#fffefa;box-shadow:0 6px 16px #12382f0f}
+.promo-terms summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;color:#0a3d30;cursor:pointer;list-style:none}
+.promo-terms summary::-webkit-details-marker{display:none}
+.promo-terms summary b{flex:1;font-size:15px}
+.promo-terms summary .icon{width:20px;height:20px;color:#0b6b4d;transition:transform .2s}
+.promo-terms[open] summary .icon:last-child{transform:rotate(180deg)}
+.promo-terms p{margin:0;padding:0 18px 16px;font-size:14px;line-height:1.55;color:#3d4f4a}
+.page-harga .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+/* Kartu promo sejajar: area judul selalu 2 baris (teks rata bawah) dan kotak harga sama tinggi */
+.promo-card-v2 h3{display:flex;align-items:flex-end;min-height:2.16em}
+.promo-card-v2 .promo-card-price{min-height:84px;align-content:center;row-gap:2px}
+.promo-card-v2 .promo-card-price strong{white-space:nowrap}
+.promo-card-v2 .promo-card-price span{white-space:nowrap}
+.promo-card-v2 .promo-card-period{min-height:2.7em;align-items:center}
+/* Kotak harga diskon baku: baris 1 harga normal dicoret, baris 2 harga promo + satuan */
+.promo-card-v2 .promo-card-price{align-items:baseline;gap:2px 10px}
+.promo-card-v2 .promo-card-price s{flex-basis:100%;padding-right:0;border-right:0}
+.promo-card-v2 .promo-card-price span{white-space:nowrap}
+/* Tema kartu promo tambahan: merah, biru navy, ungu (teks terang seperti tema hijau) */
+.promo-card-v2.theme-red{background:radial-gradient(120% 70% at 100% 0,#e0424f55 0,transparent 55%),linear-gradient(160deg,#a51d2b,#7d1220 60%,#560a14);color:#fff}
+.promo-card-v2.theme-navy{background:radial-gradient(120% 70% at 100% 0,#3f86d955 0,transparent 55%),linear-gradient(160deg,#1d4f93,#143a70 60%,#0b2449);color:#fff}
+.promo-card-v2.theme-purple{background:radial-gradient(120% 70% at 100% 0,#9a6be055 0,transparent 55%),linear-gradient(160deg,#5b2e9e,#45237c 60%,#2a1351);color:#fff}
+.promo-card-v2.theme-red .promo-card-period,.promo-card-v2.theme-navy .promo-card-period,.promo-card-v2.theme-purple .promo-card-period{color:#ffe08a}
+.theme-red .promo-card-demo,.theme-navy .promo-card-demo,.theme-purple .promo-card-demo{color:#f6dc8c}
+.promo-card-v2.theme-red .promo-card-price strong{color:#a51d2b}
+.promo-card-v2.theme-navy .promo-card-price strong{color:#1d4f93}
+.promo-card-v2.theme-purple .promo-card-price strong{color:#5b2e9e}
+/* Judul "Bandingkan Layanan" desktop: hapus batas lebar 220px dari desain lama agar tetap di tengah bergaris */
+.price-compare-intro h2{max-width:none}
+
+/* Area aksi kartu promo: tombol utama penuh + tautan sekunder sejajar di bawah. */
+.promo-card-v2 .promo-card-body{flex:1}
+.promo-card-v2 .promo-card-actions{position:relative;z-index:3;display:flex;flex-direction:column;gap:12px;margin-top:auto;padding-top:16px}
+.premium .promo-card-v2 .promo-card-actions .promo-card-btn{align-self:stretch;justify-content:center;margin:0}
+.promo-card-links{display:grid;grid-template-columns:1fr;gap:10px}.promo-card-links.is-pair{grid-template-columns:1fr 1fr}
+.promo-card-v2 .promo-card-links .promo-card-demo{min-height:40px;margin:0;padding:0 12px;border:1.5px solid #f6dc8c59;border-radius:999px;background:#ffffff12;font-size:13.5px;line-height:1.2;text-align:center;transition:background .15s,border-color .15s}
+.promo-card-v2 .promo-card-links .promo-card-demo span:not(.sr-only){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.promo-card-v2 .promo-card-links .promo-card-demo:hover{text-decoration:none;background:#ffffff24;border-color:#f6dc8c}
+.promo-card-v2 .promo-card-links .promo-card-demo .icon{flex:none}
+@media (max-width:900px){.promo-card-links.is-pair{grid-template-columns:1fr}.promo-card-v2 .promo-card-actions{gap:8px;padding-top:10px}.promo-card-v2 .promo-card-links{gap:6px}.promo-card-v2 .promo-card-links .promo-card-demo{min-height:34px}}
+.promo-card-v2::after{width:48%;height:72px;bottom:-56px;right:-24px}
+@media (max-width:900px){.page-harga .promo-card-v2::after{height:44px;bottom:-34px}}
+/* Kartu tanpa tautan sekunder: baris pengganti agar tombol utama sejajar dengan kartu lain. */
+.promo-card-links.is-empty{visibility:hidden;pointer-events:none}
+/* Kotak harga di kartu promo bertema gelap: panel gelap transparan + bingkai emas, bukan putih. */
+.promo-card-v2:is(.theme-red,.theme-navy,.theme-purple,.theme-green) .promo-card-price{background:linear-gradient(180deg,rgba(0,0,0,.26),rgba(0,0,0,.14));border:1.5px solid rgba(246,214,128,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 8px 18px rgba(0,0,0,.18);color:#fff3d6}
+.promo-card-v2:is(.theme-red,.theme-navy,.theme-purple,.theme-green) .promo-card-price s{color:rgba(255,243,214,.68);text-decoration-color:rgba(255,214,110,.85)}
+.promo-card-v2:is(.theme-red,.theme-navy,.theme-purple,.theme-green) .promo-card-price strong{color:#ffd45e;text-shadow:0 2px 6px rgba(0,0,0,.25)}
+.promo-card-v2:is(.theme-red,.theme-navy,.theme-purple,.theme-green) .promo-card-price span{color:#f6e3b4}

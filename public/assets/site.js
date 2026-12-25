@@ -1,0 +1,6 @@
+document.addEventListener('DOMContentLoaded',()=>{
+  const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('#navigation');
+  if(toggle&&nav){const close=()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Buka menu navigasi');};toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Tutup menu navigasi':'Buka menu navigasi');});document.addEventListener('keydown',e=>{if(e.key==='Escape'){close();toggle.focus();}});document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!toggle.contains(e.target))close();});}
+  document.querySelectorAll('form').forEach(form=>form.addEventListener('submit',()=>{if(form.checkValidity()){const button=form.querySelector('button[type="submit"]');if(button){button.disabled=true;button.setAttribute('aria-busy','true');button.textContent='Memproses…';}}}));
+  const adminToggle=document.querySelector('.admin-toggle');if(adminToggle)adminToggle.addEventListener('click',()=>{const open=document.body.classList.toggle('sidebar-open');adminToggle.setAttribute('aria-expanded',String(open));});
+});

@@ -1,0 +1,407 @@
+/* Admin > Detail Invoice: palet & kartu 3D yang sama dengan Dashboard (hijau #0a6b4f/#05523d, emas #d9a536, krem #fffef9). */
+.od3{--grad:var(--d3-green-gradient);display:grid;gap:18px;padding-top:6px;color:var(--ink)}
+.od3 .icon{width:20px;height:20px}
+.od3 h2{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:19px;font-weight:800;color:var(--ink)}
+.od3 h2 small{display:block;margin-top:2px;font-size:13px;font-weight:500;color:var(--muted)}
+
+/* Kartu timbul seperti Dashboard */
+.od3-card{position:relative;padding:18px 22px;border:1px solid rgba(255,255,255,.9);border-radius:22px;background:linear-gradient(180deg,#fffef9,#fdfcf7);box-shadow:0 1px 0 #fff inset,0 -3px 0 rgba(217,165,54,.18) inset,0 10px 24px rgba(20,60,40,.10),0 2px 4px rgba(20,60,40,.05)}
+.od3-head-ic,.od3-h-ic,.od3-sum-ic{display:grid;place-items:center;flex:none;border-radius:12px;background:var(--grad);color:#f5d27a;box-shadow:0 4px 0 #b8862a,0 8px 14px rgba(5,82,61,.25),0 1px 0 rgba(255,255,255,.3) inset}
+.od3-h-ic{width:40px;height:40px}
+.od3-h-ic .icon{width:21px;height:21px}
+
+/* Judul + status */
+.od3-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.od3-head h1{display:flex;align-items:center;gap:14px;margin:0;font:800 clamp(22px,2.2vw,32px)/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.01em;color:var(--ink)}
+.od3-head-ic{width:48px;height:48px}
+.od3-head-ic .icon{width:24px;height:24px}
+.od3-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;font-size:14px;font-weight:800;white-space:nowrap}
+.od3-pill i{width:9px;height:9px;border-radius:50%;background:currentColor}
+.od3-pill-issued,.od3-pill-review{background:#fbeccb;border:1px solid #ecd08f;color:#7a5410}
+.od3-pill-overdue,.od3-pill-void{background:#fbe6e8;border:1px solid #f1c6c6;color:#b73945}
+.od3-pill-paid{background:linear-gradient(#ecf8ee,#d8efdd);border:1px solid #9fd3ad;color:#0b5a37}
+.od3-head .od3-pill{padding:9px 20px;font-size:16px}
+
+/* Ringkasan */
+.od3-summary{display:flex;align-items:center;gap:0;flex-wrap:wrap;padding:14px 18px}
+.od3-sum-item{display:flex;align-items:center;gap:12px;padding:6px 16px;border-right:1px solid var(--line)}
+.od3-sum-item:first-child{padding-left:4px}
+.od3-sum-ic{width:44px;height:44px}
+.od3-sum-item small{display:block;font-size:13px;color:var(--muted)}
+.od3-sum-item b{display:block;margin-top:2px;font-size:17px;font-weight:800;color:var(--ink);white-space:nowrap}
+.od3-total{color:#0b5a37!important;font-size:20px!important}
+.od3-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-left:auto;padding-left:16px}
+.od3-actions form{margin:0}
+
+/* Tombol */
+.od3-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 15px;border-radius:12px;font:700 14px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.od3-btn .icon{width:18px;height:18px}
+.od3-btn-line{border:1.5px solid var(--g);background:#fff;color:var(--g-dark)}
+.od3-btn-line:hover{background:var(--g-soft);color:var(--g-dark)}
+.od3-btn-primary{border:0;background:var(--grad);color:#fff;box-shadow:0 4px 0 #b8862a,0 8px 16px rgba(5,82,61,.25)}
+.od3-btn-primary:hover{color:#fff;transform:translateY(-1px)}
+.od3-btn-primary:active{transform:translateY(2px);box-shadow:0 1px 0 #b8862a}
+.od3-btn-done{border:1px solid #9fd3ad;background:linear-gradient(#ecf8ee,#d8efdd);color:#0b5a37;cursor:default}
+.od3-btn-sm{min-height:36px;padding:0 14px;font-size:13px}
+.od3-btn:focus-visible{outline:3px solid rgba(217,165,54,.7);outline-offset:2px}
+
+/* Pembayaran terverifikasi */
+.od3-paid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;border:1px solid #9fd3ad;background:linear-gradient(110deg,#f2fbf4,#fffef9 60%)}
+.od3-paid-ic{grid-row:span 2;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--grad);color:#f5d27a;box-shadow:0 4px 0 #b8862a}
+.od3-paid-ic .icon{width:26px;height:26px}
+.od3-paid h2{margin:0;color:#0b5a37}
+.od3-paid p{margin:0;color:var(--muted);font-size:14px}
+.od3-paid dl{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 0}
+.od3-paid dl div{padding:10px 14px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.od3-paid dt{font-size:12px;color:var(--muted)}
+.od3-paid dd{margin:2px 0 0;font-weight:800;color:var(--ink);overflow-wrap:anywhere}
+
+/* Info customer & pesanan */
+.od3-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+.od3-info dl{margin:0}
+.od3-info dl div{display:grid;grid-template-columns:200px minmax(0,1fr);align-items:center;gap:12px;padding:11px 2px;border-top:1px solid var(--line)}
+.od3-info dt{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--ink)}
+.od3-info dt .icon{color:var(--g)}
+.od3-info dd{margin:0;font-size:15px;color:var(--ink);overflow-wrap:anywhere}
+.od3-dot{margin:0 6px;color:var(--muted)}
+
+/* Rekening */
+.od3-bank-row{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);align-items:center;gap:0;padding:12px 18px;border-radius:16px;background:linear-gradient(110deg,#f1f6f1,#f8f9f3)}
+.od3-bank-row>*{padding:4px 26px;border-right:1px solid var(--line)}
+.od3-bank-row>*:first-child{padding-left:0}
+.od3-bank-row>*:last-child{border-right:0}
+.od3-bank-logo{display:inline-grid;place-items:center;min-width:120px;min-height:48px;padding:0 18px!important;border:1px solid #dfe4e6;border-radius:12px;background:#fff;font:italic 900 24px/1 Arial,sans-serif;letter-spacing:-.02em;color:#1f3b5a;box-shadow:0 2px 6px rgba(20,60,40,.08)}
+.od3-bank-bca{color:#0060af}.od3-bank-mandiri{color:#003d79}.od3-bank-bri{color:#00529c}.od3-bank-bni{color:#f15a23}.od3-bank-bsi{color:#00a39d}
+.od3-bank-row small{display:block;font-size:13px;color:var(--muted)}
+.od3-bank-acc>span{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.od3-bank-acc b{padding:6px 14px;border-radius:10px;background:#fbeccb;font-size:22px;font-weight:800;letter-spacing:.03em;color:var(--ink)}
+.od3-copy{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1.5px solid var(--g);border-radius:10px;background:#fff;font:700 13px Inter,system-ui,sans-serif;color:var(--g-dark);cursor:pointer}
+.od3-copy .icon{width:16px;height:16px}
+.od3-bank-holder b{display:block;margin-top:4px;font-size:20px;font-weight:800;color:var(--ink)}
+
+/* Konfirmasi pembayaran */
+.od3-count{margin-left:6px;padding:3px 10px;border-radius:999px;background:#fbeccb;color:#7a5410;font-size:12px;font-style:normal}
+.od3-empty{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:30px;padding:16px 10px 6px}
+.od3-empty-art{position:relative;display:grid;place-items:center;width:150px;height:110px;padding-right:30px;border-right:1px solid var(--line);color:var(--g-dark)}
+.od3-empty-art::before{content:"";position:absolute;inset:14px 34px 4px 4px;border-radius:50%;background:#e4efe6;z-index:0}
+.od3-empty-art>.icon{position:relative;z-index:1;width:70px;height:70px;stroke-width:1.4}
+.od3-empty-art i{position:absolute;z-index:2;right:30px;bottom:12px;display:grid;place-items:center;width:30px;height:30px;border:2.5px solid #e2a92c;border-radius:50%;background:#fff;color:#d48a12}
+.od3-empty-art i .icon{width:16px;height:16px;stroke-width:2.6}
+.od3-empty div>b{display:block;font-size:19px;color:var(--ink)}
+.od3-empty p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.od3-proof{padding:14px 0;border-top:1px solid var(--line)}
+.od3-proof-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.od3-proof-head>div{flex:1;min-width:220px}
+.od3-proof-head b{display:block;font-size:16px}
+.od3-proof-head small{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+.od3-proof-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+.od3-proof-forms form,.od3-dialog form{display:grid;gap:10px;margin:0;padding:14px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.od3-dialog form{border:0;padding:20px 22px}
+.od3 label,.od3-dialog label{display:grid;gap:6px;margin:0;font-size:13.5px;font-weight:700;color:#153f31}
+.od3 label small,.od3-dialog label small{font-weight:500;color:var(--muted)}
+.od3 input:not([type=checkbox]),.od3 textarea,.od3-dialog input:not([type=checkbox]){width:100%;min-height:42px;padding:9px 12px;border:1px solid #cfdcd5;border-radius:11px;background:linear-gradient(180deg,#fff,#f6f8f3);font:inherit;font-size:14px;font-weight:400;color:var(--ink)}
+.od3-check{display:flex!important;align-items:flex-start;gap:10px!important;font-weight:500!important;line-height:1.45}
+.od3-check input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:#0a6b4f}
+.od3-warn,.od3-note{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:8px 12px;border-radius:10px;background:#fbeccb;font-size:13px;color:#7a5410}
+.od3-warn .icon,.od3-note .icon{width:16px;height:16px;flex:none}
+.od3-reason{margin:8px 0 0;font-size:14px;color:#b73945}
+
+/* Dialog Tandai Lunas */
+.od3-dialog{width:min(560px,calc(100vw - 24px));padding:0;border:1px solid #e2d3a4;border-radius:22px;background:#fffef9;box-shadow:0 24px 60px rgba(5,40,30,.3);color:#0c2e26}
+.od3-dialog::backdrop{background:rgba(6,30,24,.45)}
+.od3-dialog-head{display:flex;align-items:center;gap:12px}
+.od3-dialog-head .od3-head-ic{width:42px;height:42px;border-radius:12px;background:linear-gradient(180deg,#0f8460,#05523d);color:#f5d27a;box-shadow:0 4px 0 #b8862a}
+.od3-dialog-head h2{flex:1;margin:0;font-size:20px}
+.od3-close{width:36px;height:36px;border:0;border-radius:10px;background:#eef4ee;font-size:22px;line-height:1;color:#0c2e26;cursor:pointer}
+.od3-dialog-sum{display:flex;justify-content:space-between;align-items:center;margin:0;padding:12px 16px;border-radius:14px;background:linear-gradient(110deg,#f1f6f1,#f8f9f3);font-weight:700}
+.od3-dialog-sum b{font-size:22px;color:#0b5a37}
+.od3-steps{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.od3-steps li{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:#4b5f58}
+.od3-steps .icon{flex:none;width:16px;height:16px;margin-top:2px;color:#0a6b4f}
+.od3-dialog-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:4px}
+.od3-dialog .field-error{font-size:12.5px;font-weight:700;color:#c0392b}
+
+@media (max-width:1100px){.od3-actions{width:100%;margin:10px 0 0;padding-left:4px}.od3-sum-item:nth-child(3){border-right:0}}
+@media (max-width:980px){
+    .od3-grid,.od3-proof-forms{grid-template-columns:1fr}
+    .od3-paid dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .od3-bank-row{grid-template-columns:1fr;gap:12px}
+    .od3-bank-row>*{padding:0;border-right:0}
+}
+@media (max-width:640px){
+    .od3-summary{display:grid;gap:8px}
+    .od3-sum-item{padding:4px 0;border-right:0}
+    .od3-actions{display:grid;grid-template-columns:1fr;padding:0}
+    .od3-actions .od3-btn,.od3-actions form .od3-btn{width:100%}
+    .od3-info dl div{grid-template-columns:1fr;gap:2px}
+    .od3-empty{grid-template-columns:1fr;justify-items:center;text-align:center}
+    .od3-empty-art{padding-right:0;border-right:0}
+}
+
+/* ===== Dialog Tandai Lunas + WhatsApp (mockup) ===== */
+.od3-dialog{width:min(680px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;border:1px solid #e7dcb8;border-radius:28px;background:#fff}
+.od3-dialog form{position:relative;gap:14px;padding:26px 28px 24px;overflow:hidden;border-radius:28px}
+.od3-dialog [hidden]{display:none!important}
+.od3-dialog-deco{position:absolute;top:0;right:0;width:200px;height:92px;border-bottom-left-radius:100% 100%;background:linear-gradient(200deg,#0b7a55,#05523d 70%);box-shadow:-6px 6px 0 -1px #e2b54d;pointer-events:none}
+.od3-dialog-head{position:relative;z-index:1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px}
+.od3-dialog-badge{display:grid;place-items:center;width:58px;height:58px;border-radius:16px;background:linear-gradient(180deg,#13905f,#05523d);color:#fff;box-shadow:0 5px 0 #d9a536,0 10px 18px rgba(5,82,61,.3)}
+.od3-dialog-badge .icon{width:30px;height:30px;stroke-width:2.6}
+.od3-dialog-head h2{margin:0;font-size:clamp(22px,2.4vw,28px);font-weight:850;letter-spacing:-.01em;color:#0c2e26}
+.od3-dialog-head p{margin:2px 0 0;font-size:15px;color:#2f4a40}
+.od3-close{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:12px;background:#e9f1ec;color:#0c2e26;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.od3-close .icon{width:20px;height:20px;stroke-width:2.4}
+.od3-dialog-sum{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;padding:14px 20px!important;border:1px solid #dcebe0;border-radius:18px!important;background:linear-gradient(110deg,#eef7f0,#f8fbf5)!important}
+.od3-dialog-doc{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#e3f1e6;color:#0a6b4f;box-shadow:0 3px 8px rgba(5,82,61,.12)}
+.od3-dialog-doc .icon{width:26px;height:26px}
+.od3-dialog-no{font-size:clamp(17px,2vw,22px);font-weight:850;color:#0c2e26;overflow-wrap:anywhere}
+.od3-dialog-total{display:grid;justify-items:end;padding-left:20px;border-left:1px solid #cfe2d5}
+.od3-dialog-total small{font-size:14px;color:#2f4a40}
+.od3-dialog-total strong{font-size:clamp(22px,2.6vw,30px);font-weight:900;color:#0b5a37;white-space:nowrap}
+.od3-dialog-errors{padding:10px 14px;border:1px solid #f1c6c6;border-radius:12px;background:#fdf0f1;color:#b73945;font-size:13.5px;font-weight:600}
+.od3-dialog-errors p{margin:0}
+.od3-field>span:first-child{font-size:15px;font-weight:500;color:#2f4a40}
+.od3-field>span:first-child b{color:#0c2e26}
+.od3-input-ic{display:flex;align-items:center;gap:10px;min-height:50px;padding:0 14px;border:1px solid #cfdcd5;border-radius:12px;background:#fff}
+.od3-input-ic .icon{flex:none;width:22px;height:22px;color:#0a6b4f}
+.od3-dialog .od3-input-ic input{min-height:46px;padding:0;border:0;background:transparent;font-size:15px}
+.od3-dialog .od3-input-ic input:focus{outline:none}
+.od3-input-ic:focus-within{border-color:#0a6b4f;box-shadow:0 0 0 3px rgba(10,107,79,.15)}
+.od3-wa-toggle{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px!important;padding:14px 18px;border:1px solid #cfe5d6;border-radius:18px;background:linear-gradient(110deg,#e9f6ed,#f4faf2);cursor:pointer}
+.od3-wa-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:linear-gradient(180deg,#25d366,#128c4a);color:#fff;box-shadow:0 4px 10px rgba(18,140,74,.3)}
+.od3-wa-ic .icon{width:30px;height:30px}
+.od3-wa-copy b{display:block;font-size:16px;font-weight:850;color:#0c2e26}
+.od3-wa-copy small{display:block;margin-top:2px;font-size:14px;font-weight:500;color:#2f4a40}
+.od3-switch{appearance:none;-webkit-appearance:none;position:relative;width:60px;height:34px;margin:0;border-radius:999px;background:#c8d6cf;cursor:pointer;transition:background .2s;box-shadow:inset 0 1px 3px rgba(0,0,0,.15)}
+.od3-switch::after{content:"";position:absolute;top:4px;left:4px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.3);transition:transform .2s}
+.od3-switch:checked{background:linear-gradient(180deg,#13905f,#05523d)}
+.od3-switch:checked::after{transform:translateX(26px)}
+.od3-switch:focus-visible{outline:3px solid rgba(217,165,54,.7);outline-offset:2px}
+.od3-wa-number{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 16px;margin:0 14px;padding:12px 16px;border:1px solid #e3e8e5;border-radius:16px;background:#f6f8f6}
+.od3-wa-user{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#e3ebe6;color:#2f5a4a}
+.od3-wa-field{gap:2px!important}
+.od3-wa-field small{font-size:13.5px;font-weight:600;color:#0c2e26}
+.od3-dialog .od3-wa-field input{min-height:0;padding:2px 0;border:0;border-bottom:1.5px solid transparent;border-radius:0;background:transparent;font-size:17px;font-weight:500;letter-spacing:.02em}
+.od3-dialog .od3-wa-field input:not([readonly]){border-bottom-color:#0a6b4f;outline:none}
+.od3-wa-hint{grid-column:2/-1;font-size:12px;color:#5b6f68}
+.od3-confirm{padding:2px 4px;font-size:15.5px!important;color:#0c2e26!important}
+.od3-confirm b{color:#0b5a37}
+.od3-confirm input{width:22px!important;height:22px!important}
+.od3-after{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:16px;padding:16px 18px;border:1px solid #efe4c4;border-radius:18px;background:linear-gradient(110deg,#fffaf0,#fffef9)}
+.od3-after-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:linear-gradient(180deg,#fff1cf,#fbe2a6);color:#c78a12;box-shadow:0 3px 8px rgba(199,138,18,.18)}
+.od3-after-ic .icon{width:26px;height:26px}
+.od3-after-title{max-width:120px;padding-right:16px;border-right:1px solid #ead9a8;font-size:16px;font-weight:850;line-height:1.3;color:#0b5a37}
+.od3-after ul{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.od3-after li{display:flex;align-items:center;gap:10px;font-size:14px;color:#1f3a31}
+.od3-after li .icon{flex:none;width:18px;height:18px;stroke-width:2.6;color:#0a6b4f}
+.od3-chip-paid{padding:2px 12px;border-radius:999px;background:#e3f3e7;font-style:normal;font-weight:800;color:#0b5a37;box-shadow:inset 0 0 0 1px #b8dfc3}
+.od3-dialog-foot{gap:14px!important;margin-top:6px!important}
+.od3-btn-lg{min-height:54px;padding:0 26px;border-radius:14px;font-size:16px}
+.od3-btn-lg .icon{width:22px;height:22px}
+.od3-dialog-foot .od3-btn-primary{box-shadow:0 5px 0 #d9a536,0 10px 18px rgba(5,82,61,.25)}
+.od3-btn-primary[aria-busy=true]{opacity:.8;cursor:progress}
+.od3-btn-wa{border:0;background:linear-gradient(180deg,#25d366,#128c4a);color:#fff}
+.od3-btn-wa:hover{color:#fff}
+.od3-wa-notify{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;border:1px solid #b8e6c8;background:linear-gradient(110deg,#ecfaf1,#fffef9)}
+.od3-wa-notify b{font-size:16px}
+.od3-wa-notify p{margin:2px 0 0;font-size:13.5px;color:#4b5f58}
+@media(max-width:640px){
+    .od3-dialog form{padding:20px 16px}
+    .od3-dialog-deco{width:120px;height:60px}
+    .od3-dialog-badge{width:46px;height:46px}
+    .od3-dialog-sum{grid-template-columns:auto minmax(0,1fr)}
+    .od3-dialog-total{grid-column:1/-1;justify-items:start;padding:8px 0 0;border-left:0;border-top:1px solid #cfe2d5}
+    .od3-wa-number{margin:0;grid-template-columns:auto minmax(0,1fr)}
+    .od3-wa-number .od3-btn{grid-column:1/-1}
+    .od3-after{grid-template-columns:auto minmax(0,1fr)}
+    .od3-after ul{grid-column:1/-1}
+    .od3-after-title{max-width:none;border-right:0}
+    .od3-dialog-foot{display:grid!important;grid-template-columns:1fr}
+    .od3-wa-notify{grid-template-columns:auto minmax(0,1fr)}
+    .od3-wa-notify .od3-btn{grid-column:1/-1}
+}/* Kunci gaya dialog terhadap gaya global admin (.admin-content input/small/label/button). */
+.admin-content .od3-dialog .od3-dialog-head p{font-size:15px;color:#2f4a40}
+.admin-content .od3-dialog .od3-wa-ic .icon,.admin-content .od3-wa-notify .od3-wa-ic .icon,.admin-content .od3-dialog [data-od3-submit-ic] .icon{color:#fff;fill:currentColor}
+.admin-content .od3-dialog .od3-wa-copy b{font-size:16.5px}
+.admin-content .od3-dialog .od3-wa-copy small{font-size:14px;color:#2f4a40}
+.admin-content .od3-dialog .od3-input-ic input,.admin-content .od3-dialog .od3-wa-field input{background:transparent!important;box-shadow:none!important;border-top:0!important;border-left:0!important;border-right:0!important}
+.admin-content .od3-dialog .od3-input-ic input{border-bottom:0!important;font-size:15px}
+.admin-content .od3-dialog .od3-wa-field input{font-size:17px;color:#0c2e26}
+.admin-content .od3-dialog .od3-wa-field small{font-size:13.5px}
+.admin-content .od3-dialog .od3-confirm,.admin-content .od3-dialog .od3-confirm span{font-size:15.5px;font-weight:500;color:#0c2e26}
+.admin-content .od3-dialog .od3-confirm b{color:#0b5a37;font-weight:800}
+.admin-content .od3-dialog .od3-after li{font-size:14.5px}
+.admin-content .od3-dialog .od3-btn-lg{min-height:54px;font-size:16px;font-weight:800}
+.admin-content .od3-dialog .od3-btn-line.od3-btn-lg{min-width:120px}
+
+/* Dialog Tandai Lunas. Terpisah dari dialog unggah bukti. */
+.od4-paid-dialog{
+    width:min(880px,calc(100vw - 32px));
+    max-height:calc(100dvh - 32px);
+    border:2px solid color-mix(in srgb,var(--gold) 22%,white);
+    border-radius:34px;
+    background:var(--d3-card-gradient);
+    color:var(--ink);
+}
+.od4-paid-dialog::backdrop{background:#183e388c;backdrop-filter:blur(5px)}
+.od4-paid-dialog form{gap:18px;padding:clamp(20px,3vw,32px);border-radius:inherit;background:transparent}
+.od4-paid-dialog .od3-dialog-deco{width:25%;height:100px;background:var(--grad);box-shadow:-7px 6px 0 var(--gold)}
+.od4-paid-dialog .od3-dialog-head{gap:clamp(12px,2.3vw,28px)}
+.od4-paid-dialog .od3-dialog-head h2{font-size:clamp(23px,3.1vw,38px);line-height:1.12;color:inherit}
+.od4-paid-dialog .od3-dialog-badge{width:clamp(48px,6.4vw,70px);height:clamp(48px,6.4vw,70px);background:var(--grad);color:var(--d3-gold-icon);box-shadow:0 6px var(--d3-gold-edge)}
+.od4-paid-dialog .od3-close{background:var(--g-soft)}
+.od4-paid-dialog .od3-dialog-sum{padding:12px 16px!important;background:var(--d3-soft-gradient)!important}
+.od4-paid-dialog .od3-dialog-no{font-size:clamp(18px,2.5vw,30px);color:inherit}
+.od4-paid-dialog .od3-dialog-total strong{font-size:clamp(22px,3vw,38px)}
+.od4-paid-dialog .od3-wa-toggle{background:var(--d3-soft-gradient)}
+.od4-paid-dialog .od3-wa-ic,.od4-paid-dialog .od3-switch:checked{background:var(--grad)}
+.admin-content .od4-paid-dialog .od3-wa-copy b{font-size:clamp(16px,2vw,24px);line-height:1.25;color:var(--ink)}
+.admin-content .od4-paid-dialog .od3-wa-number{
+    grid-template-columns:auto minmax(0,1fr);
+    gap:12px;
+    margin:0;
+    padding:8px 14px;
+    background:var(--d3-soft-gradient);
+}
+.od4-paid-dialog .od3-wa-user{background:transparent;color:#086744}
+.admin-content .od4-paid-dialog .od3-wa-number input{
+    border:0;
+    background:transparent;
+    font-size:clamp(18px,2.4vw,26px);
+    color:var(--ink);
+}
+.od4-paid-dialog input:focus-visible,.od4-paid-dialog summary:focus-visible{outline:2px solid #0a6b4f;outline-offset:2px}
+.admin-content .od4-paid-dialog .od3-confirm{align-items:center}
+.admin-content .od4-paid-dialog .od3-confirm span{font-size:clamp(16px,1.8vw,22px);color:var(--ink)}
+.od4-paid-reference{margin-inline:4px;color:#385b4d;font-size:13px}
+.od4-paid-reference summary{width:fit-content;cursor:pointer}
+.od4-paid-reference[open] summary{margin-bottom:8px}
+.od4-paid-dialog .od3-dialog-foot{display:grid;grid-template-columns:minmax(110px,1fr) minmax(0,3fr)}
+.admin-content .od4-paid-dialog .od3-dialog-foot .od3-btn{min-height:clamp(48px,5.4vw,72px);padding:10px 14px;text-align:center;font-size:clamp(16px,2vw,23px);white-space:normal}
+.od4-paid-dialog .od3-dialog-foot .od3-btn-primary{background:var(--grad);box-shadow:0 7px var(--d3-gold-edge),0 12px 20px #05442630}
+.od4-paid-dialog [data-od3-submit-ic]{display:inline-flex;flex:none}
+@media(max-width:600px){
+    .od4-paid-dialog{border-radius:22px}
+    .od4-paid-dialog form{gap:14px;padding:16px}
+    .od4-paid-dialog .od3-dialog-deco{width:22%;height:56px}
+    .od4-paid-dialog .od3-dialog-foot{grid-template-columns:1fr}
+}
+/* ===== Detail Invoice versi ringkas (mockup terbaru) — latar & kartu sama dengan menu admin lain ===== */
+.od4{gap:16px}
+.od4 h2{margin:0 0 10px;font-size:20px}
+.od4 h2>.icon{width:26px;height:26px;color:var(--g)}
+.od4-card{padding:18px 26px;border:1px solid #ffffffe6;border-radius:22px;background:var(--d3-card-gradient);box-shadow:var(--d3-card-shadow)}
+.od4-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.od4-head h1{display:flex;align-items:center;gap:12px;margin:0;font-size:clamp(24px,2.4vw,32px);font-weight:850;letter-spacing:-.01em;color:#0c2e26}
+.od4-head-ic{display:grid;place-items:center;color:var(--g)}
+.od4-head-ic .icon{width:34px;height:34px;stroke-width:1.8}
+.od4-no{padding:7px 18px;border-radius:999px;background:var(--d3-gold-wash);font-size:16px;font-weight:800;color:#0c2e26;letter-spacing:.01em}
+.od4-head .od3-pill{margin-left:auto;padding:8px 18px;font-size:15px;border:0}
+.od4-head .od3-pill-issued,.od4-head .od3-pill-review{background:#fbeccb;color:#7a5410}
+.od4-head .od3-pill-issued i,.od4-head .od3-pill-review i{background:#d9a536}
+
+/* Ringkasan */
+.od4-summary{position:relative;display:grid;grid-template-columns:auto auto auto 1fr;align-items:center;gap:0 26px;padding:18px 28px;overflow:hidden;border:1px solid #ffffffe6;border-bottom:3px solid color-mix(in srgb,var(--gold) 50%,transparent);border-radius:22px;background:var(--d3-hero-gradient);box-shadow:var(--d3-card-shadow)}
+.od4-swoosh{position:absolute;top:-1px;right:-1px;width:170px;height:70px;border-bottom-left-radius:100% 100%;border-left:5px solid var(--gold);background:var(--grad);transform-origin:top right;pointer-events:none;opacity:.95}
+.od4-tag{display:grid;place-items:center;width:78px;height:78px;border-radius:50%;background:var(--d3-gold-wash);color:var(--g)}
+.od4-tag .icon{width:38px;height:38px;stroke-width:1.8}
+.od4-sum-total small,.od4-sum-prod small{display:block;font-size:16px;color:#1f3a31}
+.od4-sum-total strong{display:block;font-size:clamp(28px,3vw,40px);font-weight:900;line-height:1.1;color:var(--g)}
+.od4-sum-prod{padding-left:26px;border-left:2px solid #cfe2d5}
+.od4-sum-prod b{display:block;font-size:clamp(20px,2vw,26px);font-weight:850;color:#0c2e26}
+.od4-actions{position:relative;z-index:1;display:flex;justify-content:flex-end;gap:14px;flex-wrap:wrap}
+.od4-btn{min-height:52px;padding:0 24px;border-radius:12px;font-size:16px;font-weight:800}
+.od4-btn .icon{width:22px;height:22px}
+.od4-wa-mark{display:inline-grid;color:#128c4a}
+.od4-wa-mark .icon{width:24px;height:24px}
+.od4-wa-mark-sm .icon{width:22px;height:22px;color:var(--g)}
+
+/* Data customer & pesanan: satu kartu, dua kolom */
+.od4-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.od4-info>div{padding:4px 30px 6px 0}
+.od4-info>div+div{padding:4px 0 6px 40px;border-left:2px solid #e3ece6}
+.od4-info h2{padding-bottom:10px;border-bottom:1px solid #e6ece8}
+.od4-info dl{display:grid;gap:4px;margin:0}
+.od4-info dl div{display:grid;grid-template-columns:200px minmax(0,1fr);align-items:center;padding:6px 0}
+.od4-info dt{display:flex;align-items:center;gap:14px;font-size:17px;color:#0c2e26}
+.od4-info dt .icon{width:24px;height:24px;color:var(--g)}
+.od4-info dd{margin:0;font-size:17px;color:#0c2e26;overflow-wrap:anywhere}
+.od4-info dd::before{content:":";margin-right:16px;color:#4b5f58}
+
+/* Rekening */
+.od4-bank-row{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);align-items:center;padding:14px 26px;border-radius:16px;background:var(--d3-soft-gradient)}
+.od4-bank-row>*{padding:2px 40px;border-right:2px solid #d5e3da}
+.od4-bank-row>*:first-child{padding-left:0}
+.od4-bank-row>*:last-child{border-right:0}
+.od4-bank-row small{display:block;font-size:15px;color:#1f3a31}
+.od4-bank-acc>span{display:flex;align-items:center;gap:14px}
+.od4-bank-acc b{font-size:26px;font-weight:850;letter-spacing:.02em;color:var(--g)}
+.od4-copy{display:grid;place-items:center;width:46px;height:40px;border:1.5px solid var(--g);border-radius:10px;background:#fff;color:var(--g);cursor:pointer;transition:background .15s}
+.od4-copy .icon{width:20px;height:20px}
+.od4-copy:hover{background:var(--g-soft)}
+.od4-copy.is-copied{background:var(--g);color:#fff}
+.od4-bank-holder b{display:block;margin-top:2px;font-size:22px;font-weight:850;color:#0c2e26}
+
+/* Status pembayaran */
+.od4-status{background:var(--d3-card-gradient);border-color:#ffffffe6}
+.od4-status-main{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:30px}
+.od4-status-art{position:relative;display:grid;place-items:center;width:110px;height:100px;margin-right:4px;padding-right:30px;border-right:2px solid #eadfbf;color:var(--g)}
+.od4-status-art::before{content:"";position:absolute;left:4px;top:6px;width:84px;height:84px;border-radius:50%;background:var(--d3-gold-wash)}
+.od4-status-art>.icon{position:relative;width:58px;height:58px;stroke-width:1.6}
+.od4-status-art i{position:absolute;right:28px;bottom:10px;display:grid;place-items:center;width:32px;height:32px;border:3px solid #fff;border-radius:50%;background:var(--grad);color:#fff}
+.od4-status-art i .icon{width:17px;height:17px;stroke-width:3}
+.od4-status-copy h2{margin:0 0 8px}
+.od4-msg{display:inline-block;padding:8px 20px;border-radius:999px;font-size:17px;font-weight:800}
+.od4-msg-issued,.od4-msg-review{background:#fbe6b3;color:#0c2e26}
+.od4-msg-void{background:#fbe6e8;color:#b73945}
+.od4-msg-paid{background:#dff2e4;color:#0b5a37}
+.od4-status-copy>small{display:block;margin-top:6px;font-size:13px;color:#4b5f58}
+.od4-status-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end}
+.od4-status-actions form{margin:0}
+.od4-link{display:inline-flex;align-items:center;gap:6px;padding:6px 4px;border:0;background:none;font:700 14px Inter,system-ui,sans-serif;color:var(--g-dark);cursor:pointer}
+.od4-link .icon{width:17px;height:17px}
+.od4-link:hover{text-decoration:underline}
+.od4-status .od3-proof:first-of-type{margin-top:16px}
+
+/* Dialog upload bukti */
+.od4-drop{display:flex!important;align-items:center;gap:14px!important;padding:16px 18px;border:1.5px dashed #b9cfc2;border-radius:16px;background:#f6faf7;cursor:pointer;position:relative}
+.od4-drop:hover,.od4-drop:focus-within{border-color:var(--g,#0a6b4f);background:#fff}
+.od4-drop>.icon{flex:none;width:40px;height:40px;padding:8px;border-radius:12px;background:var(--grad);color:#fff}
+.od4-drop b{display:block;font-size:15px;color:#0c2e26;overflow-wrap:anywhere}
+.od4-drop small{display:block;font-size:13px;font-weight:500;color:#4b5f58}
+.od4-drop input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.od4-upload-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}
+.admin-content .od3-dialog .od4-upload-grid input{min-height:44px;border:1px solid #cfdcd5;border-radius:11px;background:#fff}
+
+@media (max-width:1200px){
+    .od4-summary{grid-template-columns:auto auto 1fr}
+    .od4-actions{grid-column:1/-1;justify-content:flex-start;margin-top:14px}
+}
+@media (max-width:980px){
+    .od4-info{grid-template-columns:1fr}
+    .od4-info>div,.od4-info>div+div{padding:4px 0;border-left:0}
+    .od4-info>div+div{margin-top:12px}
+    .od4-bank-row{grid-template-columns:1fr;gap:12px}
+    .od4-bank-row>*{padding:0;border-right:0}
+    .od4-status-main{grid-template-columns:auto minmax(0,1fr)}
+    .od4-status-actions{grid-column:1/-1;justify-content:flex-start}
+}
+@media (max-width:640px){
+    .od4-head .od3-pill{margin-left:0}
+    .od4-card{padding:16px}
+    .od4-summary{grid-template-columns:auto minmax(0,1fr);gap:12px 16px;padding:16px}
+    .od4-tag{width:56px;height:56px}
+    .od4-sum-prod{grid-column:1/-1;padding:10px 0 0;border-left:0;border-top:1px solid #cfe2d5}
+    .od4-actions{display:grid;grid-template-columns:1fr;margin-top:4px}
+    .od4-swoosh{width:100px;height:44px}
+    .od4-info dl div{grid-template-columns:130px minmax(0,1fr)}
+    .od4-info dt,.od4-info dd{font-size:15px}
+    .od4-status-main{grid-template-columns:1fr;justify-items:start;gap:14px}
+    .od4-status-art{padding-right:0;border-right:0}
+    .od4-status-actions{display:grid;width:100%}
+    .od4-upload-grid{grid-template-columns:1fr}
+}/* Rapikan: teks pembaca layar, ukuran tombol konsisten, aksen sudut lebih kecil. */
+.od4 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.admin-content .od4 .od4-btn,.admin-content .od4 button.od4-btn{min-height:52px;padding:0 22px;font-size:16px;font-weight:800;line-height:1}
+.od4-swoosh{width:120px;height:52px}
+.od4-actions{padding-right:24px}
+@media (max-width:1200px){.od4-actions{padding-right:0}}

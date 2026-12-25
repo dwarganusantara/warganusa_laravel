@@ -1,0 +1,93 @@
+/* Tema 3D bersama untuk Pesan, Paket Promo, Tampilan, Pengaturan, Pengguna — warna & gaya mengikuti dashboard. */
+body.t3d{--t3-g:#0a6b4f;--t3-g2:#0f8460;--t3-gd:#05523d;--t3-gold:#d9a536;--t3-gold-d:#b8862a;--t3-ink:#0c2e26;--t3-muted:#4b5f58;--t3-card:#fdfcf7;background:radial-gradient(ellipse at 70% 0,#eef6f0 0,#e4efe8 45%,#dce9e1 100%) fixed}
+body.t3d .admin-main{background:transparent}
+body.t3d .admin-content .admin-breadcrumb{color:#2b5a47}
+
+/* ---------- Hero ---------- */
+body.t3d .content-hero{min-height:140px;margin:6px 0 18px;padding:20px 300px 20px 36px;border:1px solid rgba(255,255,255,.9);border-bottom:3px solid rgba(217,165,54,.55);border-radius:22px;overflow:hidden;background:linear-gradient(100deg,#fffef9 0%,#fbf9f0 42%,#e8f2ea 74%,#dcebe1 100%);box-shadow:0 1px 0 #fff inset,0 10px 24px rgba(20,60,40,.10),0 2px 4px rgba(20,60,40,.05)}
+body.t3d .content-hero:before{display:none}
+body.t3d .content-hero-text{position:relative;z-index:1;align-items:center;gap:24px;max-width:720px}
+body.t3d .content-hero-icon{display:none}
+body.t3d .content-hero-text::before{content:"";flex:none;width:108px;height:96px;background:center/contain no-repeat;mix-blend-mode:multiply}
+body.t3d-pesan .content-hero-text::before{background-image:url('dash3d/act-mail.png')}
+body.t3d-paket .content-hero-text::before{background-image:url('dash3d/act-promo.png')}
+body.t3d-tampilan .content-hero-text::before{background-image:url('dash3d/act-edit.png')}
+body.t3d-pengaturan .content-hero-text::before{background-image:url('dash3d/act-settings.png')}
+body.t3d-pengguna .content-hero-text::before{background-image:url('dash3d/cp-hero-card.png')}
+body.t3d-produk .content-hero-text::before{background-image:url('dash3d/act-product.png')}
+body.t3d .content-hero-text>div{padding-left:24px;border-left:3px solid var(--t3-gold)}
+body.t3d .content-hero-eyebrow{display:inline-flex;margin-bottom:6px;padding:4px 14px;border-radius:999px;background:rgba(217,165,54,.14);color:#6e4a05;font-size:12.5px;font-weight:800;letter-spacing:.02em}
+body.t3d .content-hero h1{margin:0 0 4px;font:800 clamp(26px,2.4vw,38px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.015em;color:var(--t3-ink);text-shadow:0 2px 0 rgba(255,255,255,.8)}
+body.t3d .content-hero p{padding-bottom:0;font-size:15px;color:var(--t3-muted)}
+body.t3d .content-hero p:after{display:none}
+body.t3d .content-hero-art{position:absolute;right:0;top:0;bottom:0;flex:none;width:min(460px,42%);transform:none;filter:none;background:url('dash3d/hero-town.png') right center/auto 100% no-repeat;-webkit-mask:linear-gradient(90deg,transparent,#000 22%);mask:linear-gradient(90deg,transparent,#000 22%);mix-blend-mode:multiply}
+body.t3d .content-hero-art>*{display:none!important}
+body.t3d .content-hero-tagline{position:relative;z-index:1;display:none}
+
+/* ---------- Panel ---------- */
+body.t3d .admin-content .panel{border:1px solid rgba(255,255,255,.9);border-radius:22px;background:linear-gradient(180deg,#fffef9,var(--t3-card));box-shadow:0 1px 0 #fff inset,0 -3px 0 rgba(217,165,54,.18) inset,0 10px 24px rgba(20,60,40,.10),0 2px 4px rgba(20,60,40,.05)}
+body.t3d .admin-content .panel-heading{padding-bottom:12px;border-bottom:1px solid rgba(12,46,38,.08)}
+body.t3d .admin-content .panel-heading h2{color:var(--t3-ink);font-weight:800}
+body.t3d .admin-content .panel-icon,body.t3d .admin-content .panel-icon.plain,body.t3d .admin-content .panel-icon.gold{width:44px;height:44px;border-radius:12px;background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#f5d27a;box-shadow:0 4px 0 var(--t3-gold-d),0 8px 14px rgba(5,82,61,.25),0 1px 0 rgba(255,255,255,.3) inset}
+body.t3d .admin-content .panel-icon .icon,body.t3d .admin-content .panel-icon .admin-svg{width:22px;height:22px;color:#f5d27a}
+body.t3d .settings-section-heading>span{display:grid;place-items:center;min-width:44px;height:44px;border-radius:12px;background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#f5d27a;font-weight:800;box-shadow:0 4px 0 var(--t3-gold-d),0 8px 14px rgba(5,82,61,.25)}
+body.t3d .settings-section-heading h2{color:var(--t3-ink)}
+
+/* ---------- Tombol & badge ---------- */
+body.t3d .admin-content .btn{border:0;border-radius:12px;background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#fff;font-weight:800;box-shadow:0 4px 0 var(--t3-gold-d),0 10px 18px rgba(5,82,61,.25),0 1px 0 rgba(255,255,255,.25) inset;transition:filter .15s,transform .15s}
+body.t3d .admin-content .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+body.t3d .admin-content .btn-outline-green{border:1.5px solid var(--t3-g);border-radius:12px;background:linear-gradient(180deg,#fff,#f6f8f2);color:var(--t3-gd)!important;box-shadow:0 3px 0 rgba(10,107,79,.18)}
+body.t3d .admin-content .btn-outline-green:hover{background:#eef6f0}
+body.t3d .admin-content .badge{border-radius:999px;background:#dcefe2;color:#0a5a37;font-weight:700}
+body.t3d .admin-content .badge.gold{background:#fbe9c7;color:#7a5410}
+body.t3d .admin-content .row-action{border-radius:10px;background:#fff;border:1px solid #e1ddcc;box-shadow:0 2px 0 rgba(0,0,0,.05)}
+
+/* ---------- Tabel ---------- */
+body.t3d .admin-content .content-table th{background:linear-gradient(180deg,#f7f3e6,#efe9d6);color:var(--t3-ink);font-weight:800}
+body.t3d .admin-content .content-table tbody tr{transition:background .15s}
+body.t3d .admin-content .content-table tbody tr:hover td{background:#eef6f0}
+body.t3d .admin-content .content-table td{border-bottom:1px solid rgba(12,46,38,.07)}
+
+/* ---------- Isian ---------- */
+body.t3d .admin-content input:not([type=checkbox]):not([type=radio]):not([type=color]):not([type=file]),body.t3d .admin-content select,body.t3d .admin-content textarea{border:1px solid #d6dccf;border-radius:12px;background:linear-gradient(#fbfcf9,#f3f7f2);color:#183a2f}
+body.t3d .admin-content input:focus,body.t3d .admin-content select:focus,body.t3d .admin-content textarea:focus{border-color:#168653;background:#fff;box-shadow:0 0 0 4px rgba(22,134,83,.13);outline:0}
+body.t3d .admin-content .field-icon>.icon{color:var(--t3-g)}
+body.t3d .admin-content input[type=checkbox],body.t3d .admin-content input[type=radio]{accent-color:var(--t3-g)}
+
+/* ---------- Kosong & tips ---------- */
+body.t3d .admin-content .empty-state .icon{color:var(--t3-g)}
+body.t3d .admin-content .check-points li .icon{border-radius:50%;background:linear-gradient(#1e9a58,#0c6e3d);color:#fff}
+body.t3d .admin-content .media-tips{background:radial-gradient(circle at 95% 10%,rgba(255,211,91,.22),transparent 35%),linear-gradient(180deg,#fffef9,var(--t3-card))}
+
+/* ---------- Khusus halaman ---------- */
+/* Pesan: kartu pesan & filter */
+body.t3d-pesan .inquiry{border-radius:18px}
+body.t3d-pesan .inquiry-avatar{background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#f5d27a;box-shadow:0 3px 0 var(--t3-gold-d)}
+/* Pengguna */
+body.t3d-pengguna .inquiry-avatar{background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#f5d27a;box-shadow:0 3px 0 var(--t3-gold-d)}
+body.t3d-pengguna .role-badge{background:#fbe9c7;color:#7a5410}
+/* Produk: papan, tab, dan kartu produk */
+body.t3d-produk .product-tab{border:1px solid #e5d7ad;border-radius:14px;background:linear-gradient(180deg,#fffefa,#f7f3e6);box-shadow:0 4px 0 #e2d2a2,0 8px 14px rgba(18,78,45,.08)}
+body.t3d-produk .product-tab.active{border-color:transparent;background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#fff;box-shadow:0 4px 0 var(--t3-gold-d),0 10px 18px rgba(5,82,61,.25)}
+body.t3d-produk .product-tab.active .icon{color:#f5d27a}
+body.t3d-produk .product-tab.active b{background:#f5d27a;color:#4a3205}
+body.t3d-produk .admin-content .product-add{background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd))!important;box-shadow:0 4px 0 var(--t3-gold-d),0 10px 18px rgba(5,82,61,.25)}
+body.t3d-produk .product-card{border:1px solid rgba(226,214,176,.7);border-radius:20px;background:linear-gradient(180deg,#fffefa,#f8f6ee);box-shadow:0 1px 0 #fff inset,0 -3px 0 rgba(217,165,54,.16) inset,0 10px 22px rgba(20,60,40,.09);transition:transform .18s,box-shadow .18s}
+body.t3d-produk .product-card:hover{transform:translateY(-2px);box-shadow:0 1px 0 #fff inset,0 -3px 0 rgba(217,165,54,.24) inset,0 16px 28px rgba(20,60,40,.14)}
+body.t3d-produk .product-card-media{border:1px solid #e3d3a4;box-shadow:inset 0 0 0 3px #fff,0 6px 14px rgba(20,60,40,.10)}
+body.t3d-produk .product-card-body h2 a{color:var(--t3-ink)}
+body.t3d-produk .product-card-body h2{font-family:Georgia,"Times New Roman",serif}
+body.t3d-produk .product-features .icon{color:var(--t3-g)}
+body.t3d-produk .product-card-meta{border-left-color:rgba(217,165,54,.35)}
+body.t3d-produk .status-badge{background:linear-gradient(#ecf8ee,#d8efdd);border:1px solid #9fd3ad;color:#0b5a37}
+body.t3d-produk .product-updated{padding:10px 12px;border:1px solid #e6e1cf;border-radius:12px;background:rgba(255,255,255,.75)}
+body.t3d-produk .btn-edit{border:0;background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#fff!important;box-shadow:0 3px 0 var(--t3-gold-d)}
+body.t3d-produk .btn-edit .icon{color:#f5d27a}
+body.t3d-produk .btn-preview{border:1.5px solid #d9c584;background:#fffaf0;color:var(--t3-ink)}
+/* Tampilan: pilihan tema aktif */
+body.t3d-tampilan .theme-option:has(input:checked) .theme-thumb{outline:3px solid var(--t3-gold);outline-offset:2px}
+body.t3d-tampilan .device-switch [aria-pressed=true]{background:linear-gradient(180deg,var(--t3-g2),var(--t3-gd));color:#fff}
+
+@media(max-width:1200px){body.t3d .content-hero{padding-right:220px}body.t3d .content-hero-art{opacity:.55}}
+@media(max-width:900px){body.t3d .content-hero{padding:18px 20px}body.t3d .content-hero-art{display:block;opacity:.18;width:70%}body.t3d .content-hero-text::before{width:80px;height:72px}}
+@media(max-width:560px){body.t3d .content-hero-text{flex-direction:column;align-items:flex-start;gap:10px}body.t3d .content-hero-text>div{padding-left:14px}}

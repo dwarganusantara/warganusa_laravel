@@ -1,0 +1,76 @@
+/* =====================================================================
+   Detail produk Pajak Ku versi tablet (601–900px) & HP (≤600px) mengikuti mockup.
+   Dimuat hanya di halaman aplikasi-pajak-ku, setelah responsive.css.
+   ===================================================================== */
+.pk-ic{display:none}
+
+/* ---------- Tablet + HP ---------- */
+@media (max-width:900px){
+  .page-aplikasi-pajak-ku .pk-pre{display:none}
+  .page-aplikasi-pajak-ku .floating-wa{display:none}
+
+  /* Hero: teks kiri, ilustrasi kanan */
+  .page-aplikasi-pajak-ku .hero-showcase{display:block!important;position:relative;min-height:0!important;padding:0!important;overflow:hidden}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-light{display:none}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-inner{display:block;min-height:0!important;width:100%!important;padding:clamp(22px,3.6vw,34px) clamp(22px,4.6vw,40px) clamp(56px,8vw,72px)!important}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy{width:54%!important;max-width:none}
+  .page-aplikasi-pajak-ku .hero-showcase .showcase-art{position:absolute!important;inset:clamp(30px,6vw,60px) clamp(10px,2vw,22px) auto auto!important;width:46%!important;height:auto!important;aspect-ratio:4/3!important;z-index:0}
+  .page-aplikasi-pajak-ku .showcase-people{left:20%!important;width:60%!important}
+  .page-aplikasi-pajak-ku .showcase-laptop{left:4%!important;bottom:6%!important;width:76%!important}
+  .page-aplikasi-pajak-ku .showcase-phone{right:3%!important;bottom:4%!important;width:20%!important;min-width:0!important;border-width:4px;border-radius:16px}
+  .page-aplikasi-pajak-ku .showcase-screen,.page-aplikasi-pajak-ku .showcase-phone{font-size:.64vw!important}
+  .page-aplikasi-pajak-ku .showcase-screen{border-width:6px 6px 9px;border-radius:12px 12px 3px 3px}
+  .page-aplikasi-pajak-ku .showcase-base{height:9px}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy .eyebrow-pill{padding:5px 14px;font-size:clamp(10px,1.6vw,12px);letter-spacing:.16em}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy h1{margin:12px 0 4px;font-size:clamp(36px,7.4vw,60px);line-height:1;white-space:nowrap}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy h2{margin:0 0 10px;font-size:clamp(19px,3.6vw,30px)}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy>p{max-width:none;font-size:clamp(14px,2.3vw,18px);line-height:1.4}
+
+  /* Fitur jadi kartu ikon */
+  .page-aplikasi-pajak-ku .hero-showcase .check-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.2vw,10px);margin:clamp(12px,2vw,18px) 0 clamp(14px,2.4vw,20px);padding:0}
+  .page-aplikasi-pajak-ku .hero-showcase .check-list li{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0;margin:0;padding:clamp(8px,1.4vw,12px);border:1px solid #e3ebe6;border-radius:12px;background:#fff;box-shadow:0 5px 12px #123e360d;font-size:clamp(11.5px,1.75vw,14px);font-weight:650;line-height:1.2;color:#173e35}
+  .page-aplikasi-pajak-ku .hero-showcase .check-list li>.icon:first-child{display:none}
+  .page-aplikasi-pajak-ku .pk-ic{display:block;flex:none;color:#0b6b4d}
+  .page-aplikasi-pajak-ku .hero-showcase .check-list .pk-ic .icon{display:block;width:clamp(20px,3vw,26px)!important;height:clamp(20px,3vw,26px)!important;padding:0!important;margin:0!important;border-radius:0!important;background:none!important;color:#0b6b4d!important}
+
+  .page-aplikasi-pajak-ku .hero-showcase .actions{display:flex!important;flex-direction:row!important;flex-wrap:nowrap;gap:clamp(8px,1.6vw,12px);margin:0}
+  .page-aplikasi-pajak-ku .hero-showcase .actions .btn{width:auto!important;min-height:clamp(42px,6vw,50px);padding:0 clamp(12px,2.2vw,22px)!important;gap:8px;font-size:clamp(13px,1.9vw,16px);white-space:nowrap}
+  .page-aplikasi-pajak-ku .hero-showcase .actions .btn .icon{width:20px;height:20px}
+
+  /* Penutup: judul | teks | tombol */
+  .page-aplikasi-pajak-ku .showcase-closing{padding:clamp(30px,5vw,46px) 0 0}
+  .page-aplikasi-pajak-ku .showcase-closing-inner{display:flex!important;align-items:center;gap:clamp(12px,2.4vw,22px);width:calc(100% - 40px)!important;max-width:none;padding:clamp(16px,2.6vw,24px) 0!important;text-align:left!important}
+  .page-aplikasi-pajak-ku .showcase-closing-icon{display:none!important}
+  .page-aplikasi-pajak-ku .showcase-closing-inner>div{display:flex;align-items:center;gap:clamp(12px,2.4vw,22px);flex:1;min-width:0}
+  .page-aplikasi-pajak-ku .showcase-closing h2{flex:none;margin:0;font-size:clamp(20px,3.6vw,30px);white-space:nowrap}
+  .page-aplikasi-pajak-ku .showcase-closing-inner p{margin:0;padding-left:clamp(12px,2.4vw,22px);border-left:1.5px solid #ffffff55;font-size:clamp(12px,1.9vw,15px);line-height:1.35}
+  .page-aplikasi-pajak-ku .showcase-closing .btn-gold{flex:none;width:auto!important;min-height:clamp(42px,6.2vw,52px);padding:0 clamp(14px,2.6vw,24px)!important;font-size:clamp(13px,2.1vw,17px);white-space:nowrap}
+  .page-aplikasi-pajak-ku .showcase-closing .footer-bottom{display:flex!important;justify-content:space-between;align-items:center;width:100%!important;max-width:none;margin:0;padding:12px 20px!important;background:#fff;color:#2c3d38;font-size:12px}
+  .page-aplikasi-pajak-ku .showcase-closing .footer-bottom>span:nth-child(2){display:none!important}
+  .page-aplikasi-pajak-ku .showcase-closing .footer-bottom a{color:#2c3d38}
+}
+
+/* ---------- HP ---------- */
+@media (max-width:600px){
+  .page-aplikasi-pajak-ku .hero-showcase{display:flex!important;flex-direction:column;padding-bottom:46px!important}
+  .page-aplikasi-pajak-ku .showcase-screen,.page-aplikasi-pajak-ku .showcase-phone{font-size:1.28vw!important}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-inner,.page-aplikasi-pajak-ku .hero-showcase .hero-copy{display:contents}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy .eyebrow-pill{order:1;align-self:flex-start;margin:18px 22px 0;padding:4px 11px;font-size:10px}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy h1{order:1;margin:8px 22px 2px;font-size:clamp(34px,10.4vw,46px)}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy h2{order:1;margin:0 22px 6px;font-size:clamp(18px,5.4vw,24px)}
+  .page-aplikasi-pajak-ku .hero-showcase .hero-copy>p{order:1;margin:0 22px;font-size:clamp(13px,3.7vw,15px)}
+  .page-aplikasi-pajak-ku .hero-showcase .showcase-art{order:2;position:relative!important;inset:auto!important;align-self:center;width:92%!important;margin:8px 0 6px}
+  .page-aplikasi-pajak-ku .hero-showcase .check-list{order:3;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4px 16px 12px}
+  .page-aplikasi-pajak-ku .hero-showcase .check-list li{flex-direction:row;align-items:center;gap:10px;padding:8px 10px;font-size:clamp(12px,3.4vw,14px)}
+  .page-aplikasi-pajak-ku .hero-showcase .actions{order:4;flex-direction:column!important;gap:8px;margin:0 28px}
+  .page-aplikasi-pajak-ku .hero-showcase .actions .btn{width:100%;min-height:40px;justify-content:center;font-size:14px}
+
+  .page-aplikasi-pajak-ku .showcase-closing{padding-top:24px}
+  .page-aplikasi-pajak-ku .showcase-closing-inner{gap:10px;width:calc(100% - 28px)!important;padding:10px 0 6px!important}
+  .page-aplikasi-pajak-ku .showcase-closing-inner p{display:none}
+  .page-aplikasi-pajak-ku .showcase-closing h2{font-size:clamp(14px,4.2vw,18px)}
+  .page-aplikasi-pajak-ku .showcase-closing .btn-gold{min-height:32px;padding:0 12px!important;gap:5px;font-size:clamp(10.5px,2.9vw,12px)}
+  .page-aplikasi-pajak-ku .showcase-closing .btn-gold .icon{width:15px;height:15px}
+  .page-aplikasi-pajak-ku .showcase-closing .footer-bottom{justify-content:center;padding:8px 14px 12px!important;background:transparent;color:#e5f4ed;font-size:11px}
+  .page-aplikasi-pajak-ku .showcase-closing .footer-bottom a{display:none!important}
+}

@@ -1,0 +1,117 @@
+/* Halaman Demo mengikuti mockup: hero ringkas, "Pilih Demo Produk" dengan pencarian & filter,
+   kartu demo (ikon, nama, deskripsi, Buka Demo, tampilan aplikasi), strip langkah, dan bar bantuan. */
+
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Hero */
+.page-demo .premium-hero,.page-demo .premium-hero .hero-inner{min-height:clamp(200px,15vw,240px)}
+.page-demo .hero-inner{padding:20px 40px 30px}
+.page-demo .hero-copy{position:relative;z-index:2;width:46%;max-width:620px}
+.page-demo .hero-copy .eyebrow-pill{display:none}
+.page-demo .hero-copy h1{margin:0 0 10px;font-size:clamp(34px,3.8vw,56px);line-height:1.02;letter-spacing:-.045em;color:var(--deep)}
+.page-demo .hero-copy h1 br{display:none}
+.page-demo .hero-copy h1 em{margin-left:.25em;font-style:normal}
+.page-demo .hero-copy p{max-width:480px;margin:0;font-size:clamp(15px,1.3vw,19px);line-height:1.4;color:var(--ink)}
+.page-demo .hero-copy:after{content:"";display:block;width:min(190px,50%);height:16px;margin-top:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 16'%3E%3Cpath d='M0 8h80M110 8h80' stroke='%23d39b30' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M95 1.5l6.5 6.5-6.5 6.5-6.5-6.5z' fill='%23fff' stroke='%23d39b30' stroke-width='2'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.premium.page-demo .premium-hero .hero-art.hero-art{inset:0 0 0 auto;width:min(52%,760px);height:100%;aspect-ratio:auto;border-radius:0;transform:none;mask-image:linear-gradient(90deg,transparent 0,#000 22%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.page-demo .hero-art>img{inset:0;width:100%;height:100%;min-height:0;transform:none;object-fit:cover;object-position:50% 32%}
+.page-demo .hero-light{background:linear-gradient(90deg,var(--cream) 0,var(--cream) 40%,color-mix(in srgb,var(--cream) 70%,transparent) 48%,transparent 58%)}
+.page-demo .premium-hero:after{content:"";position:absolute;left:0;bottom:-1px;z-index:1;width:min(260px,30%);height:70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 70' preserveAspectRatio='none'%3E%3Cpath d='M0 8C70 18 150 40 260 70H0Z' fill='%23e3b34c'/%3E%3Cpath d='M0 22C80 30 160 50 240 70H0Z' fill='%23006b52'/%3E%3C/svg%3E") 0 100%/100% 100% no-repeat;pointer-events:none}
+
+/* Judul & alat */
+.demo-catalog{width:min(1280px,calc(100% - 48px));padding:26px 0 0}
+.demo-title{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 0 22px;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.03em;color:var(--deep)}
+.demo-title:before,.demo-title:after{content:"";width:64px;height:2px;background:var(--gold)}
+.demo-tools{display:flex;align-items:center;gap:22px;margin:0 auto 24px;max-width:1220px}
+.demo-search{position:relative;display:flex;align-items:center;flex:1 1 380px;min-width:220px}
+.demo-search .icon{position:absolute;left:18px;width:20px;height:20px;color:var(--deep);pointer-events:none}
+.demo-search input{width:100%;min-height:46px;padding:0 18px 0 50px;border:1px solid #d9e4dd;border-radius:999px;background:#fff;font:inherit;font-size:14.5px;color:var(--ink);box-shadow:0 4px 12px #163c340a}
+.demo-search input:focus{outline:2px solid #0b7a5555;border-color:#0b7a55}
+.demo-filter{display:flex;flex-wrap:wrap;gap:10px;padding-left:22px;border-left:1px solid #d9e4dd}
+.demo-filter-button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 20px;border:1.5px solid #cfe3d8;border-radius:999px;background:#fff;color:var(--deep);font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.demo-filter-button .icon{width:18px;height:18px}
+.demo-filter-button:hover{background:#eef8f3}
+.demo-filter-button.is-active{border-color:transparent;background:linear-gradient(150deg,#0b8a5f,#05583f);color:#fff;box-shadow:0 6px 14px #035e4d30}
+.demo-filter-button:focus-visible{outline:2px solid #0b7a55;outline-offset:2px}
+
+/* Kartu demo */
+.demo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.demo-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:10px;min-height:170px;padding:20px 14px 20px 18px;border:1px solid #eef0e8;border-radius:20px;background:#fff;box-shadow:0 10px 26px #163c3412;transition:transform .15s,box-shadow .15s}
+.demo-card:hover{transform:translateY(-3px);box-shadow:0 16px 32px #163c341f}
+.demo-card[hidden]{display:none}
+.demo-card-copy{display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;gap:4px 12px}
+.demo-card-icon{grid-row:1;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:#fff;background:linear-gradient(140deg,#0b9a68,#05664a);box-shadow:0 8px 16px #0b4a3426}
+.demo-tone-gold .demo-card-icon{background:linear-gradient(140deg,#f6c94a,#e0a521);box-shadow:0 8px 16px #8a6a1a2e}
+.demo-card-icon .icon{width:26px;height:26px;stroke-width:2}
+.demo-card h3{margin:2px 0 4px;font-size:clamp(16px,1.25vw,19px);line-height:1.15;letter-spacing:-.02em;color:#0f2f33;text-wrap:balance}
+.demo-card p{margin:0;font-size:14px;line-height:1.35;color:#4b6a66}
+.demo-card-btn{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:9px 18px;border:2px solid #0b7a55;border-radius:999px;background:#fff;color:#05583f;font-size:14px;font-weight:800;text-decoration:none;transition:background .15s,color .15s}
+.demo-card-btn .icon{width:18px;height:18px}
+.demo-card-btn:hover{background:#0b7a55;color:#fff;text-decoration:none}
+.demo-card-media{display:block;align-self:stretch;overflow:hidden;border-radius:14px}
+.demo-card-media img,.demo-card-media .art{display:block;width:100%;height:100%;min-height:126px;object-fit:contain;object-position:center}
+.demo-card-media .art{border-radius:12px}
+
+.demo-empty{display:flex;flex-direction:column;align-items:center;gap:8px;padding:40px 20px;text-align:center;color:var(--ink)}
+.demo-empty .icon{width:40px;height:40px;color:var(--green)}
+.demo-empty h3,.demo-empty p{margin:0}
+.demo-empty button,.demo-more{margin-top:6px;padding:10px 20px;border:2px solid #0b7a55;border-radius:999px;background:#fff;color:#05583f;font:inherit;font-weight:800;cursor:pointer}
+.demo-more{display:flex;align-items:center;gap:8px;margin:20px auto 0}
+.demo-more .icon{width:16px;height:16px}
+
+/* Strip langkah */
+.demo-steps-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:26px 0 0;padding:16px 10px;list-style:none;border:1px solid #eef0e8;border-radius:18px;background:#fff;box-shadow:0 8px 22px #163c340d}
+.demo-steps-strip li{display:flex;align-items:center;justify-content:center;gap:16px;padding:6px 20px}
+.demo-steps-strip li+li{border-left:1px solid #e6e2d4}
+.demo-steps-strip li>span{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:50%;background:#e6f5ec;color:var(--deep)}
+.demo-steps-strip .icon{width:28px;height:28px}
+.demo-steps-strip b{display:block;font-size:16px;color:#0f2f33}
+.demo-steps-strip small{display:block;margin-top:2px;font-size:13px;color:#4b6a66}
+
+/* Bar bantuan & footer */
+.premium .demo-help{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:28px;width:min(1280px,calc(100% - 48px));margin:22px auto 26px;padding:18px 40px 18px 34px;border:3px solid #e3b34c;border-radius:22px;background:radial-gradient(60% 120% at 100% 50%,#0d8a63,transparent 70%),linear-gradient(105deg,#00684f,#004b43);color:#fff;box-shadow:0 12px 26px #06483c26}
+.demo-help-icon{display:grid;place-items:center;padding-right:28px;border-right:1px solid #ffffff55;color:#f2c94c}
+.demo-help-icon .icon{width:50px;height:50px;stroke-width:1.6}
+.demo-help-copy h2{margin:0;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.02em;color:#fff}
+.demo-help-copy p{margin:4px 0 0;font-size:clamp(14px,1.2vw,17px);color:#e2f2ec}
+.premium .demo-help-btn{min-height:54px;padding:12px 34px;border:2px solid #f6d77a;font-size:17px;font-weight:800;white-space:nowrap;box-shadow:0 8px 18px #0003}
+.premium .demo-help-btn .icon{width:22px;height:22px}
+.demo-footer{padding:16px 0;background:#073f3a;color:#e5f4ed;font-size:14px}
+.demo-footer .wrap{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;align-items:center;gap:10px 30px;width:min(1280px,calc(100% - 48px))}
+.demo-footer .wrap>*+*{padding-left:30px;border-left:1px solid #ffffff40}
+.demo-footer a{display:flex;align-items:center;gap:10px;color:inherit;overflow-wrap:anywhere}
+.demo-footer .icon{width:20px;height:20px}
+/* Halaman pendek di layar tinggi: konten tidak melar, footer yang turun. */
+body.premium.page-demo>main{flex:0 0 auto}
+body.premium.page-demo>.demo-help{margin-bottom:26px}
+body.premium.page-demo>.demo-footer{margin-top:auto}
+
+@media(max-width:1180px){
+    .demo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .demo-tools{flex-direction:column;align-items:stretch}
+    .demo-filter{padding-left:0;border-left:0}
+}
+@media(max-width:900px){
+    .page-demo .hero-inner{padding-inline:24px}
+    .page-demo .hero-copy{width:54%}
+    .demo-steps-strip{grid-template-columns:1fr;gap:6px}
+    .demo-steps-strip li{justify-content:flex-start}
+    .demo-steps-strip li+li{border-left:0;border-top:1px solid #e6e2d4}
+    .demo-footer .wrap{grid-template-columns:1fr;justify-content:start}
+    .demo-footer .wrap>*+*{padding-left:0;border-left:0}
+}
+@media(max-width:700px){
+    .page-demo .premium-hero,.page-demo .premium-hero .hero-inner{min-height:0}
+    .page-demo .premium-hero{display:flex;flex-direction:column-reverse}
+    .page-demo .hero-inner{padding:22px 20px 34px}
+    .page-demo .hero-copy{width:100%}
+    .premium.page-demo .premium-hero .hero-art.hero-art{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:561/300;mask-image:linear-gradient(0deg,#000 85%,transparent);-webkit-mask-image:linear-gradient(0deg,#000 85%,transparent)}
+    .page-demo .hero-light{display:none}
+    .demo-catalog,.premium .demo-help{width:calc(100% - 32px)}
+    .demo-grid{grid-template-columns:1fr}
+    .demo-filter{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+    .demo-filter-button{flex:none}
+    .premium .demo-help{grid-template-columns:1fr;gap:14px;padding:22px 20px}
+    .demo-help-icon{display:none}
+    .premium .demo-help-btn{width:100%}
+}
